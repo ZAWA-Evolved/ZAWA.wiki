@@ -1,3 +1,3 @@
 ZAWA: Evolved does its best to be as compatible as possible. For example, our spawns are based on Forge's Biome Dictionary, making sure any mods that add new biomes and register them with dictionary types will be picked up by ZAWA spawns!
 
-We have also included base compatibility for other things, such as diet foods, with predetermined mods! One of these mods includes the [Click for Hot Chicks](Click-For-Hot-Chicks) mod.
+We have also included base compatibility for other things, such as diet foods, with predetermined mods! One of these mods includes the [[Click for Hot Chicks|Click-For-Hot-Chicks]] mod.
