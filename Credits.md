@@ -4,9 +4,7 @@
 **Julio** is the creator, concept writer, and leader of our team. He is the OG Zoo and Wild Animals Mod man, and none of us would be here without him. Julio writes up all the animal rosters and lists of everything that goes into ZAWA.
 
 ### Mnesikos
-**Mnesikos** is an artist, modeler, concept writer, and the head coder. She contributes many things to ZAWA, but her distinct style of modeling [feline](List-of-animals-by-type#feline-and-catlike-animals) animals is notable. Mnesikos also created, and maintains, the [Lil' Critters](Lil-Critters-addon) addon.
-
-Mnesikos is also the coder for the [Click For Hot Chicks](Click-For-Hot-Chicks) mod.
+**Mnesikos** is an artist, modeler, concept writer, and the head coder. She contributes many things to ZAWA, but her distinct style of modeling [feline](List-of-animals-by-type#feline-and-catlike-animals) animals is notable. Mnesikos also created, and maintains, the [Lil' Critters](Lil-Critters-addon) addon, and is the coder for the [Click For Hot Chicks](Click-For-Hot-Chicks) mod.
 
 ### Ms. Random
 **Ms. Random** is a coder.
