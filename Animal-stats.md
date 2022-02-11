@@ -14,3 +14,21 @@ Some animals also use **sexed spawning.** Males or females may be more common, u
 The size stat directly correlates to an animal's real-life size, and can be assumed with some accuracy without the use of the [[data book|Items#Data-book]]. Animals are categorized into five different sizes: **tiny, small, medium, large, and giant.**  
 [[Ambient]] is technically a size but is never applied to full ZAWA animals.  
 A list of animals by size can be found [[here|List-of-animals-by-size]].
+
+#### `REDACTED`
+The capacity of an animal's `REDACTED`, and its subsequent `REDACTED`, are defined by its size stat. Larger animals need to `REDACTED` significantly more `REDACTED` than smaller ones.  
+1. **Giant:** 20 points
+2. **Large:** 16 points
+3. **Medium:** 12 points
+4. **Small:** 8 points
+5. **Tiny:** 4 points
+It's important to remember that not all animals `REDACTED`, and even the same `REDACTED` may not give the same value to every animal. 
+
+### `REDACTED`
+`REDACTED` defines `REDACTED`. The larger the animal, the larger the `REDACTED`.
+1. **Giant:** 
+2. **Large:** 
+3. **Medium:**
+4. **Small:**
+5. **Tiny:**
+If `REDACTED` and `REDACTED`, remember that `REDACTED` have different `REDACTED` and not every `REDACTED` will result in `REDACTED`.
