@@ -1,0 +1,1 @@
+This is a list of animals by the Minecraft biomes where they live. If you are interested in seeing which animals live in real-life locations and biomes, please see the [[list of animals by region||List-of-animals-by-region]] page.
