@@ -1,0 +1,76 @@
+This is a list of animals by general, non-scientific type. This list may be useful for building themed houses or exhibits, or for quickly finding your favorite animal (or something similar) to build an exhibit for, or make a model retexture for.
+
+Some animals may appear on multiple lists. 
+
+Animals from officially supported ZAWA addons are listed. Animals from Lil' Critters are marked with a cross (†), and animals from ZAWA: Essentials are marked with an asterisk (*).
+
+### Birds
+Feathered bipeds.
+* [[Bald eagle]]
+* [[Flamingo]]
+* [[Hornbill]]
+* [[Kakapo]]
+
+### Birds of prey
+Birds with sharp pointy bits and judgmental faces.
+* [[Bald eagle]]
+
+### Canine and doglike animals
+Caniforms and things that look like them.
+* [[African wild dog]]
+
+### Deer and cervid animals
+Large herbivores with branching horns.
+* [[Tufted deer†|Lil-Critters-addon#Tufted-deer]]
+
+### Fish
+Friends with fins.
+* [[African lake cichlid]]
+* [[Betta]]
+* [[Corydoras catfish]]
+* [[Dottyback]]
+* [[Gramma]]
+* [[Marine angelfish]]
+* [[Salmon]]
+
+### Marsupials
+Pals with pouches.
+* [[Koala]]
+* [[Opossum†|Lil-Critters-addon#Opossum]]
+* [[Red kangaroo]]
+
+### Parrots
+Birds with hooked beaks and weird feet.
+* [[Kakapo]]
+
+### Pinnipeds
+Water bears.
+* [[Sea lion]]
+
+### Primates
+Things with thumbs.
+* [[Coquerel's sifaka]]
+* [[Mandrill]]
+* [[Spider monkey]]
+* [[Sumatran orangutan]]
+
+### Reptiles
+Stuff with scales.
+* [[Indian gharial]]
+
+### Rodents and other small animals
+Is it small, furry, and smaller than a bread box?
+* [[Asian small clawed otter†]]
+* [[Brown rat]]
+* [[Opossum†|Lil-Critters-addon#Opossum]]
+* [[Raccoon†|Lil-Critters-addon#Raccoon]]
+* [[Skunk†|Lil-Critters-addon#Skunk]]
+* [[Squirrel†|Lil-Critters-addon#Squirrel]]
+
+### Ungulates and hoofstock
+Homies with hooves.
+* [[Grevy's zebra]]
+
+### Waterbirds
+Birds, but wetter.
+* [[Flamingo]]
