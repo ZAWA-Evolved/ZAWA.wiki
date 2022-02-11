@@ -1,6 +1,7 @@
 > Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
 
 # Decorative blocks
+> Jump to: [Acrylic fence](#Acrylic-fence), [Bar fence](#Bar-fence), [Steel bars](#Steel-bars), [Wire fence](#Wire-fence), [Rope fence](#rope-fence)
 
 ## Bars
 **Bars** are a staple building block for ZAWA, since early versions of Rebuilt.  
