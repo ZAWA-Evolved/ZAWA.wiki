@@ -15,7 +15,7 @@ The size stat directly correlates to an animal's real-life size, and can be assu
 [[Ambient]] is technically a size but is never applied to full ZAWA animals.  
 A list of animals by size can be found [[here|List-of-animals-by-size]].
 
-#### `REDACTED`
+### `REDACTED`
 The capacity of an animal's `REDACTED`, and its subsequent `REDACTED`, are defined by its size stat. Larger animals need to `REDACTED` significantly more `REDACTED` than smaller ones.  
 1. **Giant:** 20 points
 2. **Large:** 16 points
