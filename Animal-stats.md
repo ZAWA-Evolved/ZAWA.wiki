@@ -22,6 +22,7 @@ The capacity of an animal's `REDACTED`, and its subsequent `REDACTED`, are defin
 3. **Medium:** 12 points
 4. **Small:** 8 points
 5. **Tiny:** 4 points
+
 It's important to remember that not all animals `REDACTED`, and even the same `REDACTED` may not give the same value to every animal. 
 
 ### `REDACTED`
@@ -31,4 +32,5 @@ It's important to remember that not all animals `REDACTED`, and even the same `R
 3. **Medium:**
 4. **Small:**
 5. **Tiny:**
+
 If `REDACTED` and `REDACTED`, remember that `REDACTED` have different `REDACTED` and not every `REDACTED` will result in `REDACTED`.
