@@ -29,6 +29,14 @@ Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 **Wire fence** is a thin, clean chain-link fence. It allows for very good visibility into and out of exhibits, while still keeping animals contained. They are cheaper than both Iron Bars and [Steel Bars](#steel-bars).  
 Sixteen wire fences can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an alternating pattern. 
 
+## Rope fence
+**Rope fences** are 1.5 blocks tall, they can contain most animals, and cannot be jumped by players.  
+Six rope fences can be crafted with **3x [Rope](#Rope) and 3x Stick.**  
+One rope fence gate can be crafted with **1x Rope Fence and 2x Stick.**
+
+
+> Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
+
 
 # Enrichment blocks
 See: [[Enrichment|Care#Enrichment]]
