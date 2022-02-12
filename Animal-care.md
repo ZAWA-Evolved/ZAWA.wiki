@@ -18,6 +18,15 @@ Enrichment blocks are placed by the player, and are permanent. Enrichment entiti
 
 
 # Thirst
+**Thirst** is an animal care mechanic in ZAWA: Evolved. Unlike ZAWA: Rebuilt, thirst works correctly and is a vital aspect of animal husbandry. 
+
+An animal's thirst meter and current status can be checked in the [[data book|Items#Data-book]]. 
+
+Every animal has a thirst meter equal to its [hunger](#hunger), which is based on the animal's [[size|Animal-stats#Size]]. Thirst depletes 1.5x as fast as hunger, so providing a constant source of water for animals is vital.
+
+Animals need water to survive, and will begin to dehydrate to death after 4 days (96000 ticks) without access to it. Animals do not display [[wild behavior|Temperament]] when deprived of water, so it's important to monitor them. 
+
+Animals can consume water out of water-filled [[feeder blocks|Blocks#Animal-feeders]], or from water source blocks. Building ponds, moats, watering holes and other water features can be a creative way to meet animals' water needs while keeping enclosures themed.
 
 
 > Jump to: [Enrichment](#enrichment), [Hunger](#hunger), [Thirst](#thirst)
