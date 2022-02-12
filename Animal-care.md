@@ -9,7 +9,7 @@ All animals have 20 enrichment "points" that deplete at a rate of 1 per 4800 tic
 
 Unlike food and water, animals do not need enrichment to survive, but they do need full enrichment to [[breed|Animal-breeding]]. Animals who are bored will quickly revert to [[wild behavior based on their temperament|Temperament]]. More dangerous animals will attack the player and other player entities, and passive animals will flee from players. 
 
-Different species of animals have different sets of enrichment equipment they can use, which can be checked on the wiki, or in the [[data book|Data-book]]. 
+Different species of animals have different sets of enrichment equipment they can use, which can be checked on the wiki, or in the [[data book|Items#Data-book]]. 
 
 Enrichment blocks are placed by the player, and are permanent. Enrichment entities are generally cheap to craft and may break after so many uses, but they yield high enrichment value. Enrichment items are held tools used by the player directly on an animal.
 
