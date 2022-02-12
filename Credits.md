@@ -21,6 +21,9 @@
 ### Neicke
 **Neicke** is a veteran artist and modeler.
 
+### Ratavier
+**Ratavier** is a veteran artist and modeler.
+
 ### Totemaster
 **Totemaster** is a veteran artist. He contributed the majority of [[plants|Plants]] to Rebuilt and Evolved.
 
@@ -46,6 +49,9 @@
 
 ### Coda1552
 **Coda1552** is an artist.
+
+### JurassicAlien
+**JurassicAlien** is an artist.
 
 ### Slugknees
 **Slugknees** is a [[plush|Blocks#Animal-plush]] flavor text writer. 
