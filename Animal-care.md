@@ -15,7 +15,35 @@ Enrichment blocks are placed by the player, and are permanent. Enrichment entiti
 
 
 # Hunger
+**Hunger** is a care mechanic in ZAWA: Evolved.
 
+Once tamed, animals require regular feeding to survive. Animals also must have a full hunger stat to [[breed|Animal-breeding]].
+
+An animal's diet dictates what food items the animal can eat. Depending on an animal's [[size|Animal-stats#Size]], it will need to eat more or less food to stay satiated. Diets can be viewed in the [[animal data book|Items#Data-book]]. 
+
+Animals who are not kept fed will revert to wild behaviors based on their [[temperament|Temperament]], and if left hungry for too long, may die. Animals who are left without any food for 4 minecraft days (96000 ticks) will starve to death.  
+
+Edible items can be consumed by tamed animals out of [[feeders|Blocks#animal-feeders]], off the ground, or when fed by hand by the player or `REDACTED`. 
+
+Individual animals have a `REDACTED` that `REDACTED`. Animals will `REDACTED` their `REDACTED`. An animal's `REDACTED` can be seen by right clicking them with the [[data book|Items#Data-book]].
+
+Items can be added to diets, and can generally be changed, through [[data packs|Data-packs]]. The [[Click For Hot Chicks|Click-for-hot-chicks]] mod is built to work with ZAWA: Evolved as an expansion pack for animal food options, and Evolved loads its items into diets automatically.
+
+**Diets are defined by animal species, and as of 1.0.0, there are 13 diets.**
+
+* `REDACTED` is a specialist diet consisting of `REDACTED`, including ZAWA's `REDACTED`.
+* `REDACTED` is a specialist diet consisting exclusively of `REDACTED`.
+* [[Frugivore|Diets#Frugivore]] is a diet consisting of fruit, seeds and grain.
+* [[Herbivore|Diets#Herbivore]] is a generalist plant diet consisting of diverse fruit, vegetables and roughage.
+* [[Nectivore|Diets#Nectivore]] is a specialist diet consisting of sugar and flower nectar.
+* [[Ruminant|Diets#Ruminant]] is a diet consisting of fibrous plant material.
+* [[Omnivore|Diets#Omnivore]] is an extreme generalist diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
+* [[Insectivore|Diets#Insectivore]] is a carnivore diet consisting of [[farmed food invertebrates|Blocks#bug-box]] and other arthropods.
+* [[Large carnivore|Diets#Large-carnivore]] is a carnivore diet consisting of large animal meat.
+* [[Piscivore|Diets#Piscivore]] is a diet consisting of fish and fish products.
+* [[Scavenger|Diets#Scavenger]] is an extreme generalist carnivore diet. Scavenger animals can eat nearly every meat, fish, and animal product in the game, including eggs, bones, leather, and rotten flesh.
+* [[Shellfish|Diets#Shellfish]] is a specialist piscivore diet consisting of aquatic arthropods and `REDACTED`.
+* [[Small carnivore|Diets#Small-carnivore]] is a carnivore diet consisting of small animals, small animal meat, and eggs.
 
 # Thirst
 **Thirst** is an animal care mechanic in ZAWA: Evolved. Unlike ZAWA: Rebuilt, thirst works correctly and is a vital aspect of animal husbandry. 
