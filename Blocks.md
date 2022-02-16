@@ -40,7 +40,7 @@ One rope fence gate can be crafted with **1x Rope Fence and 2x Stick.**
 
 
 # Enrichment blocks
-See: [[Enrichment|Care#Enrichment]]
+See: [[Enrichment|Animal-care#Enrichment]]
 > Jump to: [Branch](#branch), [Climbing vine](#climbing-vine), [Hanging browse](#hanging-browse), [Heat rock](#heat-rock), [Perching stand](#perching-stand), [Puzzle feeder](#puzzle-feeder), [Rope](#rope), [Scratching post](#scratching-post), [Tire swing](#tire-swing)
 
 ## Branch
