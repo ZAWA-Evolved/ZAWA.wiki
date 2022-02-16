@@ -29,6 +29,7 @@ Individual animals have a `REDACTED` that `REDACTED`. Animals will `REDACTED` th
 
 Items can be added to diets, and can generally be changed, through [[data packs|Data-packs]]. The [[Click For Hot Chicks|Click-for-hot-chicks]] mod is built to work with ZAWA: Evolved as an expansion pack for animal food options, and Evolved loads its items into diets automatically.
 
+### Diets
 **Diets are defined by animal species, and as of 1.0.0, there are 13 diets.**
 
 * `REDACTED` is a specialist diet consisting of `REDACTED`, including ZAWA's `REDACTED`.
