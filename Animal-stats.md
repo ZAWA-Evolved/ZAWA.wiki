@@ -10,20 +10,10 @@ Some animals also use **sexed spawning.** Males or females may be more common, u
 
 
 ## Size
-**Size** is a stat that defines several other animal attributes.  
+**Size** is a stat that defines several other animal attributes, such as [[hunger|animal-care#hunger]] and `REDACTED`.  
 The size stat directly correlates to an animal's real-life size, and can be assumed with some accuracy without the use of the [[data book|Items#Data-book]]. Animals are categorized into five different sizes: **tiny, small, medium, large, and giant.**  
 [[Ambient]] is technically a size but is never applied to full ZAWA animals.  
 A list of animals by size can be found [[here|List-of-animals-by-size]].
-
-#### Hunger
-The capacity of an animal's **hunger bar**, and its subsequent food needs, are defined by its size stat. Larger animals need to eat significantly more food than smaller ones.  
-1. **Giant:** 20 points
-2. **Large:** 16 points
-3. **Medium:** 12 points
-4. **Small:** 8 points
-5. **Tiny:** 4 points
-
-It's important to remember that not all animals eat the same [[diet|animal-care#diets]], and even the same food may not give the same value to every animal.  
 
 #### `REDACTED`
 `REDACTED` defines `REDACTED`. The larger the animal, the larger the `REDACTED`.
