@@ -23,7 +23,7 @@ The capacity of an animal's **hunger bar**, and its subsequent food needs, are d
 4. **Small:** 8 points
 5. **Tiny:** 4 points
 
-It's important to remember that not all animals eat the same [[diet]], and even the same food may not give the same value to every animal.  
+It's important to remember that not all animals eat the same [[diet|animal-care#diets]], and even the same food may not give the same value to every animal.  
 
 #### `REDACTED`
 `REDACTED` defines `REDACTED`. The larger the animal, the larger the `REDACTED`.
