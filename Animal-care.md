@@ -19,6 +19,16 @@ Enrichment blocks are placed by the player, and are permanent. Enrichment entiti
 
 Once tamed, animals require regular feeding to survive. Animals also must have a full hunger stat to [[breed|Animal-breeding]].
 
+The capacity of an animal's **hunger bar**, 
+and its subsequent food needs, are defined by its [[size stat|animal-stats#size]]. Larger animals need to eat significantly more food than smaller ones.  
+1. **Giant:** 20 points
+2. **Large:** 16 points
+3. **Medium:** 12 points
+4. **Small:** 8 points
+5. **Tiny:** 4 points
+
+It's important to remember that not all animals eat the same [[diet|animal-care#diets]], and even the same food may not give the same value to every animal.
+
 An animal's diet dictates what food items the animal can eat. Depending on an animal's [[size|Animal-stats#Size]], it will need to eat more or less food to stay satiated. Diets can be viewed in the [[animal data book|Items#Data-book]]. 
 
 Animals who are not kept fed will revert to wild behaviors based on their [[temperament|Temperament]], and if left hungry for too long, may die. Animals who are left without any food for 4 minecraft days (96000 ticks) will starve to death.  
