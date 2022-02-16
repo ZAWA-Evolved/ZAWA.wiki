@@ -15,7 +15,7 @@ The size stat directly correlates to an animal's real-life size, and can be assu
 [[Ambient]] is technically a size but is never applied to full ZAWA animals.  
 A list of animals by size can be found [[here|List-of-animals-by-size]].
 
-### `REDACTED`
+#### `REDACTED`
 The capacity of an animal's `REDACTED`, and its subsequent `REDACTED`, are defined by its size stat. Larger animals need to `REDACTED` significantly more `REDACTED` than smaller ones.  
 1. **Giant:** 20 points
 2. **Large:** 16 points
@@ -25,7 +25,7 @@ The capacity of an animal's `REDACTED`, and its subsequent `REDACTED`, are defin
 
 It's important to remember that not all animals `REDACTED`, and even the same `REDACTED` may not give the same value to every animal. 
 
-### `REDACTED`
+#### `REDACTED`
 `REDACTED` defines `REDACTED`. The larger the animal, the larger the `REDACTED`.
 1. **Giant:** 
 2. **Large:** 
@@ -43,29 +43,29 @@ Wild animals that have [[babies|Animal-breeding]] behave differently. If a playe
 Tamed animals will not attack or flee from the player. However, tamed animals that are [[hungry|animal-care#hunger]] or [[bored|animal-care#enrichment]] will revert to wild behavior within about four Minecraft days (96000 ticks).  
 A list of animals by temperament can be found [[here|List-of-animals-by-temperament]].
 
-### Timid
+#### Timid
 **Timid** animals are wary of the player and will flee from them on sight until cornered or captured. Under normal circumstances, they will not attack the player, even if hit first.  
 Tiny and small timid animals can be [[picked up|Animal-capture#bare-hand-capture]] by shift-right clicking without issue, and will not attack the player. They may attack players to defend their young. They do not need to be tranquilized to be safely tamed.  
 When neglected, tamed timid animals will flee from players.
 
-### Neutral
+#### Neutral
 **Neutral** animals are aware of the player, but generally unbothered by their presence. They wander aimlessly and will not flee from players. When attacked, neutral animals will run from the player, but not defend themselves. However, they may attack players to defend their young.  
 Tiny and small neutral animals can be [[picked up|Animal-capture#bare-hand-capture]] by shift-right clicking without issue, and will not attack the player. They do not need to be tranquilized to be safely tamed.  
 When neglected, tamed neutral animals will flee from players.
 
-### Defensive
+#### Defensive
 **Defensive** animals are aware of the player, but can coexist with them peacefully. They roam aimlessly and do not flee from players. However, if attacked, neutral animals will retaliate and possibly kill the player. Animals such as [[mandrills|mandrill]] and [[African wild dogs|African-wild-dog]] who display pack behavior will also gang up on a player who attacks a nearby animal of their species.  
 Attempting to [[pick up|Animal-capture#bare-hand-capture]] a defensive animal will result in the player being attacked. The animal will continue to attack the player until they are out of sight.  
 Defensive animals may need to be [[tranquilized|Animal-capture#tranquilizer-gun]] before being tamed.  
 When neglected, defensive animals will attack players until their needs are met.
 
-### Territorial
+#### Territorial
 **Territorial** animals are peaceful if left alone. They roam harmlessly if left alone. However, if players get too close, they will attempt to scare them off and are capable of dealing damage to do this. Once the player gets far enough away, territorial animals will stop pursuing them.  
 Attempting to [[pick up|Animal-capture#bare-hand-capture]] a territorial animal will result in the player being attacked. The animal will continue to attack the player until they are out of sight.  
 It is recommended that the player [[tranquilized|Animal-capture#tranquilizer-gun]] territorial animals before attempting to tame or capture them.  
 When neglected, territorial animals will attack players until their needs are met.
 
-### Aggressive
+#### Aggressive
 **Aggressive** animals are an active threat to unprepared players, and will pursue and attempt to kill them on sight.  
 Attempting to [[pick up|Animal-capture#bare-hand-capture]] an aggressive animal will result in the player being attacked. The animal will continue to attack the player until they are out of range. Many aggressive animals are large, fast predators, so approaching them unprepared is risky.  
 It is strongly recommended that the player [[tranquilized|Animal-capture#tranquilizer-gun]] aggressive animals before attempting to tame or capture them.  
@@ -79,13 +79,13 @@ Most single-species animals have 3-5 variants. These variants have different col
 When two parents of different colors are bred together, the baby will randomly generate as one of the two, and if applicable, possibly a breed-only color.
 
 
-### Breed-only variants
+#### Breed-only variants
 Some animals have special **breed-only variants.** Breed-only variants do not spawn naturally and only appear rarely when a keeper breeds two tamed animals. Breed-only variants are colors that can appear in real animals, but only incredibly rarely or only with significant amounts of inbreeding. Other than looking special, breed-only variants do not have any extra perks or attributes.  
 Generally, the chance of a baby animal spawning as a breed-only color is 5%.  
 White `REDACTED`, white `REDACTED`, and domestic color morphs of [[African cichlid]] are examples of breed-only variants in Evolved. 
 
 
-### Species Variants
+#### Species Variants
 Some animals have **species variants.** Animals such as [[macaws|macaw]], `REDACTED`, and [[sea lions|sea-lion]] have several different species that can spawn under the same entity. Different species variants generally spawn in different biomes. Species variants can be bred together, and the species of the baby will be chosen randomly.
 
 
