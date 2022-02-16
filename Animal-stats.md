@@ -15,15 +15,15 @@ The size stat directly correlates to an animal's real-life size, and can be assu
 [[Ambient]] is technically a size but is never applied to full ZAWA animals.  
 A list of animals by size can be found [[here|List-of-animals-by-size]].
 
-#### `REDACTED`
-The capacity of an animal's `REDACTED`, and its subsequent `REDACTED`, are defined by its size stat. Larger animals need to `REDACTED` significantly more `REDACTED` than smaller ones.  
+#### Hunger
+The capacity of an animal's **hunger bar**, and its subsequent food needs, are defined by its size stat. Larger animals need to eat significantly more food than smaller ones.  
 1. **Giant:** 20 points
 2. **Large:** 16 points
 3. **Medium:** 12 points
 4. **Small:** 8 points
 5. **Tiny:** 4 points
 
-It's important to remember that not all animals `REDACTED`, and even the same `REDACTED` may not give the same value to every animal. 
+It's important to remember that not all animals eat the same [[diet]], and even the same food may not give the same value to every animal.  
 
 #### `REDACTED`
 `REDACTED` defines `REDACTED`. The larger the animal, the larger the `REDACTED`.
