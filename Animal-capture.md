@@ -1,0 +1,42 @@
+### Tranquilizer gun
+
+
+### Bare hand capture
+[[Ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], and [[small|List-of-animals-by-size#small]] animals can be **picked up** by shift-right clicking them with an empty hand. Animals can be dropped by right-clicking the ground with the same bare hand.
+
+Timid, neutral, and tamed animals of all [[temperaments|Animal-stats#Temperament]] will tolerate this, but wild defensive, territorial, or aggressive animals consider this an attack and will begin to deal damage to the player.
+
+This is a safe option to move smaller tame animals around a zoo facility, and potentially a viable way to bring less dangerous wild animals into a safe location to tame them. 
+
+### Capture net
+**Capture nets** can be used to catch [[ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], [[small|List-of-animals-by-size#small]], and [[medium|List-of-animals-by-size#medium]]-sized animals.
+
+Using the capture net on an entity deals 1 heart (2 points) of damage to an animal, so using it on extremely small animals is not recommended.
+
+Capture nets have four uses before breaking. They can be repaired in an anvil with an **iron ingot.**
+
+One capture net can be crafted with **3x [[Rope|Blocks#rope]], 1x Iron and 1x Stick.**
+
+### Capture cage
+**Capture cages** are used for catching animals of any size.
+
+Capture cages are placed on the ground with a closed door, which you can right click to open. Animals can be chased or lured into a capture cage's opening. 
+
+When stepped into by an entity, the capture cage will snap shut and contain the animal! This deals no damage to them. On trapping an animal, capture cages make an iron door closing sound effect. It can then be broken normally to be picked up and carry in your inventory. The entity can then be released by first placing the cage, then right clicking it when you are ready to open it. 
+
+Animals released from the cage will always be awake and alert, and thus may react negatively based on their [[natural behavior|List-of-animals-by-temperament]]. Zookeepers must be very strategic in releasing them.
+
+Capture cages never break, and are fairly costly to craft. One cage can be crafted with **1x Tripwire Hook, 1x Light Weighted Pressure Plate, 4x Iron Trapdoor and 3x Iron Block.**
+
+### Seine net
+
+### Slingshot net
+The **net gun** and **slingshot net** are capture items used for small, fast animals.
+
+The **net gun** uses **slingshot nets** as ammunition. Net guns, like crossbows, fire at full power where they are aimed. Slingshot nets are cheap to craft, but only have one use, and do not drop themselves if the player misses a shot. They also will break if an animal is released from them.
+
+If the net projectile hits an [[ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], [[small|List-of-animals-by-size#small]], or [[medium|List-of-animals-by-size#medium]]-sized animal, it drops as an item containing the animal. Animals have a 5 second "stun" after released from the net, after which they will resume [[natural behavior|List-of-animals-by-temperament]]. Zookeepers can use this time to tame the animal with [[kibble|Animal-stats#Kibble]].
+
+Net guns are only traded by [[zookeepers|NPCs#Zookeeper]] and cannot be crafted in survival. While difficult to obtain, they have 1028 uses and can be repaired in an anvil.
+
+Two slingshot nets can be crafted with **4x Iron Nugget and 5x String.**
