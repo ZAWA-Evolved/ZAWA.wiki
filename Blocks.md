@@ -1,7 +1,7 @@
 > Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
 
 # Decorative blocks
-> Jump to: [Acrylic fence](#Acrylic-fence), [Bar fence](#Bar-fence), [Steel bars](#Steel-bars), [Wire fence](#Wire-fence), [Rope fence](#rope-fence)
+> Jump to: [Acrylic fence](#Acrylic-fence), [Bar fence](#Bar-fence), [Hollow log](#Hollow-log), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Wire fence](#Wire-fence)
 
 ## Bars
 **Bars** are a staple building block for ZAWA, since early versions of Rebuilt.  
@@ -29,6 +29,12 @@ Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 ### Wire fence
 **Wire fence** is a thin, clean chain-link fence. It allows for very good visibility into and out of exhibits, while still keeping animals contained. They are cheaper than both Iron Bars and [Steel Bars](#steel-bars).  
 Sixteen wire fences can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an alternating pattern. 
+
+## Hollow log
+**Hollow logs** are decorative blocks that appear as hollow, fallen logs with dirt, grass, or another substrate inside.  
+Hollow logs generate naturally as part of **fallen trees** in forest, taiga, jungle, dark forest, and savanna biomes. When broken, each block has a 10% chance to yield [feeder insects](#Bug-box).  
+Hollow logs can be placed in animal exhibits to create realistic hiding places, climbing structures, and nests. They can be **waterlogged**. [[Aquatic plants|Plants#Aquatic-plants]] can be placed on them.  
+Oak, spruce, birch, jungle, acacia and dark oak hollow logs all generate in the world, and are obtainable by zookeepers. 
 
 ## Rope fence
 **Rope fences** are 1.5 blocks tall, they can contain most animals, and cannot be jumped by players.  
