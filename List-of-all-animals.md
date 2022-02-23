@@ -1,6 +1,6 @@
 Species variants of animals are listed, but not breed-only colors.
 
-> Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our Twitter and join our Discord!
+> Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
 
 ## ZAWA:Evolved 1.0.0
 * `REDACTED`
