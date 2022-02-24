@@ -53,7 +53,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * [[Sea lion|Sea-lion]] (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
 * [[Emperor penguin|Emperor-penguin]]
-* [[African lake cichlid|African-lake-cichlid]] (Demason, dogtooth, Duboisi, electric yellow, Lake Victoria, maingano, pemba flame, red zebra, yellow peacock)
+* [[African lake cichlid|African-lake-cichlid]] (Aulonocara sp. orange blotched, Demason’s, dogtooth, duboisi, electric yellow, Haplochromis nyererei, maingano, red zebra, red top zebra, yellow peacock)
 * [[Betta|Betta]] (Betta splendens, Betta hendra, Betta macrostoma, Betta rutilans, Betta mahachaiensis, Betta brownorum)
 * [[Brown rat|Brown-rat]]
 * [[Butterfly|Butterfly]] (Monarch, green hairstreak, red admiral, cabbage white, Eastern tiger swallowtail, black swallowtail, cloudless sulphur, blue morpho, zebra swallowtail, tawny emperor, checkered white)
