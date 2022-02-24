@@ -3,7 +3,30 @@
 
 # Data book
 
-# Enrichment items
+# Enrichment
+## Entities
+### Boomer ball
+**Boomer balls** are large, weighted animal toys that are primarily used by [[medium|List-of-animals-by-size#medium]], [[large]|List-of-animals-by-size#large]], and [[giant]|List-of-animals-by-size#giant]] animals. When placed, boomer balls are indestructible, but can be picked back up by the player with a **shift + right click.**  
+Boomer balls come in 16 colors. Players can select what color they would like to place by holding shift and right clicking.  
+Interacting with a boomer ball gives animals 2 enrichment points. Animals will "attack" them (either by sprinting them and pushing them around, or pouncing on them) until their enrichment is filled. When pushed by an animal or a player, boomer balls will roll.  
+The [scented ball](#scented-ball) is a similar, smaller enrichment item.  
+A boomer ball can be crafted with **8x White Concrete and 1x Gravel.**
+
+### Ice treats
+Freezing food inside ice is a cheap, common way to slow down how much animals eat, while providing a new and interesting toy.  
+**Ice treats**, once placed, are a destructible entity. They have 15 hearts (30 points) of health, and lose 1 point by "melting" every 1000 ticks. Animals interacting with the treat will deplete 3 points of health. Once broken, the treat will yield 20 enrichment points and 10 food points to any animal in a 5-block radius.  
+There are two variants of the ice treat: the **apple ice treat** is usable by many [[herbivorous|Diet]] animals; the **beef ice treat** is usable by many [[carnivorous|Diet]] animals.  
+Four apple ice treats can be crafted with **4x ice and 1x apple**.  
+Four beef ice treats can be crafted with **4x ice and 1x raw beef.** 
+
+### Scented ball
+**Scented balls** are enrichment items usable by most animals. When placed, scented balls are indestructible, but can be picked back up by the player with a **shift + right click.**  
+Scented balls come in 16 colors. Players can select what color they would like to place by holding shift and right clicking.  
+Interacting with a scented ball gives animals 2 enrichment points. Animals will "attack" them (either by sprinting at them and pushing them around, or pouncing on them) until their enrichment is filled. When pushed by an animal or player, scented balls will roll.  
+The [boomer ball](#boomer-ball) is a similar, larger enrichment item for rougher play.  
+A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
+
+## Items
 
 # Kibble
 
