@@ -1,4 +1,4 @@
-> Jump to: [Data book](#Data-book), [Enrichment items](#Enrichment-items), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
+> Jump to: [Data book](#Data-book), [Enrichment](#Enrichment), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
 
 
 # Data book
