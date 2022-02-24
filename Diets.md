@@ -14,11 +14,11 @@ To feed eucalyptus specialists, the player will have to find and farm [[eucalypt
 Frugivore animals eat fruit, seeds, and grain products. With most early or mid-game farms, zookeepers can feed them using crop seed byproducts. Most animals that use the diet are small birds and primates that have minimal care needs, and can be a good start for new builders.  
 Zookeepers can also grow [[prickly pear|Plants#Prickly-pear-cactus]], which, when harvested with shears, yields edible fruit for animals and players.  
 As of version 1.0.0, there are 6 animals that eat a frugivore diet:
-* [Coquerel's sifaka]()
-* [Hornbill]()
-* [Kakapo]()
+* [[Coquerel's sifaka]]
+* [[Hornbill]]
+* [[Kakapo]]
 * `REDACTED`
-* [Spider monkey]()
+* [[Spider monkey]]
 * `REDACTED`
 
 # Herbivore
