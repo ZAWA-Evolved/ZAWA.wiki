@@ -8,7 +8,7 @@ More specific lists of animals **by attribute** are linked below.
 
 * [[List of animals by biome|List-of-animals-by-biome]]
 * [[List of animals by conservation status|List-of-animals-by-conservation-status]]
-* [[List of animals by diet|Diet]] can be found on individual diet pages at the very bottom.
+* [[List of animals by diet|Animal-care#diets]] can be found on individual diet pages at the very bottom.
 * [[List of animals by region|List-of-animals-by-region]]
 * [[List of animals by size|List-of-animals-by-size]]
 * [[List of animals by temperament|List-of-animals-by-temperament]]
