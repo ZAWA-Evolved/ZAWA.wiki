@@ -3,6 +3,11 @@ This is a list of animals by their real-life conservation status.
 It's important to remember that other countries and territories may have different criteria and rankings for species. The classifications in the [[data book|Items#Data-book]], as well as the ones on this page, are based on the IUCN's [red list](https://www.iucnredlist.org/) system, which are generally the most accurate.
 
 ### Critically Endangered
+* Coquerel's sifaka (Propithecus coquereli)
+* Indian gharial (Gavialis gangeticus)
+* Kakapo (Strigops habroptila)
+* Brown spider monkey (Ateles hybridus)
+* Sumatran orangutan (Pongo abelii)
 * Betta hendra
 * Betta rutilans
 * Maingano cichlid (Melanochromis cyaneorhabdos)
@@ -10,21 +15,49 @@ It's important to remember that other countries and territories may have differe
 
 ### Endangered
 * African wild dog (Lycaon pictus)
+* Grevy's zebra (Equus grevyi)
+* Wrinkled hornbill (Rhabdotorrhinus corrugatus)
+* Komodo dragon (Varanus komodoensis)
+* Red panda (Ailurus fulgens)
+* Australian sea lion (Neophoca cinerea)
+* Black-headed spider monkey (Ateles fusciceps)
+* White-bellied spider monkey (Ateles belzebuth)
 * Monarch butterfly (Danaus plexippus)
 
 ### Vulnerable
+* Andean flamingo (Phoenicoparrus andinus)
+* Great Indian hornbill (Buceros bicornis)
+* Palawan hornbill (Anthracoceros marchei)
+* Rhinoceros hornbill (Buceros rhinoceros)
+* Wreathed hornbill (Rhyticeros undulatus)
+* Mandrill (Mandrillus sphinx)
+* Koala (Phascolarctos cinereus)
+* Red-faced spider monkey (Ateles paniscus)
 * Betta splendens 
 * Betta macrostoma
 * Betta brownorum
 * Demason’s cichlid (Chindongo demason)
 * Duboisi cichlid (Tropheus dubois)
 
-
 ### Near Threatened
+* Emperor penguin (Aptenodytes forsteri)
+* Chilean flamingo (Phoenicopterus chilensis) 
+* James' flamingo (Phoenicoparrus jamesi)
+* Lesser flamingo (Phoeniconaias minor)
+* Steller's sea lion (Eumetopias jubatus)
+* Mexican red knee tarantula (Brachypelma smithiZ)
 
 ### Least Concern
 * Bald eagle (Haliaeetus leucocephalus)
 * Brown rat (Rattus norvegicus)
+* American flamingo (Phoenicopterus ruber)
+* Greater flamingo (Phoenicopterus roseus)
+* Jackson's hornbill (Tockus jacksoni)
+* Red-billed hornbill (Tockus erythrorhynchus)
+* Trumpeter hornbill (Bycanistes bucinator)
+* Yellow-billed hornbill (Tockus leucomelas)
+* Red kangaroo (Macropus rufus)
+* Californian sea lion (Zalophus californianus)
 * Green hairstreak butterfly (Callophrys rubi)
 * Red hairstreak butterfly (Vanessa atalanta)
 * Dogtooth cichlid (Cynotilapia afra)
@@ -32,7 +65,58 @@ It's important to remember that other countries and territories may have differe
 * Haplochromis nyererei
 * Red zebra cichlid (Maylandia estherae)
 * Red top zebra cichlid (Metriaclima emmiltos)
+* Cabbage white butterfly (Pieris rapae)
+* Eastern tiger swallowtail butterfly (Papilio glaucus)
+* Black swallowtail butterfly (Papilio polyxenes)
+* Cloudless sulphur butterfly (Phoebis sennae)
+* Zebra swallowtail butterfly (Protographium marcellus)
+* Tawny emperor butterfly (Asterocampa clyton)
+* White checkered butterfly (Pontia protodice)
+* Blue striped dottyback (Pseudochromis springeri)
+* Neon dottyback (Pseudochromis aldabraensis)
+* Orchid dottyback (Pseudochromis fridmani)
+* Royal dottyback (Pictichromis paccagnellae)
+* Slender dottyback (Pseudochromis bitaeniatus)
+* Striped dottyback (Pseudochromis sankeyi)
+* Sunrise dottyback (Pseudochromis flavivertex)
+* Surge dottyback (Pseudochromis cyanotaenia) 
+* Black cap basslet (Gramma melacara)
+* Royal gramma (Gramma loreto)
+* Yellow lined basslet (Gramma linki)
+* Annularis angelfish (Pomacanthus annularis)
+* Bicolor angelfish (Centropyge bicolor)
+* Blueface angelfish (Pomacanthus xanthometopo)
+* Emperor angelfish (Pomacanthus imperator)
+* Flame angelfish (Centropyge loricula)
+* Lemonpeel angelfish (Centropyge flavissima)
+* Magestic angelfish (Pomacanthus navarchus)
+* Peppermint angelfish (Centropyge boylei)
+* African mantis (Sphodromantis viridis)
+* Chinese mantis (Tenodera sinensis)
+* European mantis (Mantis religiosa)
+* Salmon sp.
 
-### Unknown
+### Unevaluated
 * Betta mahachaiensis
 * Red admiral butterfly (Vanessa atalanta)
+* Blue morpho butterfly (Morpho peleides)
+* Splendid dottyback (Manonichthys splendens) 
+* Golden basslet (Gramma dejongi)
+* Honey bee (Apis mellifera)
+* Devil's flower mantis (Idolomantis diabolica)
+* Ghost mantis (Phyllocrania paradoxa) 
+* Orchid mantis (Hymenopus coronatus)
+* Asian forest scorpion (Heterometrus silenus)
+* Arizonia bark scorpion (Centruroides sculpturatus)
+* Northern scorpion (Paruroctonus boreus)
+* Common yellow scorpion (Buthus occitanus)
+* Giant hairy scorpion (Hadrurus arizonensis)
+* Red claw scorption (Pandinus cavimanus)
+* Antilles pinktoe tarantula (Caribena versicolor)
+* Brazilian tarantula (Grammostola pulchra)
+* Chilean rose hair tarantula (Grammostola rosea)
+* Cobalt blue tarantula (Cyriopagopus lividus)
+* Goliath birdeater tarantula (Theraphosa blondi)
+* Green bottle blue (Chromatopelma cyaneopubescens)
+* King baboon tarantula (Pelinobius muticus)
+* Western desert tarantula (Aphonopelma chalcodes)
