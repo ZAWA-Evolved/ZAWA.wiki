@@ -11,7 +11,7 @@ Unlike food and water, animals do not need enrichment to survive, but they do ne
 
 Different species of animals have different sets of enrichment equipment they can use, which can be checked on the wiki, or in the [[data book|Items#Data-book]]. 
 
-Enrichment blocks are placed by the player, and are permanent. Enrichment entities are generally cheap to craft and may break after so many uses, but they yield high enrichment value. Enrichment items are held tools used by the player directly on an animal.
+[[Enrichment blocks|Blocks#enrichment-blocks]] are placed by the player, and are permanent. [[Enrichment entities|Items#enrichment-entities]] are placed, interactive items that are generally cheap to craft and may break after so many uses; but they yield high enrichment value. [[Enrichment items|Items#enrichment-items]] are held tools used by the player directly on an animal.
 
 
 # Hunger
