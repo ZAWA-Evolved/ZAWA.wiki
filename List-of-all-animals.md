@@ -37,7 +37,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* [[Spider monkey|Spider-monkey]] (Blacked headed spider monkey, red faced spider monkey, brown spider monkey, white bellied spider monkey)
+* [[Spider monkey|Spider-monkey]] (black-headed spider monkey, red-faced spider monkey, brown spider monkey, white-bellied spider monkey)
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -53,15 +53,15 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * [[Sea lion|Sea-lion]] (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
 * [[Emperor penguin|Emperor-penguin]]
-* [[African lake cichlid|African-lake-cichlid]] (Aulonocara sp. orange blotched, Demason’s, dogtooth, duboisi, electric yellow, Haplochromis nyererei, maingano, red zebra, red top zebra, yellow peacock)
+* [[African lake cichlid|African-lake-cichlid]] (Aulonocara sp. orange blotched cichlid, Demason’s cichlid, dogtooth cichlid, duboisi cichlid, electric yellow cichlid, Haplochromis nyererei, maingano cichlid, red zebra cichlid, red top zebra cichlid, yellow peacock cichlid)
 * [[Betta|Betta]] (Betta splendens, Betta hendra, Betta macrostoma, Betta rutilans, Betta mahachaiensis, Betta brownorum)
 * [[Brown rat|Brown-rat]]
-* [[Butterfly|Butterfly]] (Monarch, green hairstreak, red admiral, cabbage white, Eastern tiger swallowtail, black swallowtail, cloudless sulphur, blue morpho, zebra swallowtail, tawny emperor, checkered white)
-* [[Dottyback|Dottyback]] (Blue striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, surge dottyback)
-* [[Gramma|Gramma]] (Golden basslet, black cap basslet, royal gramma, yellow lined basslet)
+* [[Butterfly|Butterfly]] (monarch, green hairstreak, red admiral, cabbage white, Eastern tiger swallowtail, black swallowtail, cloudless sulphur, blue morpho, zebra swallowtail, tawny emperor, checkered white)
+* [[Dottyback|Dottyback]] (blue-striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, surge dottyback)
+* [[Gramma|Gramma]] (golden basslet, black cap basslet, royal gramma, yellow lined basslet)
 * [[Honey bee|Honey-bee]]
-* [[Marine angelfish|Marine-angelfish]] (Annularis angelfish, bicolor angelfish, blueface angelfish, emperor angelfish, flame angelfish, lemon peel angelfish, majestic angelfish, peppermint angelfish)
+* [[Marine angelfish|Marine-angelfish]] (Annularis angelfish, bicolor angelfish, blueface angelfish, emperor angelfish, flame angelfish, lemonpeel angelfish, majestic angelfish, peppermint angelfish)
 * [[Praying mantis|Praying-mantis]] (African mantis, Chinese mantis, devil’s flower mantis, European mantis, ghost mantis, orchid mantis)
 * [[Salmon|Salmon]] (ocean phase, freshwater phase)
-* [[Scorpion|Scorpion]] (Arizona bark scorpion, Asian forest scorpion, Emperor scorpion, Northern scorpion, common yellow scorpion, giant hairy desert scorpion, red claw scorpion)
+* [[Scorpion|Scorpion]] (Arizona bark scorpion, Asian forest scorpion, emperor scorpion, Northern scorpion, common yellow scorpion, giant hairy desert scorpion, red claw scorpion)
 * [[Tarantula|Tarantula]] (Antilles pinktoe tarantula, Brazilian black tarantula, Chilean rose hair tarantula, cobalt blue tarantula, goliath birdeater tarantula, green bottle blue tarantula, king baboon tarantula, Mexican red knee tarantula, Western desert tarantula)
