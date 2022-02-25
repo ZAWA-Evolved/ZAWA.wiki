@@ -59,7 +59,7 @@ Species variants of animals are listed, but not breed-only colors.
 * [[Butterfly|Butterfly]] (monarch, green hairstreak, red admiral, cabbage white, Eastern tiger swallowtail, black swallowtail, cloudless sulphur, blue morpho, zebra swallowtail, tawny emperor, checkered white)
 * [[Dottyback|Dottyback]] (blue-striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, surge dottyback)
 * [[Gramma|Gramma]] (golden basslet, black cap basslet, royal gramma, yellow lined basslet)
-* [[Corydoras catfish]]
+* [[Corydoras catfish]] (green corydoras, panda corydoras, gold corydoras, julii corydoras, skunk corydoras)
 * [[Honey bee|Honey-bee]]
 * [[Marine angelfish|Marine-angelfish]] (Annularis angelfish, bicolor angelfish, blueface angelfish, emperor angelfish, flame angelfish, lemonpeel angelfish, majestic angelfish, peppermint angelfish)
 * [[Praying mantis|Praying-mantis]] (African mantis, Chinese mantis, devil’s flower mantis, European mantis, ghost mantis, orchid mantis)
