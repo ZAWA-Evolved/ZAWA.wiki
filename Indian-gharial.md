@@ -3,6 +3,12 @@ Another flawless remodel from 2.1, the Indian gharial is returning to Evolved! W
 ### Scientific name
 Gavialis gangeticus
 
+### Native to
+Bangladesh, India, and Nepal. Also used to inhabit Bhutan, Myanmar, and Pakistan before population losses
+
+### Conservation status
+Critically endangered
+
 ### Kibble
 
 
@@ -51,8 +57,3 @@ Gavialis gangeticus
 ### Biome Range
 
 
-### Native to
-Bangladesh, India, and Nepal. Also used to inhabit Bhutan, Myanmar, and Pakistan before population losses
-
-### Conservation status
-Critically endangered
