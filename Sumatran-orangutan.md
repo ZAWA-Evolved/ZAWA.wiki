@@ -43,10 +43,10 @@ Medium
 Medium meat x2
 
 ### Special Features
-Climbing, Piglin Trading, Hanging Under Blocks
+Climbing, piglin Trading, hanging under blocks
 
 ### Enrichment Items
-Scented Ball, Rope, Vine, Tire Swing, Hanging Browse, Puzzle Feeder, Apple Ice Treat, Climbing Post
+[[Scented ball]], [[rope]], [[vine]], [[tire swing]], [[hanging browse]], [[puzzle feeder]], [[apple ice treat]], [[climbing post]]
 
 ### Sex ratio (male first)
 1:3
