@@ -3,6 +3,12 @@ needs description
 ### Scientific name
 Ailurus fulgens
 
+### Native to
+Bhutan; China; India; Myanmar; Nepal
+
+### Conservation status
+Endangered
+
 ### Kibble
 
 
@@ -50,9 +56,3 @@ Ailurus fulgens
 
 ### Biome Range
 
-
-### Native to
-Bhutan; China; India; Myanmar; Nepal
-
-### Conservation status
-Endangered
