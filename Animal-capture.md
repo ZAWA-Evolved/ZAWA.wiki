@@ -31,9 +31,9 @@ Capture cages never break, and are fairly costly to craft. One cage can be craft
 ### Seine net
 
 ### Slingshot net
-The **net gun** and **slingshot net** are capture items used for small, fast animals.
+The **net launcher** and **slingshot net** are capture items used for small, fast animals.
 
-The **net gun** uses **slingshot nets** as ammunition. Net guns, like crossbows, fire at full power where they are aimed. Slingshot nets are cheap to craft, but only have one use, and do not drop themselves if the player misses a shot. They also will break if an animal is released from them.
+The **net launcher** uses **slingshot nets** as ammunition. Net launchers, like crossbows, fire at full power where they are aimed. Slingshot nets are cheap to craft, but only have one use, and do not drop themselves if the player misses a shot. They also will break if an animal is released from them.
 
 If the net projectile hits an [[ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], [[small|List-of-animals-by-size#small]], or [[medium|List-of-animals-by-size#medium]]-sized animal, it drops as an item containing the animal. Animals have a 5 second "stun" after released from the net, after which they will resume [[natural behavior|List-of-animals-by-temperament]]. Zookeepers can use this time to tame the animal with [[kibble|Animal-stats#Kibble]].
 
