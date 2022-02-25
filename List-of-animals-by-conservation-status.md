@@ -73,7 +73,7 @@ It's important to remember that other countries and territories may have differe
 * [[Cloudless sulphur butterfly|butterfly]] (*Phoebis sennae*)
 * [[Zebra swallowtail butterfly|butterfly]] (*Protographium marcellus*)
 * [[Tawny emperor butterfly|butterfly]] (*Asterocampa clyton*)
-* [[White checkered butterfly|butterfly]] (*Pontia protodice*)
+* [[Checkered white butterfly|butterfly]] (*Pontia protodice*)
 * [[Blue striped dottyback|dottyback]] (*Pseudochromis springeri*)
 * [[Neon dottyback|dottyback]] (*Pseudochromis aldabraensis*)
 * [[Orchid dottyback|dottyback]] (*Pseudochromis fridmani*)
