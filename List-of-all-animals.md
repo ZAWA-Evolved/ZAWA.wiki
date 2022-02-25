@@ -2,13 +2,13 @@ Species variants of animals are listed, but not breed-only colors.
 
 > Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
 
-## ZAWA:Evolved 1.0.0
+## ZAWA: Evolved 1.0.0
 * `REDACTED`
 * `REDACTED`
-* [[Indian gharial|Indian-gharial]]
-* [[Red panda|Red-panda]]
-* [[Komodo dragon|Komodo-dragon]]
-* [[Sumatran orangutan|Sumatran-orangutan]]
+* [[Indian gharial|Indian gharial (Gavialis gangeticus)]]
+* [[Red panda|Red panda (Ailurus fulgens)]]
+* [[Komodo dragon|Komodo dragon (Varanus komodoensis)]]
+* [[Sumatran orangutan|Sumatran orangutan (Ateles hybridus)]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
