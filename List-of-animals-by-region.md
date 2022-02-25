@@ -75,6 +75,7 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 * [[Red-faced spider monkey|spider monkey]] (Brazil; French Guiana; Guyana; Suriname)
 * [[Brown spider monkey|spider monkey]] (Colombia; Venezuela; Boliva)
 * [[White-bellied spider monkey|spider monkey]] (Brazil; Colombia; Ecuador; Peru; Venezuela)
+* [[South American sea lion|sea lion]] (Along the coasts and offshore islands of South America, from Peru south to Cape Horn and then north to southern Brazil)
 * [[Blue morpho butterfly|butterfly]] (from Mexico through Central America and in South America down to Paraguay)
 * [[Golden basslet|gramma]] (Cayman Islands; Cuba)
 * [[Black cap basslet|gramma]] (throughout the Caribbeans) 
