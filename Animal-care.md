@@ -33,9 +33,9 @@ An animal's diet dictates what food items the animal can eat. Depending on an an
 
 Animals who are not kept fed will revert to wild behaviors based on their [[temperament|Animal-stats#temperament]], and if left hungry for too long, may die. Animals who are left without any food for 4 minecraft days (96000 ticks) will starve to death.  
 
-Edible items can be consumed by tamed animals out of [[feeders|Blocks#animal-feeders]], off the ground, or when fed by hand by the player or `REDACTED`. 
+Edible items can be consumed by tamed animals out of [[feeders|Blocks#animal-feeders]], off the ground, or when fed by hand. 
 
-Individual animals have a `REDACTED` that `REDACTED`. Animals will `REDACTED` their `REDACTED`. An animal's `REDACTED` can be seen by right clicking them with the [[data book|Items#Data-book]].
+Individual animals have a **favorite food** that yields 2x the usual food points. Animals will prioritize eating their favorite food out of [[feeders|Blocks#feeders]]. An animal's favorite food can be seen by right clicking them with the [[data book|Items#Data-book]].
 
 Items can be added to diets, and can generally be changed, through [[data packs|Data-packs]]. The [[Click For Hot Chicks|Click-for-hot-chicks]] mod is built to work with ZAWA: Evolved as an expansion pack for animal food options, and Evolved loads its items into diets automatically.
 
@@ -53,7 +53,7 @@ Items can be added to diets, and can generally be changed, through [[data packs|
 * [[Large carnivore|Diets#Large-carnivore]] is a carnivore diet consisting of large animal meat.
 * [[Piscivore|Diets#Piscivore]] is a diet consisting of fish and fish products.
 * [[Scavenger|Diets#Scavenger]] is an extreme generalist carnivore diet. Scavenger animals can eat nearly every meat, fish, and animal product in the game, including eggs, bones, leather, and rotten flesh.
-* [[Shellfish|Diets#Shellfish]] is a specialist piscivore diet consisting of aquatic arthropods and `REDACTED`.
+* [[Shellfish|Diets#Shellfish]] is a specialist piscivore diet consisting of aquatic arthropods and [[farmed shellfish|Blocks#mussel-box]].
 * [[Small carnivore|Diets#Small-carnivore]] is a carnivore diet consisting of small animals, small animal meat, and eggs.
 
 # Thirst
