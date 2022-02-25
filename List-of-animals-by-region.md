@@ -85,6 +85,11 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 * [[Chilean rose hair tarantula|tarantula]] (Chile; Argentina; Bolivia)
 * [[Goliath birdeater tarantula|tarantula]] (Venezuela; northern Brazil; Guyana; French Guiana; Suriname)
 * [[Green bottle blue|tarantula]] (northern Venezuela)
+* [[Green corydoras|Corydoras catfish]] (the Andes, from Colombia and Trinidad to the Río de la Plata basin)
+* [[Gold corydoras|Corydoras catfish]] (Peru)
+* [[Panda corydoras|Corydoras catfish]] (the Amazon River Basin in Peru, Brazil, Ecuador, and Colombi)
+* [[Julii corydoras|Corydoras catfish]] (the Parnaba River of Brazil)
+* [[Skunk corydoras|Corydoras catfish]] (the Rio Unini in Brazil)
 
 ### Oceania
 * [[Kakapo]] (New Zealand)
