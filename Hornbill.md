@@ -16,10 +16,10 @@ Neutral
 Omnivore
 
 ### Size
-Small
+[Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
 
 ### Fertility
-Poor
+[Poor](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Breeding item
 Apple
@@ -40,7 +40,7 @@ Omnivore
 Medium
 
 ### Drops
-Small meat, feather x2
+[[Small meat]], [[feather]] x2
 
 ### Special Features
 Flying, chatting, holdable.
