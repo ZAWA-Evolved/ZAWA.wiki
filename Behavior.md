@@ -9,7 +9,7 @@ When parrots are given access to a water source block or a [[feeder|Blocks#feede
 
 
 ## Chatter
-**Chattering** is a behavior shown by tame social birds such as [[parrots|List-of-animals-by-type#parrots]] and [[[hornbills|Hornbill]].
+**Chattering** is a behavior shown by tame social birds such as [[parrots|List-of-animals-by-type#parrots]] and [[hornbills|Hornbill]].
 
 When in a group of the same species (or entity), birds show a special animation. They generate a unique sound that cannot be heard during normal gameplay. 
 
