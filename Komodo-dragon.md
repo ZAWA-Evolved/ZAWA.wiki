@@ -9,6 +9,9 @@ Endangered
 ### Scientific name
 Varanus komodoensis
 
+### Temperament
+
+
 ### Kibble
 
 
