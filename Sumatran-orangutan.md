@@ -37,7 +37,7 @@ Melon block
 [Herbivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
-Medium
+[Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Drops
 [[Medium meat]] x2
