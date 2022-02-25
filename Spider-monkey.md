@@ -22,7 +22,7 @@ Some species of spider monkeys are more threatened than others. Find the conserv
 [Good](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Breeding item
-[[Melon block]]
+Melon block
 
 ### Litter size
 1
@@ -37,13 +37,13 @@ Some species of spider monkeys are more threatened than others. Find the conserv
 [Frugivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
-Fast
+[Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Drops
 [[Small meat]]
 
 ### Special Features
-Climbing, hanging under blocks
+Climbing, hanging under blocks.
 
 ### Enrichment 
 [[Scented ball]], [[rope]], [[vine]], [[tire swing]], [[hanging browse]], [[puzzle feeder]], [[apple ice treat]], [[climbing post]].
@@ -58,4 +58,4 @@ Uncommon
 3
 
 ### Biome Range 
-Deep Rainforest (Black Handed, Red Faced)  Wet Rainforest (Brown) Tropical Alpine (White Bellied)
+Deep rainforest (black-headed, red-faced), wet rainforest (brown), tropical alpine (white-bellied).
