@@ -39,16 +39,16 @@ Endangered.
 [Large carnivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
-Fast
+[Fast](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Drops
 [[Medium meat]]
 
 ### Special Features
-Sprinting, attacking, stalking
+Sprinting, attacking, stalking.
 
 ### Enrichment Items
-[[Scented ball]], [[scratching post]], [[heat rock]], [[sprinkler]], [[beef ice treat]]
+[[Scented ball]], [[scratching post]], [[heat rock]], [[sprinkler]], [[beef ice treat]].
 
 ### Sex ratio (male first)
 1:1
@@ -60,4 +60,4 @@ Rare
 4-6
 
 ### Biome Range 
-Wet Savanna
+Wet savanna
