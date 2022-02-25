@@ -37,7 +37,7 @@ Melon block
 [Omnivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
-Medium
+[Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Drops
 [[Medium meat]]
@@ -58,4 +58,4 @@ Uncommon
 3-4
 
 ### Biome Range
-Tropical Alpine
+Tropical alpine
