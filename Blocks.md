@@ -47,7 +47,7 @@ One rope fence gate can be crafted with **1x Rope Fence and 2x Stick.**
 
 # Enrichment blocks
 See: [[Enrichment|Animal-care#Enrichment]]
-> Jump to: [Branch](#branch), [Climbing vine](#climbing-vine), [Hanging browse](#hanging-browse), [Heat rock](#heat-rock), [Perching stand](#perching-stand), [Puzzle feeder](#puzzle-feeder), [Rope](#rope), [Scratching post](#scratching-post), [Tire swing](#tire-swing)
+> Jump to: [Branch](#branch), [Climbing vine](#climbing-vine), [Hanging browse](#hanging-browse), [Heat lamp](#heat-lamp), [Heat rock](#heat-rock), [Perching stand](#perching-stand), [Puzzle feeder](#puzzle-feeder), [Rope](#rope), [Salt lick](#salt-lick), [Scratching post](#scratching-post), [Sprinkler](#sprinkler), [Tire swing](#tire-swing)
 
 ## Branch
 **Branches** can be placed horizontally or vertically. They connect to nearby branches, and can be used to build complex climbing structures. Small, organic segments of branch appear on placed blocks randomly.  
@@ -68,6 +68,11 @@ Sixteen climbing vines can be crafted with **4x Jungle Leaves, 4x Vines and 1x I
 Hanging browses work well with [ropes](#rope) and chains, to be mounted from ceilings or ceiling beams of enclosures.  
 A **hay hanging browse** can be crafted with **4x `REDACTED`, 1x [Rope](#rope), and 1x Hay Bale.**  
 A **leaf hanging browse** can be crafted with **4x `REDACTED`, 1x [Rope](#rope), and 1x Jungle Leaves.**
+
+## Heat lamp
+**Heat lamps** are usable by small animals, [[amphibians|List-of-animals-by-type#amphibians]], [[reptiles|List-of-animals-by-type#reptiles]], and other heat-loving zoo residents. Lamps project "heat" in a five-block radius in all directions. After spending 500 ticks in the radius of a heat lamp, animals gain 2 enrichment points.  
+The [heat rock](#heat-rock) is a similar item, used by many of the same animals.  
+Two heat lamps can be crafted with **1x Chain, 1x Redstone Block, 1x Quartz Block, 2x Glass Pane and 2x Quartz Slab.**
 
 ## Heat rock
 **Heat rocks** are usable by small animals, [[amphibians|List-of-animals-by-type#amphibians]], [[reptiles|List-of-animals-by-type#reptiles]] and other heat-loving zoo residents.  
@@ -94,10 +99,25 @@ When placed vertically, rope can be used to mount enrichment blocks such as [tir
 Sixteen ropes can be crafted with **8x String and 1x Iron Nugget.**  
 Rope is a required crafting ingredient for several other items, such as [tire swings](#tire-swing), [hanging browses](#hanging-browse) and [puzzle feeders](#puzzle-feeder).
 
+## Salt lick
+Many species of animal seek out mineral licks, and **salt licks** are a way for keepers to simulate this. The smell of salt, clay, and other nutrient-rich mineral deposits can keep animals entertained and give them necessary nutrients.  
+Salt licks, once placed, are a destructible block similar to vanilla cake, with 10 total uses. By interacting with a salt lick, animals receive 4 enrichment points, as well as restore 1 heart (2 points) of health. As such, they are a practical way to heal animals injured by [[capture|Animal-capture]] or accidents.  
+Two salt licks can be crafted with **2x White Concrete Powder and 1x Stick.** 
+
 ## Scratching post
 **Scratching posts** are a versatile block, and can be used as enrichment by a large majority of animals. Animals can scratch claws or horns on them, rub against them to remove shedding coat or pests, or climb on them.  
 They can be stacked up to make parts of climbable structures, paired with fences and [branches](#branch). As decorative building blocks, scratching posts can be used to make fence posts or support beams for buildings.  
 Scratching posts are crafted with **3x Wood and 6x String.** This recipe yields **8 scratching post blocks.**
+
+## Sprinkler
+The **sprinkler** is a block with a few different spray settings! These settings can be cycled through by sneak right clicking a placed sprinkler.  
+Sprinklers can either be placed on the ground, or upside down on a ceiling block.  
+The sprinkler has to be manually turned on by a right click, or by redstone. When powered on, it sprays **rain or snow particles** or **adds a light fog** within a 10-block radius. While turned on, it provides eligible animals with 2 enrichment points for every 500 ticks they are in its radius.  
+Three sprinklers can be crafted with **1x Tripwire Hook, 1x Dispenser, 1x Water Bucket, and 4x Iron Ingot.**
+### Rain/Mist
+This setting provides a playful spray of water for animals. It can be used to simulate rainforest weather and humidity, give dry-climate animals a way to cool off, or simply be used as a decoration on zoo grounds.
+### Snow
+For many animals who live in temperate or tropical climates, snow is a complete novelty. For animals that live in cold, snowy places, it's a rare treat in captivity. Snow sprinklers can provide this to animals living in zoo exhibits.
 
 ## Tire swing
 The **tire swing** is now larger and more robust compared to its counterpart in ZAWA:Rebuilt, and can be placed in two different configurations.  
@@ -110,6 +130,39 @@ One tire swing can be crafted with **1x [Rope](#rope) and 4x Black Concrete.**
 
 
 # Functional blocks
+> Jump to: [Bug box](#bug-box), [Mussel box](#mussel-box)
+
+## Animal feeders
+**Animal feeders** are blocks used to provide [[food|Animal-care#hunger]] and [[water|Animal-care#thirst]] to animals.  
+Once an animal eats food or drinks water from a feeder block, it saves the location of the block and can find its way back to it as long as it is reachable. Animals receive a saturation boost after eating or drinking, where their stats will not deplete for a short period of time. Animals are more likely to seek out feeder blocks the more hungry or thirsty they are.  
+Feeders have 18 inventory slots for food. When full, feeders show the food contents of their most common food item.  
+Feeders can also be filled with water by right-clicking them with a water bucket. Once filled with water, feeders' inventory cannot be opened, and they act as a non-depletable water source for animals. To remove water from a feeder, right-click it with an empty bucket.  
+All animal feeders can be used by all animal species, but some work better than others for different animals. For example, [[birds|List-of-animals-by-type#birds]] can perch on wall bowls to access them easier, and smaller animals may not be able to reach wall forages placed up high.  
+With some exceptions, most feeders can be used for both food and water. 
+### Food bowl
+**Food bowls** are small, metal "dog bowl" style feeders that are meant to be placed on the ground.  
+Two food bowls can be crafted with **1x Bowl, 2x Iron Ingot, and 3x Black Concrete.**
+### Metal trough
+**Metal troughs** are large, livestock-feed style blocks. They connect when placed next to each other. Connected troughs share one inventory.  
+Four metal troughs can be crafted with **1x Bowl, 3x Iron Nugget, and 5x Iron Nugget.**
+### Pedestal feeder
+**Pedestal feeders** are stone "bird bath" type blocks. When **fruit** is placed in them, they show a special model.  
+One pedestal feeder can be crafted with **1x Stone, 3x Stone Pressure Plate, and 3x Stone Slab.**
+### Stone bowl
+**Stone bowls** are small stone crocks that are meant to be placed on the ground.  
+Two stone bowls can be crafted with **5x Stone and 1x Bowl.**
+### Stone trough
+**Stone troughs** are rustic, brick tiled fixtures. They connect when placed next to each other. Connected troughs share one inventory.  
+Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab and 5x Stone.**
+### Wall bowl
+**Wall bowls** are a sturdy, wall-mounted fixture with an attached wood perch.  
+One wall bowl can be crafted with **1x Food Bowl, 1x Iron Ingot, 1x Log and 2x Iron Nugget.** 
+### Wall forage
+**Wall forages** are wooden boxes with a wire fenced front. They are used to provide roughage for [herbivores](). As such, they only display "grain" and "leaves" textures. Wall forages cannot be filled with water.  
+One wall forage can be crafted with **2x [Wire Fence](https://github.com/Mnesikos/ZAWA/wiki/Bars#wire-fence), 3x Wooden Slab, and 4x Stripped Log.** Because wall forages have wood variants, all of the wood used needs to be the same type.
+### Wooden trough\*
+**Wooden troughs** are hollowed out sideways logs. They are good for keeping a rustic, wilderness look in exhibits.  
+\**Wooden troughs are only available in the [Essentials](https://github.com/Mnesikos/ZAWA/wiki/ZAWA:Essentials-addon) addon.*
 
 ## Bug Box
 The **bug box** is an item used to breed **insects** as animal feed. They appear as several stacked trays of substrate, with veggie scraps inside.  
@@ -124,6 +177,8 @@ Zookeepers will need to find a starting stock of insects to start a bug box farm
 ### Farming
 Once a starting insect is found, the player must place one insect, as well as one or multiple feed items, in the bug box. One feed item is enough for eight "breeding attempts," which have a 50% chance of generating a new insect item on each use. One attempt to create a new insect happens per 1000 ticks. Up to a whole stack of food can be placed in the box to fuel a colony.  
 The bug box has 5 slots to "breed" insects into, and each can store one stack of bugs.
+
+## Mussel box
 
 
 > Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
