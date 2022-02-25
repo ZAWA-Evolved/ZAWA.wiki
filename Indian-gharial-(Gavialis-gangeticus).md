@@ -13,7 +13,7 @@ Another flawless remodel from 2.1, the Indian gharial is returning to Evolved! W
 ### Spawns in
 
 ### Native Habitat Range
-Bangladesh; India and Nepal. Also used to inhabit Bhutan, Myanmar, and Pakistan before population losses.
+Bangladesh, India, and Nepal. Also used to inhabit Bhutan, Myanmar, and Pakistan before population losses.
 
 ### Conservation status
 Critically endangered 
