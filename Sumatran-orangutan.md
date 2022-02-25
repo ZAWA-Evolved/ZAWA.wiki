@@ -9,6 +9,9 @@ The Indonesian island of Sumatra
 ### Conservation status
 Critically endangered
 
+### Temperament
+Defensive
+
 ### Kibble
 Omnivore
 
