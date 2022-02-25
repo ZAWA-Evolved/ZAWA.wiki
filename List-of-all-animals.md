@@ -5,10 +5,10 @@ Species variants of animals are listed, but not breed-only colors.
 ## ZAWA: Evolved 1.0.0
 * `REDACTED`
 * `REDACTED`
-* [[Indian gharial|Indian gharial (Gavialis gangeticus)]]
-* [[Red panda|Red panda (Ailurus fulgens)]]
-* [[Komodo dragon|Komodo dragon (Varanus komodoensis)]]
-* [[Sumatran orangutan|Sumatran orangutan (Pongo abelii)]]
+* [[Indian gharial]]
+* [[Red panda]]
+* [[Komodo dragon]]
+* [[Sumatran orangutan]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -19,8 +19,8 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* [[Coquerel's sifaka|Coquerel's sifaka (Propithecus coquereli)]]
-* [[Mandrill|Mandrill (Mandrillus sphinx) ]]
+* [[Coquerel's sifaka]]
+* [[Mandrill]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -29,8 +29,8 @@ Species variants of animals are listed, but not breed-only colors.
 * [[African wild dog|African-wild-dog]]
 * `REDACTED`
 * `REDACTED`
-* [[Koala|Koala (Phascolarctos cinereus) ]]
-* [[Red kangaroo|Red kangaroo (Macropus rufus) ]]
+* [[Koala]]
+* [[Red kangaroo]]
 * [[Kakapo|Kakapo]]
 * `REDACTED`
 * `REDACTED`
@@ -43,7 +43,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* [[Bald eagle|Bald eagle (Haliaeetus leucocephalus) ]]
+* [[Bald eagle]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -52,15 +52,15 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * [[Sea lion|Sea-lion]] (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
-* [[Emperor penguin|Emperor penguin (Aptenodytes forsteri)]]
+* [[Emperor penguin]]
 * [[African lake cichlid|African-lake-cichlid]] (Aulonocara sp. orange blotched, Demason’s cichlid, dogtooth cichlid, duboisi cichlid, electric yellow cichlid, Haplochromis nyererei, maingano cichlid, red zebra cichlid, red top zebra cichlid, yellow peacock cichlid)
 * [[Betta|Betta]] (Betta splendens, Betta hendra, Betta macrostoma, Betta rutilans, Betta mahachaiensis, Betta brownorum)
-* [[Brown rat|Brown rat (Rattus norvegicus) ]]
+* [[Brown rat]]
 * [[Butterfly|Butterfly]] (monarch, green hairstreak, red admiral, cabbage white, Eastern tiger swallowtail, black swallowtail, cloudless sulphur, blue morpho, zebra swallowtail, tawny emperor, checkered white)
 * [[Dottyback|Dottyback]] (blue-striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, surge dottyback)
 * [[Gramma|Gramma]] (golden basslet, black cap basslet, royal gramma, yellow lined basslet)
 * [[Corydoras catfish]] (green corydoras, panda corydoras, gold corydoras, julii corydoras, skunk corydoras)
-* [[Honey bee|Honey bee (Apis mellifera)]]
+* [[Honey bee]]
 * [[Marine angelfish|Marine-angelfish]] (Annularis angelfish, bicolor angelfish, blueface angelfish, emperor angelfish, flame angelfish, lemonpeel angelfish, majestic angelfish, peppermint angelfish)
 * [[Praying mantis|Praying-mantis]] (African mantis, Chinese mantis, devil’s flower mantis, European mantis, ghost mantis, orchid mantis)
 * [[Salmon|Salmon]] (ocean phase, freshwater phase)
