@@ -20,7 +20,7 @@ Whether or not a breeding is successful, there will be a cooldown time until bot
 
 All animals have a **fertility**, defined per species. This is meant to simulate challenges of breeding animals in captivity, such as limited gene pools, intra-animal conflict, and preference for conditions that are hard to replicate.
 
-Rarity and fertility don't always coincide (very endangered primates like the [[Sumatran orangutan]], for example, are Prolific breeders), so it's always a good idea to double check.
+Rarity and fertility don't always coincide, so it's always a good idea to double check.
 
 Fertility comes in four stages: **Prolific, good, fair, and poor.**
 * **Prolific** breeders have a 100% success rate on every breeding attempt. Animals like big cats and large primates, who breed well in captivity with little effort (or often have unwanted pregnancies and eggs) are considered prolific. They are easy to breed for beginner zookeepers, provided their basic needs are met.
