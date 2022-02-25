@@ -1,7 +1,7 @@
 Hornbills are large, omnivorous birds, with several species across Africa and Asia. They fit a very similar ecological niche to South American toucans, with large beaks that can grab far-hanging fruit and forage. Just like many other exotic birds, hornbills are frequent victims of the exotic animal trade, and are also endangered by palm oil deforestation.
 
 ### Species variants
-Great Indian hornbill (Buceros bicornis), Jackson’s hornbill (Tockus jacksoni), Palawan hornbill (Anthracoceros marchei), red-billed hornbill (Tockus erythrorhynchus), rhinoceros hornbill (Buceros rhinoceros), trumpeter hornbilll (Bycanistes bucinator), wreathed hornbill (Rhyticeros undulatus), wrinkled hornbill (Rhabdotorrhinus corrugatus), yellow-billed hornbill (Tockus leucomelas)
+Great Indian hornbill (*Buceros bicornis*), Jackson’s hornbill (*Tockus jacksoni*), Palawan hornbill (*Anthracoceros marchei*), red-billed hornbill (*Tockus erythrorhynchus*), rhinoceros hornbill (*Buceros rhinoceros*), trumpeter hornbilll (*Bycanistes bucinator*), wreathed hornbill (*Rhyticeros undulatus*), wrinkled hornbill (*Rhabdotorrhinus corrugatus*), yellow-billed hornbill (*Tockus leucomelas*)
 
 ### Native to
 Hornbills are found throughout Africa and Asia.
@@ -40,7 +40,7 @@ Omnivore
 Medium
 
 ### Drops
-Small Meat, Feather x2
+Small meat, feather x2
 
 ### Special Features
 Flying, chatting, holdable.
