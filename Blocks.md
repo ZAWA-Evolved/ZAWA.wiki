@@ -66,8 +66,8 @@ Sixteen climbing vines can be crafted with **4x Jungle Leaves, 4x Vines and 1x I
 ## Hanging browse
 **Hanging browses** come in two variations: hay and leafy. Both act the same, can be used by the same animals, and are only different aesthetically. When used by an animal, the hanging browse yields 7 enrichment points.  
 Hanging browses work well with [ropes](#rope) and chains, to be mounted from ceilings or ceiling beams of enclosures.  
-A **hay hanging browse** can be crafted with **4x `REDACTED`, 1x [Rope](#rope), and 1x Hay Bale.**  
-A **leaf hanging browse** can be crafted with **4x `REDACTED`, 1x [Rope](#rope), and 1x Jungle Leaves.**
+A **hay hanging browse** can be crafted with **4x [[Yellow bamboo|Plants#bamboo]], 1x [Rope](#rope), and 1x Hay Bale.**  
+A **leaf hanging browse** can be crafted with **4x [[Yellow bamboo|Plants#bamboo]], 1x [Rope](#rope), and 1x Jungle Leaves.**
 
 ## Heat lamp
 **Heat lamps** are usable by small animals, [[amphibians|List-of-animals-by-type#amphibians]], [[reptiles|List-of-animals-by-type#reptiles]], and other heat-loving zoo residents. Lamps project "heat" in a five-block radius in all directions. After spending 500 ticks in the radius of a heat lamp, animals gain 2 enrichment points.  
@@ -76,8 +76,8 @@ Two heat lamps can be crafted with **1x Chain, 1x Redstone Block, 1x Quartz Bloc
 
 ## Heat rock
 **Heat rocks** are usable by small animals, [[amphibians|List-of-animals-by-type#amphibians]], [[reptiles|List-of-animals-by-type#reptiles]] and other heat-loving zoo residents.  
-Unlike the `REDACTED`, heat rocks have a very small interaction radius, and animals must be in direct contact with the block to gain any benefit from it. After spending 500 ticks in contact with a heat rock, animals gain 2 enrichment points.  
-The `REDACTED` is a similar item, used by many of the same animals.  
+Unlike the [heat lamp](#heat-lamp), heat rocks have a very small interaction radius, and animals must be in direct contact with the block to gain any benefit from it. After spending 500 ticks in contact with a heat rock, animals gain 2 enrichment points.  
+The [heat lamp](#heat-lamp) is a similar item, used by many of the same animals.  
 One heat rock can be crafted with **1x Redstone Block, 2x Stone and 3x Stone Slab.**
 
 ## Perching stand
@@ -168,7 +168,7 @@ One wall forage can be crafted with **2x [Wire Fence](https://github.com/Mnesiko
 The **bug box** is an item used to breed **insects** as animal feed. They appear as several stacked trays of substrate, with veggie scraps inside.  
 Bug boxes are slightly less than a block tall, and can be stacked and placed next to each other while functioning as normal. They are one of the first steps of a sustainable zoo food chain.  
 Bug boxes are almost entirely necessary to feed [[insectivore|Insectivore-diet]] animals, as feeder insects are otherwise rare items obtained by breaking rare blocks. Many [[ambient|Ambient]] animals also use feeder insects to breed.  
-The bug box has a shellfish-farming counterpart called the `REDACTED`.
+The bug box has a shellfish-farming counterpart called the [mussel box](#mussel-box).
 ### Insects
 Zookeepers will need to find a starting stock of insects to start a bug box farm. There are three options, which are all found in different locations and fed different items.  
 **Earthworms** can be found by breaking birch, spruce and dark oak [hollow logs](#hollow-log). They can be fed most organic items, including **apples, carrots, potatoes, beetroot, wheat, and seeds.**  
