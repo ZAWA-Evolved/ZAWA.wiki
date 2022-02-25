@@ -9,6 +9,8 @@ Bhutan; China; India; Myanmar; Nepal
 ### Conservation status
 Endangered
 
+### Temperament
+
 ### Kibble
 
 
