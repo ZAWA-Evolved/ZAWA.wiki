@@ -1,18 +1,54 @@
 needs description
 
+### Kibble
+
+
+### Size
+
+
+### Fertility
+
+
+### Breeding item
+
+
+### Litter size
+
+
+### Health (in hearts)
+
+
+### Damage (in hearts)
+
+
+### Diet
+
+
 ### Speed
+
 
 ### Drops
 
+
 ### Special Features
+
 
 ### Enrichment Items
 
+
 ### Sex ratio (male first)
 
-### Spawns in
 
-### Habitat Range
+### Rarity
+
+
+### Group size
+
+
+### Biome Range
+
+
+### Native to
 Bhutan; China; India; Myanmar; Nepal
 
 ### Conservation status
