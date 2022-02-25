@@ -3,11 +3,11 @@ This is a list of animals by their real-life conservation status.
 It's important to remember that other countries and territories may have different criteria and rankings for species. The classifications in the [[data book|Items#Data-book]], as well as the ones on this page, are based on the IUCN's [red list](https://www.iucnredlist.org/) system, which are generally the most accurate.
 
 ### Critically Endangered
-* [[Coquerel's sifaka]] (Propithecus coquereli)
-* [[Indian gharial]] (Gavialis gangeticus)
+* [[Coquerel's sifaka|Coquerel's sifaka (Propithecus coquereli)]] (Propithecus coquereli)
+* [[Indian gharial|Indian gharial (Gavialis gangeticus)]] (Gavialis gangeticus)
 * [[Kakapo]] (Strigops habroptila)
 * [[Brown spider monkey|spider monkey]] (Ateles hybridus)
-* [[Sumatran orangutan]] (Pongo abelii)
+* [[Sumatran orangutan|Sumatran orangutan (Pongo abelii)]] (Pongo abelii)
 * [[Betta hendra|betta]]
 * [[Betta rutilans|betta]]
 * [[Maingano cichlid|african lake cichlid]] (Melanochromis cyaneorhabdos)
@@ -16,9 +16,9 @@ It's important to remember that other countries and territories may have differe
 ### Endangered
 * [[African wild dog]] (Lycaon pictus)
 * [[Grevy's zebra]] (Equus grevyi)
-* [[Wrinkled hornbill|hornbill]](Rhabdotorrhinus corrugatus)
-* [[Komodo dragon]] (Varanus komodoensis)
-* [[Red panda]] (Ailurus fulgens)
+* [[Wrinkled hornbill|hornbill]] (Rhabdotorrhinus corrugatus)
+* [[Komodo dragon|Komodo dragon (Varanus komodoensis)]] (Varanus komodoensis)
+* [[Red panda (Ailurus fulgens)]] (Ailurus fulgens)
 * [[Australian sea lion|sea lion]] (Neophoca cinerea)
 * [[Black-headed spider monkey|spider monkey]] (Ateles fusciceps)
 * [[White-bellied spider monkey|spider monkey]] (Ateles belzebuth)
@@ -30,8 +30,8 @@ It's important to remember that other countries and territories may have differe
 * [[Palawan hornbill|hornbill]] (Anthracoceros marchei)
 * [[Rhinoceros hornbill|hornbill]] (Buceros rhinoceros)
 * [[Wreathed hornbill|hornbill]] (Rhyticeros undulatus)
-* [[Mandrill]] (Mandrillus sphinx)
-* [[Koala]] (Phascolarctos cinereus)
+* [[Mandrill|Mandrill (Mandrillus sphinx) ]] (Mandrillus sphinx)
+* [[Koala|Koala (Phascolarctos cinereus) ]] (Phascolarctos cinereus)
 * [[Red-faced spider monkey|spider monkey]] (Ateles paniscus)
 * [[Betta splendens|betta]] 
 * [[Betta macrostoma|betta]]
@@ -40,7 +40,7 @@ It's important to remember that other countries and territories may have differe
 * [[Duboisi cichlid|african lake cichlid]] (Tropheus dubois)
 
 ### Near Threatened
-* [[Emperor penguin]] (Aptenodytes forsteri)
+* [[Emperor penguin|Emperor penguin (Aptenodytes forsteri)]] (Aptenodytes forsteri)
 * [[Chilean flamingo|flamingo]] (Phoenicopterus chilensis) 
 * [[James' flamingo|flamingo]] (Phoenicoparrus jamesi)
 * [[Lesser flamingo|flamingo]] (Phoeniconaias minor)
@@ -49,15 +49,15 @@ It's important to remember that other countries and territories may have differe
 * [[Panda corydoras|Corydoras catfish]] (Corydoras panda)
 
 ### Least Concern
-* [[Bald eagle]] (Haliaeetus leucocephalus)
-* [[Brown rat]] (Rattus norvegicus)
+* [[Bald eagle|Bald eagle (Haliaeetus leucocephalus) ]] (Haliaeetus leucocephalus)
+* [[Brown rat|Brown rat (Rattus norvegicus) ]] (Rattus norvegicus)
 * [[American flamingo|flamingo]] (Phoenicopterus ruber)
 * [[Greater flamingo|flamingo]] (Phoenicopterus roseus)
 * [[Jackson's hornbill|hornbill]] (Tockus jacksoni)
 * [[Red-billed hornbill|hornbill]] (Tockus erythrorhynchus)
 * [[Trumpeter hornbill|hornbill]] (Bycanistes bucinator)
 * [[Yellow-billed hornbill|hornbill]] (Tockus leucomelas)
-* [[Red kangaroo]] (Macropus rufus)
+* [[Red kangaroo|Red kangaroo (Macropus rufus) ]] (Macropus rufus)
 * [[Californian sea lion|sea lion]] (Zalophus californianus)
 * [[Green hairstreak butterfly|butterfly]] (Callophrys rubi)
 * [[Red hairstreak butterfly|butterfly]] (Vanessa atalanta)
@@ -103,7 +103,7 @@ It's important to remember that other countries and territories may have differe
 * [[Blue morpho butterfly|butterfly]] (Morpho peleides)
 * [[Splendid dottyback|dottyback]] (Manonichthys splendens) 
 * [[Golden basslet|gramma]] (Gramma dejongi)
-* [[Honey bee]] (Apis mellifera)
+* [[Honey bee|Honey bee (Apis mellifera) ]] (Apis mellifera)
 * [[Devil's flower mantis|praying mantis]] (Idolomantis diabolica)
 * [[Ghost mantis|praying mantis]] (Phyllocrania paradoxa) 
 * [[Orchid mantis|praying mantis]] (Hymenopus coronatus)
