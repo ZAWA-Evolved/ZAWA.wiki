@@ -89,6 +89,9 @@ Some animals have **species variants.** Animals such as [[macaws|macaw]], `REDAC
 ## Fertility
 
 
+## Speed
+
+
 ## Behaviors
 Some animal species display special **behaviors.** Whether it's a fun animation that guests will want to see, or a habit like climbing or swimming that may cause containment issues, keepers should study up on animals' behavior.  
 Many behaviors are listed on animals' wiki pages, and indicated as icons in their [[data book|Items#data-book]] profile.
