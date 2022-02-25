@@ -13,7 +13,7 @@ Critically endangered
 [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive)
 
 ### Kibble
-[[Omnivore]]
+[Omnivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble)
 
 ### Size
 [Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
@@ -34,7 +34,7 @@ Melon block
 3
 
 ### Diet
-Herbivore
+[Herbivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
 Medium
