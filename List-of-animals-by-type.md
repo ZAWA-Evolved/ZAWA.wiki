@@ -60,7 +60,7 @@ Stuff with scales.
 
 ### Rodents and other small animals
 Is it small, furry, and smaller than a bread box?
-* [[Asian small clawed otter†]]
+* [[Asian small clawed otter†|Lil-Critters-addon#]]
 * [[Brown rat]]
 * [[Opossum†|Lil-Critters-addon#Opossum]]
 * [[Raccoon†|Lil-Critters-addon#Raccoon]]
