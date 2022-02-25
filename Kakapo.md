@@ -22,7 +22,7 @@ Critically Endangered
 [Poor](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Breeding item
-[[Sweet berries]]
+Sweet berries
 
 ### Litter size
 1-2
@@ -37,7 +37,7 @@ Critically Endangered
 [Frugivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
-Slow
+[Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Drops
 [[Small meat]], [[feather]] x2
@@ -58,4 +58,4 @@ Super Rare
 1-2
 
 ### Biome Range 
-Wet Forest
+Wet forest.
