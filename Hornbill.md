@@ -58,4 +58,4 @@ Uncommon
 2-3
 
 ### Biome Range
-Tropical Alpine (Great Indian), Deep Rainforest (rhinoceros, Palawan) Wet Rainforest (wreathed, wrinkled) Wet Savanna (Jackson's, red-billed, trumpeter) Dry Savanna (yellow-billed) 
+Tropical alpine (Great Indian), deep rainforest (rhinoceros, Palawan), wet rainforest (wreathed, wrinkled), wet savanna (Jackson's, red-billed, trumpeter), dry savanna (yellow-billed) 
