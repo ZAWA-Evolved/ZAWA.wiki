@@ -9,7 +9,7 @@ Bangladesh, India, and Nepal. Also used to inhabit Bhutan, Myanmar, and Pakistan
 ### Conservation status
 Critically endangered
 
-###Temperament
+### Temperament
 
 ### Kibble
 
