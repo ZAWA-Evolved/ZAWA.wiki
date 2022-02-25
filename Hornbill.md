@@ -10,10 +10,10 @@ Hornbills are found throughout Africa and Asia.
 Some species of hornbills are more threatened than others. Find the conservation status of individual hornbill species featured in ZAWA: Evolved on the [[list of animals by conservation status|List of animals by conservation status]].
 
 ### Temperament
-Neutral
+[Neutral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament)
 
 ### Kibble
-Omnivore
+[Omnivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble)
 
 ### Size
 [Small](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
@@ -34,7 +34,7 @@ Apple
 0.5
 
 ### Diet
-Omnivore
+[Omnivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
 Medium
