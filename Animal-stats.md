@@ -1,6 +1,20 @@
+## Diet
+
+
+## Fertility
+
+
+## Kibble
+**Kibble** is needed to tame ZAWA animals. Down from ZAWA: Rebuilt, ZAWA: Evolved only has 5 types of craftable kibble.
+
+
 ## Name
 **Naming animals** is not necessary, but may help keepers keep track of individual animals. Also, if you were a zoo animal, wouldn't you want a name?  
 Tamed animals can be renamed from their individual [[data book|Items#Data-book]] profile. Using a name tag item is not necessary.
+
+
+
+## Rarity
 
 
 ## Sex
@@ -10,20 +24,13 @@ Some animals also use **sexed spawning.** Males or females may be more common, u
 
 
 ## Size
-**Size** is a stat that defines several other animal attributes, such as [[hunger|animal-care#hunger]] and `REDACTED`.  
+**Size** is a stat that defines several other animal attributes, such as [[hunger|animal-care#hunger]] and [[gestation time|Animal-breeding]].  
 The size stat directly correlates to an animal's real-life size, and can be assumed with some accuracy without the use of the [[data book|Items#Data-book]]. Animals are categorized into five different sizes: **tiny, small, medium, large, and giant.**  
 [[Ambient]] is technically a size but is never applied to full ZAWA animals.  
 A list of animals by size can be found [[here|List-of-animals-by-size]].
 
-#### `REDACTED`
-`REDACTED` defines `REDACTED`. The larger the animal, the larger the `REDACTED`.
-1. **Giant:** 
-2. **Large:** 
-3. **Medium:**
-4. **Small:**
-5. **Tiny:**
 
-If `REDACTED` and `REDACTED`, remember that `REDACTED` have different `REDACTED` and not every `REDACTED` will result in `REDACTED`.
+## Speed
 
 
 ## Temperament
@@ -69,29 +76,10 @@ Most single-species animals have 3-5 variants. These variants have different col
 When two parents of different colors are bred together, the baby will randomly generate as one of the two, and if applicable, possibly a breed-only color.
 
 
-#### Breed-only variants
-Some animals have special **breed-only variants.** Breed-only variants do not spawn naturally and only appear rarely when a keeper breeds two tamed animals. Breed-only variants are colors that can appear in real animals, but only incredibly rarely or only with significant amounts of inbreeding. Other than looking special, breed-only variants do not have any extra perks or attributes.  
-Generally, the chance of a baby animal spawning as a breed-only color is 5%.  
-White `REDACTED`, white `REDACTED`, and domestic color morphs of [[African cichlid]] are examples of breed-only variants in Evolved. 
+#### Captive-bred variants
+Some animals have special **captive-bred variants.** Captive-bred variants do not spawn naturally and only appear rarely when a keeper breeds two tamed animals. These variants are colors that can appear in real animals, only incredibly rarely or with significant amounts of inbreeding. Other than looking special, captive-bred variants do not have any extra perks or attributes.  
+Generally, the chance of a baby animal spawning as a captive-bred color is 5%. This chance raises significantly if one or both parents are also a captive-bred variant, as they are more likely to pass their colors to their children.
 
 
 #### Species Variants
-Some animals have **species variants.** Animals such as [[macaws|macaw]], `REDACTED`, and [[sea lions|sea-lion]] have several different species that can spawn under the same entity. Different species variants generally spawn in different biomes. Species variants can be bred together, and the species of the baby will be chosen randomly.
-
-
-## Kibble
-**Kibble** is needed to tame ZAWA animals. Down from ZAWA: Rebuilt, ZAWA: Evolved only has 5 types of craftable kibble. 
-
-
-## Diet
-
-
-## Fertility
-
-
-## Speed
-
-
-## Behaviors
-Some animal species display special **behaviors.** Whether it's a fun animation that guests will want to see, or a habit like climbing or swimming that may cause containment issues, keepers should study up on animals' behavior.  
-Many behaviors are listed on animals' wiki pages, and indicated as icons in their [[data book|Items#data-book]] profile.
+Some animals have **species variants.** These animals have several different species that can spawn under the same entity. Different species variants generally spawn in different biomes. Species variants can be bred together, with normal variant-passing rules.
