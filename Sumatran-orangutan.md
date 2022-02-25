@@ -58,4 +58,4 @@ Rare
 1
 
 ### Biome Range
-Deep Rainforest
+Deep rainforest
