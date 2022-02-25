@@ -1,16 +1,54 @@
+Sumatran orangutans are one of three species of orangutan, and orangutans as a whole are the only great ape that lives in Asia. These massive apes can weigh hundreds of pounds, but are peaceful, sensitive and intelligent. Baby orangutans stay with their mothers for years, and mothers teach them over a hundred varieties of plants that are safe for them to eat. All species of orangutan are sexually dimorphic, with males being much, much larger. The palm oil industry is the biggest threat to orangutans, and less than 14,000 remain in the wild. 
+
+### Kibble
+Omnivore
+
+### Size
+Medium 
+
+### Fertility
+Prolific
+
+### Breeding item
+Melon block
+
+### Litter size
+1
+
+### Health (in hearts)
+13
+
+### Damage (in hearts)
+3
+
+### Diet
+Herbivore
 
 ### Speed
+Medium
 
 ### Drops
+Medium meat x2
 
 ### Special Features
+Climbing, Piglin Trading, Hanging Under Blocks
 
 ### Enrichment Items
+Scented Ball, Rope, Vine, Tire Swing, Hanging Browse, Puzzle Feeder, Apple Ice Treat, Climbing Post
 
 ### Sex ratio (male first)
+1:3
 
-### Spawns in
+### Rarity
+Rare
 
-### Habitat Range
+### Group size
+1
+
+### Biome Range
+
+### Native to
+The Indonesian island of Sumatra
 
 ### Conservation status
+Critically endangered
