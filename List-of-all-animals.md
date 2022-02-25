@@ -19,7 +19,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* [[Coquerel's sifaka|Coquerel's-Sifaka]]
+* [[Coquerel's sifaka|Coquerel's sifaka (Propithecus coquereli)]]
 * [[Mandrill|Mandrill]]
 * `REDACTED`
 * `REDACTED`
