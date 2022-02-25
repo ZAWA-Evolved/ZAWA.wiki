@@ -9,7 +9,7 @@ Like many predators, African wild dogs are threatened by habitat fragmentation, 
 sub-Saharan Africa
 
 ### Conservation status
-Endangered.
+Endangered
 
 ### Temperament
 [Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament)
