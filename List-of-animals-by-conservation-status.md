@@ -45,7 +45,8 @@ It's important to remember that other countries and territories may have differe
 * [[James' flamingo|flamingo]] (Phoenicoparrus jamesi)
 * [[Lesser flamingo|flamingo]] (Phoeniconaias minor)
 * [[Steller's sea lion|sea lion]] (Eumetopias jubatus)
-* [[Mexican red knee tarantula|tarantula]] (Brachypelma smithiZ)
+* [[Mexican red knee tarantula|tarantula]] (Brachypelma smithiz)
+* [[Panda corydoras|Corydoras catfish]] (Corydoras panda)
 
 ### Least Concern
 * [[Bald eagle]] (Haliaeetus leucocephalus)
@@ -120,7 +121,7 @@ It's important to remember that other countries and territories may have differe
 * [[Green bottle blue|tarantula]] (Chromatopelma cyaneopubescens)
 * [[King baboon tarantula|tarantula]] (Pelinobius muticus)
 * [[Western desert tarantula|tarantula]] (Aphonopelma chalcodes)
-* [[Green corydoras|Corydoras catfish]] (
-|Corydoras catfish]]
-|Corydoras catfish]]
-|Corydoras catfish]]
+* [[Green corydoras|Corydoras catfish]] (Corydoras aeneus)
+* [[Gold corydoras|Corydoras catfish]] (Corydoras sp. CW010)
+* [[Julii corydoras|Corydoras catfish]] (Corydoras julii)
+* [[Skunk corydoras|Corydoras catfish]] (Corydoras arcuatus)
