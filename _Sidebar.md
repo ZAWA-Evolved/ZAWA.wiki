@@ -1,20 +1,21 @@
 ### **[Home](Home)**
 
 # **[Animals](Animals-listed-by-attributes)**
-- [Breeding](Animal-breeding)
-- [Capture](Animal-capture)
-- [Care](Animal-care)
-- [Stats](Animal-stats)
-- [Taming](Taming)
+- [[Behavior]]
+- [[Breeding|Animal-breeding]]
+- [[Capture|Animal-capture]]
+- [[Care|Animal-care]]
+- [[Stats|Animal-stats]]
+- [[Taming]]
 
-### **[NPCs](NPCs)**
+### **[[NPCs]]**
 
-### [Plants](Plants)
+### [[Plants]]
 
-### [Blocks](Blocks)
+### [[Blocks]]
 
-### [Items](Items)
+### [[Items]]
 
-### [Advancements](Advancements)
+### [[Advancements]]
 
-#### [Addons](Addons), [Compatible Mods](Compatible-mods), and [Data packs](Data-packs)
+#### [[Addons]], [[Compatible Mods]], and [[Data packs]]
