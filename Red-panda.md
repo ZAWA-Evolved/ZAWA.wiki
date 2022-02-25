@@ -1,15 +1,16 @@
 needs description
 
 ### Scientific name
-Ailurus fulgens
+*Ailurus fulgens*
 
 ### Native to
-Bhutan; China; India; Myanmar; Nepal
+Bhutan; China; India; Myanmar; Nepal.
 
 ### Conservation status
 Endangered
 
 ### Temperament
+
 
 ### Kibble
 
