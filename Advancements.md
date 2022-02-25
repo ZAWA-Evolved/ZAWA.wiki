@@ -35,7 +35,7 @@ For the purposes of this advancement, "every single animal" counts as one of eac
 **This Isn't For Volleyball?** is earned by capturing an animal in a [[seine net|Animal-capture#seine-net]].
 
 
-## Animal Husbandry
+## Animal husbandry
 
 
 ## Items and crafting
