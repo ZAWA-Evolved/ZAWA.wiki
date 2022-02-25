@@ -37,7 +37,7 @@ Apple
 [Omnivore](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
 
 ### Speed
-Medium
+[Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Drops
 [[Small meat]], [[feather]] x2
