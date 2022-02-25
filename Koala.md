@@ -37,13 +37,13 @@ Vulnerable
 [[Eucalyptus]]
 
 ### Speed
-Slow
+[Slow](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
 
 ### Drops
 [[Small meat]]
 
 ### Special Features
-Climbing, holdable
+Climbing, holdable.
 
 ### Enrichment Items
 [[Scented ball]], [[rope]], [[vine]], [[tire swing]], [[hanging browse]], [[apple ice treat]], [[climbing post]].
@@ -58,4 +58,4 @@ Uncommon
 1
 
 ### Biome Range
-Dry Forest
+Dry forest
