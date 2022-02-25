@@ -1,13 +1,13 @@
 Komodo dragons are the largest living lizards and live exclusively on four islands around Indonesia. Komodos are great hunters, but the mechanism of their success has been a hot topic for years. As it turns out, they're venomous! 
 
+### Scientific name
+*Varanus komodoensis*
+
 ### Native to
 Indonesia
 
 ### Conservation status
 Endangered
-
-### Scientific name
-Varanus komodoensis
 
 ### Temperament
 
