@@ -8,11 +8,11 @@ Two animals tamed by different players can breed, if both are put "in the mood" 
 
 All animals, excluding [[ambients|Ambient]] (which breed instantly, but still have a cooldown period), have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
 
-1. Giant: 
-2. Large: 
-3. Medium: 
-4. Small: 
-5. Tiny: 
+1. **Giant**: 
+2. **Large**: 
+3. **Medium**: 
+4. **Small**: 
+5. **Tiny**: 
 
 Whether or not a breeding is successful, there will be a cooldown time until both parent animals are able to breed again.
 
