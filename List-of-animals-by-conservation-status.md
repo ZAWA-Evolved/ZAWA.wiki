@@ -120,3 +120,7 @@ It's important to remember that other countries and territories may have differe
 * [[Green bottle blue|tarantula]] (Chromatopelma cyaneopubescens)
 * [[King baboon tarantula|tarantula]] (Pelinobius muticus)
 * [[Western desert tarantula|tarantula]] (Aphonopelma chalcodes)
+* [[Green corydoras|Corydoras catfish]] (
+|Corydoras catfish]]
+|Corydoras catfish]]
+|Corydoras catfish]]
