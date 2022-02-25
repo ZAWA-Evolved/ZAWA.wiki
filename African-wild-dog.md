@@ -20,7 +20,7 @@ Wild dogs have 9 hearts (18 points) of health, can deal 3 hearts (6 points) of d
 
 Wild dogs are [[medium|Animal-stats#size]] animals with moderate food needs. They eat a [[large carnivore|Diets#Large-carnivore]] diet, consisting of large animal prey. When planning to keep African wild dogs, don't forget to factor in their large group size.
 
-African wild dogs can use the [[scented ball|Scented-ball]], [[scratching post|Scratching-post]], [[heat rock|Heat-rock]], [[sprinkler|Sprinkler]], and [[beef ice treat|Ice-treat#beef-ice-treat]] enrichment items.
+African wild dogs can use the [[scented ball|Items#scented-ball]], [[scratching post|Blocks#Scratching-post]], [[heat rock|Blocks#Heat-rock]], [[sprinkler|Blocks#Sprinkler]], and [[beef ice treat|Items#ice-treats]] enrichment items.
 
 African wild dogs have [[prolific|Animal-breeding]] fertility, and can be bred with **large meat**. As medium-sized animals they have a gestation time of (unimplemented) ticks, and give birth to 4-5 pups.
 
@@ -32,15 +32,15 @@ Like many other large canines, African wild dogs are social animals and should b
 
 Enclosures for African wild dogs should be large enough to accommodate as many pups as the keeper anticipates: up to two dozen adult animals is a good range. They are active, intelligent animals and regularly patrol around enclosures and perimeters of fences.
 
-As powerful, pack-hunting carnivores, mixed species exhibits with African wild dogs are not recommended. They are opportunistic predators. A single dog may kill [hornbills]() or [parrots](https://github.com/Mnesikos/ZAWA/wiki/List-of-animals-by-type#parrots), and a large pack may gang up on animals as large as [giraffes](). 
+As powerful, pack-hunting carnivores, mixed species exhibits with African wild dogs are not recommended. They are opportunistic predators. A single dog may kill [[hornbills|hornbill]] or [[parrots|List-of-animals-by-type#parrots]], and a large pack may gang up on animals as large as [[giraffes|giraffe]]. 
 
-Wild dogs do not climb or jump fences, but may attempt to climb exhibit features while exploring, or when hungry may go after other tamed animals. Build fences at least 2 high, with an inward overhang to prevent jumping. [Wire fence](https://github.com/Mnesikos/ZAWA/wiki/Bars#wire-fence) is a good option that allows guests and keepers to see in, and curious canines to see out.
+Wild dogs do not climb or jump fences, but may attempt to climb exhibit features while exploring, or when hungry may go after other tamed animals. Build fences at least 2 high, with an inward overhang to prevent jumping. [[Wire fence|Blocks#wire-fence]] is a good option that allows guests and keepers to see in, and curious canines to see out.
 
-African wild dogs are playful, social animals that appreciate new toys and exhibit features, and lots of places to run and hide from other pack members while playing. Working rock ledges, fallen trees and small caves into landscaping gives the dogs something to do. [Hollow logs](https://github.com/Mnesikos/ZAWA/wiki/Hollow-log) and [tire swings](https://github.com/Mnesikos/ZAWA/wiki/Tire-swing) are also great options. An entire pack may gang up on a [scented ball](https://github.com/Mnesikos/ZAWA/wiki/Scented-ball). 
+African wild dogs are playful, social animals that appreciate new toys and exhibit features, and lots of places to run and hide from other pack members while playing. Working rock ledges, fallen trees and small caves into landscaping gives the dogs something to do. [[Hollow logs|Blocks#Hollow-log]] and [[tire swings|Blocks#Tire-swing]] are also great options. An entire pack may gang up on a [[scented ball|Items#scented-ball]]. 
 
-To simulate scrubby savanna, keepers can plant grass, tall grass, [johnson grass](https://github.com/Mnesikos/ZAWA/wiki/Terrestrial-plants#johnson-grass) and dead bushes in wild dog enclosures. Sandstone, red sandstone, or terracotta rocks mixed with grass, dirt, gravel and coarse dirt are good substrate options. 
+To simulate scrubby savanna, keepers can plant grass, tall grass, [[johnson grass|Plants#johnson-grass]] and dead bushes in wild dog enclosures. Sandstone, red sandstone, or terracotta rocks mixed with grass, dirt, gravel and coarse dirt are good substrate options. 
 
-Since wild dogs are defensive carnivores, hungry dogs may be a danger to keepers. When building enclosures, keepers should plan ahead and build a way to feed their African wild dogs with a dispenser or through a [trapdoor](https://github.com/Mnesikos/ZAWA/wiki/Bars) for safety. Though they don't pose as much danger as [big cats](https://github.com/Mnesikos/ZAWA/wiki/List-of-animals-by-type#feline-and-catlike-animals) or [bears](https://github.com/Mnesikos/ZAWA/wiki/List-of-animals-by-type#bears), building a double door or airlock in a keeper area may be wise to prevent several dogs from escaping at once.
+Since wild dogs are defensive carnivores, hungry dogs may be a danger to keepers. When building enclosures, keepers should plan ahead and build a way to feed their African wild dogs with a dispenser or through a [[trapdoor|Blocks#Bars]] for safety. Though they don't pose as much danger as [[big cats|List-of-animals-by-type#feline-and-catlike-animals]] or [[bears|List-of-animals-by-type#bears]], building a double door or airlock in a keeper area may be wise to prevent several dogs from escaping at once.
 
 
 ## Variants
