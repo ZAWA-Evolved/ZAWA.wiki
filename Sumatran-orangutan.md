@@ -10,16 +10,16 @@ The Indonesian island of Sumatra
 Critically endangered
 
 ### Temperament
-Defensive
+[Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#defensive)
 
 ### Kibble
-Omnivore
+[[Omnivore]]
 
 ### Size
-Medium 
+[Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
 
 ### Fertility
-Prolific
+[Prolific](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
 
 ### Breeding item
 Melon block
@@ -40,10 +40,10 @@ Herbivore
 Medium
 
 ### Drops
-Medium meat x2
+[[Medium meat]] x2
 
 ### Special Features
-Climbing, piglin Trading, hanging under blocks
+Climbing, trading, hanging under blocks.
 
 ### Enrichment Items
 [[Scented ball]], [[rope]], [[vine]], [[tire swing]], [[hanging browse]], [[puzzle feeder]], [[apple ice treat]], [[climbing post]]
@@ -58,4 +58,4 @@ Rare
 1
 
 ### Biome Range
-Deep rainforest
+Deep Rainforest
