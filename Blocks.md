@@ -1,7 +1,7 @@
 > Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
 
 # Decorative blocks
-> Jump to: [Acrylic bars](#Acrylic-bars), [Hollow log](#Hollow-log), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Thatch](#thatch), [Wire bars](#Wire-bars), [Zoo bars](#zoo-bars)
+> Jump to: [Acrylic bars](#Acrylic-bars), [Hollow log](#Hollow-log), [Bamboo](#bamboo), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Thatch](#thatch), [Wire bars](#Wire-bars), [Zoo bars](#zoo-bars)
 
 ## Bamboo
 **Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.  
