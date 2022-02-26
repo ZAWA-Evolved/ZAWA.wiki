@@ -3,6 +3,19 @@
 # Decorative blocks
 > Jump to: [Acrylic bars](#Acrylic-bars), [Hollow log](#Hollow-log), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Thatch](#thatch), [Wire bars](#Wire-bars), [Zoo bars](#zoo-bars)
 
+## Bamboo
+**Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.  
+Four bamboo blocks can be crafted with **4x [[Bamboo|Plants#bamboo]] of the same variety.**  
+Bamboo can be crafted into **slabs, doors, fences, fence gates, and trapdoors.**  
+#### Bamboo door
+**Bamboo doors** and **bamboo trapdoors** behave identically to vanilla wooden doors and trapdoors. They can be opened without the use of redstone by the player.  
+One bamboo door can be crafted with **6x [[Bamboo|Plants#bamboo]] of the same variety.**  
+Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo|Plants#bamboo]] of the same variety..**
+#### Bamboo fence
+**Bamboo fences** and **bamboo gates** are functional barriers.  
+Six bamboo fences can be crafted with **6x [[Bamboo|Plants#bamboo]] of the same variety.**  
+One bamboo gate can be crafted with **1x Bamboo Fence and 2x Bamboo of the same variety.**
+
 ## Bars
 **Bars** are a staple building block for ZAWA, since early versions of Rebuilt.  
 Bars come in four variants: **acrylic, steel, wire, and zoo.** All of these blocks share the same features.
@@ -46,8 +59,9 @@ One rope fence gate can be crafted with **1x Rope Fence and 2x Stick.**
 Four thatch blocks can be crafted with **1x String and 4x [[Yellow Bamboo|Plants#bamboo]].**  
 Thatch can be crafted into **slabs, stairs, doors, fences, fence gates, and trapdoors.**  
 #### Thatch door
-**Thatch doors** behave identically to vanilla wooden doors. They can be opened without the use of redstone by the player, but not by NPCs.  
+**Thatch doors** and **thatch trapdoors** behave identically to vanilla wooden doors and trapdoors. They can be opened without the use of redstone by the player.  
 One thatch door can be crafted with **3x [[Yellow Bamboo|Plants#bamboo]] and 3x Thatch.**  
+Two thatch trapdoors can be crafted with **2x [[Yellow Bamboo|Plants#bamboo]] and 2x Thatch.**
 #### Thatch fence
 **Thatch fences** and **thatch gates** are functional barriers. At 1.5 blocks tall, they can contain most animals, and cannot be jumped by players.  
 Six thatch fence can be crafted with **3x Thatch and 3x [[Yellow Bamboo|Plants#bamboo]].**  
