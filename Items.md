@@ -34,6 +34,11 @@ A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 
 
 # Kibble
+## Carnivore kibble
+## Herbivore kibble
+## Omnivore kibble
+## Piscivore kibble
+## Shellfish kibble
 
 
 # Target stick
