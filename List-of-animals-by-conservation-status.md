@@ -2,12 +2,17 @@ This is a list of animals by their real-life conservation status.
 
 It's important to remember that other countries and territories may have different criteria and rankings for species. The classifications in the [[data book|Items#Data-book]], as well as the ones on this page, are based on the IUCN's [red list](https://www.iucnredlist.org/) system, which are generally the most accurate.
 
+### Extinct in the Wild
+* [[Spix macaw|macaw]] (*Cyanopsitta spixii*)
+
 ### Critically Endangered
 * [[Coquerel's sifaka]] (*Propithecus coquereli*)
 * [[Indian gharial]] (*Gavialis gangeticus*)
 * [[Kakapo]] (*Strigops habroptila*)
 * [[Brown spider monkey|spider monkey]] (*Ateles hybridus*)
 * [[Sumatran orangutan]] (*Pongo abelii*)
+* [[Blue throated macaw|macaw]] (*Ara glaucogularis*)
+* [[Red eared macaw|macaw]] (*Ara rubrogenys*)
 * *[[Betta hendra|betta]]*
 * *[[Betta rutilans|betta]]*
 * [[Maingano cichlid|african lake cichlid]] (*Melanochromis cyaneorhabdos*)
@@ -33,6 +38,8 @@ It's important to remember that other countries and territories may have differe
 * [[Mandrill]] (*Mandrillus sphinx*)
 * [[Koala]] (*Phascolarctos cinereus*)
 * [[Red-faced spider monkey|spider monkey]] (*Ateles paniscus*)
+* [[Hyacinth macaw|macaw]] (*Ara hyacinthinus*)
+* [[Military macaw|macaw]] (*Ara militaris*)
 * *[[Betta splendens|betta]]*
 * *[[Betta macrostoma|betta]]*
 * *[[Betta brownorum|betta]]*
@@ -60,6 +67,10 @@ It's important to remember that other countries and territories may have differe
 * [[Red kangaroo]] (*Macropus rufus*)
 * [[Californian sea lion|sea lion]] (*Zalophus californianus*)
 * [[South American sea lion|sea lion]] (*Otaria flavescens*)
+* [[Scarlet macaw|macaw]] (*Ara macao*)
+* [[Green wing macaw|macaw]] (*Ara chloropterus*)
+* [[Blue and gold macaw|macaw]] (*Ara ararauna*)
+* [[Chestnut fronted macaw|macaw]] (*Ara severus*)
 * [[Green hairstreak butterfly|butterfly]] (*Callophrys rubi*)
 * [[Red hairstreak butterfly|butterfly]] (*Vanessa atalanta*)
 * [[Dogtooth cichlid|african lake cichlid]] (*Cynotilapia afra*)
