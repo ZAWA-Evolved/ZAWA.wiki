@@ -5,7 +5,7 @@
 
 
 ## Kibble
-**Kibble** is needed to tame ZAWA animals. Down from ZAWA: Rebuilt, ZAWA: Evolved only has 5 types of craftable kibble.
+**Kibble** is needed to [[tame|Animal-taming]] ZAWA animals. Down from ZAWA: Rebuilt, ZAWA: Evolved only has [[5 types of craftable kibble|Items#kibble]].
 
 
 ## Name
