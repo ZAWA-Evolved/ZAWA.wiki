@@ -34,6 +34,13 @@ Animals released from the cage will always be awake and alert, and thus may reac
 Capture cages never break, and are fairly costly to craft. One cage can be crafted with **1x Tripwire Hook, 1x Light Weighted Pressure Plate, 4x Iron Trapdoor and 3x Iron Block.**
 
 ### Seine net
+**Seine nets** are used for capturing aquatic animals of any size.
+
+Only placeable in water, these net blocks are the perfect tool for safely catching aquatics. The animal must swim into the net to be caught; and for larger aquatics you may find it useful to build a wall of nets in order to catch them!
+
+Once a seine net has caught an animal, it will break into an item containing them and try to float to the surface. Unfortunately, these nets become entangled after use, and as such will break once the animal is released.
+
+Four seine nets can be crafted with **4x Iron and 5x [[Rope|Blocks#rope]].**
 
 ### Slingshot net
 The **net launcher** and **slingshot net** are capture items used for small, fast animals.
@@ -44,4 +51,5 @@ If the net projectile hits an [[ambient|List-of-animals-by-size#ambient]], [[tin
 
 Net guns are only traded by [[zookeepers|NPCs#Zookeeper]] and cannot be crafted in survival. While difficult to obtain, they have 1028 uses and can be repaired in an anvil.
 
+One net launcher can be traded for **3x Emeralds** from a Weaponsmith villager.
 Two slingshot nets can be crafted with **4x Iron Nugget and 5x String.**
