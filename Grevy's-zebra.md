@@ -1,61 +1,9 @@
-needs description
 
-### Scientific name
-*Equus grevyi*
+## Spawning and taming
 
-### Native to
-Ethiopia and Kenya, used to also inhabit Somalia and Sudan before population losses.
+## Care
 
-### Conservation status
-Endangered
+## Exhibit building
+(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
-### Temperament
-[Defensive](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#temperament)
-
-### Kibble
-[Herbivore kibble](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#kibble)
-
-### Size
-[Large](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#size)
-
-### Fertility
-[Fair](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
-
-### Breeding item
-Hale bale
-
-### Litter size
-1
-
-### Health (in hearts)
-21
-
-### Damage (in hearts)
-3
-
-### Diet
-[Ruminant](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#diet)
-
-### Speed
-[Medium](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#fertility)
-
-### Drops
-[[Medium meat]] x3, [[leather]] x2
-
-### Special Features
-Sprint, grazing, mount.
-
-### Enrichment Items
-[[Scratching post]], [[hanging browse]], [[sprinkler]], [[salt lick]], [[apple ice treat]]
-
-### Sex ratio (male first)
-1:5
-
-### Rarity
-Uncommon
-
-### Group size
-4-6
-
-### Biome Range
-Dry savanna 
+## Variants
