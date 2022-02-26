@@ -1,11 +1,11 @@
 > Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
 
 # Decorative blocks
-> Jump to: [Acrylic fence](#Acrylic-fence), [Bar fence](#Bar-fence), [Hollow log](#Hollow-log), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Wire fence](#Wire-fence)
+> Jump to: [Acrylic bars](#Acrylic-bars), [Hollow log](#Hollow-log), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Thatch](#thatch), [Wire bars](#Wire-bars), [Zoo bars](#zoo-bars)
 
 ## Bars
 **Bars** are a staple building block for ZAWA, since early versions of Rebuilt.  
-Bars come in four variants: **acrylic fence, bar fence, steel bars** and **wire fence.** All of these blocks share the same features.
+Bars come in four variants: **acrylic, steel, wire, and zoo.** All of these blocks share the same features.
 * They are 1-block tall and have the same hitbox as vanilla Iron Bars.
 * They connect to each other, as well as solid blocks, wall blocks, and glass.
 * They can be crafted into doors and trapdoors.
@@ -16,19 +16,19 @@ Bars come in four variants: **acrylic fence, bar fence, steel bars** and **wire 
 Bars can be crafted into **bar doors** with **3x iron nugget and 3x bars.** Despite being crafted out of metal, bar doors all behave like wooden doors and can be opened with a right-click, as well as with redstone.  
 Any bars can be crafted into **trapdoors** with **2x iron nugget and 2x bars.** Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Temperament#aggressive]] animals.  
 Any bars can be crafted into **two full blocks** with **4x bars**.  
-Bar blocks can be crafted into **bars slabs** with **3x bar block.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates. 
-### Acrylic fence
-**Acrylic fences** have dark, powder-coated, thin bars.  
-Eight acrylic fences can be crafted with **8x [Wire Fence](#wire-fence) around 1x Black Dye.** 
-### Bar fence
-**Bar fences** have green, powder-coated bars that are perfect for old-fashioned zoos or themed buildings.  
-Eight bar fences can be crafted with **8x [Steel Bars](#steel-bars) around 1x Green Dye.**
-### Steel bars
+Bar blocks can be crafted into **bar slabs** with **3x bar block.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates. 
+#### Acrylic bars
+**Acrylic bars** have dark, powder-coated, thin bars.  
+Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Black Dye.** 
+#### Steel bars
 **Steel bars** are cleaner and more modern-looking than Iron Bars. Simple, versatile and sleek, they are a solid choice for building exhibits. They are also slightly cheaper to craft, requiring 2 iron nuggets instead of iron ingots.  
 Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
-### Wire fence
-**Wire fence** is a thin, clean chain-link fence. It allows for very good visibility into and out of exhibits, while still keeping animals contained. They are cheaper than both Iron Bars and [Steel Bars](#steel-bars).  
-Sixteen wire fences can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an alternating pattern. 
+#### Wire bars
+**Wire bars** are thin, clean chain-link fencing. They allow for very good visibility into and out of exhibits, while still keeping animals contained. They are cheaper than both Iron Bars and [Steel Bars](#steel-bars).  
+Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an alternating pattern. 
+#### Zoo bars
+**Zoo bars** have green, powder-coated bars that are perfect for old-fashioned zoos or themed buildings.  
+Eight zoo bars can be crafted with **8x [Steel Bars](#steel-bars) around 1x Green Dye.**
 
 ## Hollow log
 **Hollow logs** are decorative blocks that appear as hollow, fallen logs with dirt, grass, or another substrate inside.  
