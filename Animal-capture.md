@@ -3,11 +3,13 @@ In similar fashion to the crossbow, a **tranquilizer gun** must be loaded with a
 
 Tranquilized animals will be stunned for only a minute; during this time they cannot move nor attack. However, as soon as the effects wear off, they continue with their [[normal behavior|Animal-stats#temperament]].
 
+Tranquilizer guns are only traded by Weaponsmiths and cannot be crafted in survival. While difficult to obtain, they have 1028 uses and can be repaired with an **iron ingot** in an anvil.
+
 One tranquilizer gun can be traded for **6x Emeralds** from a Weaponsmith villager.  
 Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Toxin Sac|Items#toxin-sac]], and 1x Wool of any color.**
 
 ### Bare hand capture
-[[Ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], and [[small|List-of-animals-by-size#small]] animals can be **picked up** by shift-right clicking them with an empty hand. Animals can be dropped by right-clicking the ground with the same bare hand.
+[[Ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], and [[small|List-of-animals-by-size#small]] animals can be **picked up** by right clicking them with an empty hand. Animals can then be set down by sneaking.
 
 Timid, neutral, and tamed animals of all [[temperaments|Animal-stats#Temperament]] will tolerate this, but wild defensive, territorial, or aggressive animals consider this an attack and will begin to deal damage to the player.
 
@@ -47,9 +49,9 @@ The **net launcher** and **slingshot net** are capture items used for small, fas
 
 The **net launcher** uses **slingshot nets** as ammunition. Net launchers, like crossbows, fire at full power where they are aimed. Slingshot nets are cheap to craft, but only have one use, and do not drop themselves if the player misses a shot. They also will break if an animal is released from them.
 
-If the net projectile hits an [[ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], [[small|List-of-animals-by-size#small]], or [[medium|List-of-animals-by-size#medium]]-sized animal, it drops as an item containing the animal. Animals have a 5 second "stun" after released from the net, after which they will resume [[natural behavior|List-of-animals-by-temperament]]. Zookeepers can use this time to tame the animal with [[kibble|Animal-stats#Kibble]].
+If the net projectile hits an [[ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], [[small|List-of-animals-by-size#small]], or [[medium|List-of-animals-by-size#medium]]-sized animal, it drops as an item containing the animal.
 
-Net guns are only traded by [[zookeepers|NPCs#Zookeeper]] and cannot be crafted in survival. While difficult to obtain, they have 1028 uses and can be repaired in an anvil.
+Net guns are only traded by Weaponsmiths and cannot be crafted in survival. While difficult to obtain, they have 1028 uses and can be repaired with an **iron ingot** in an anvil.
 
 One net launcher can be traded for **3x Emeralds** from a Weaponsmith villager.
 Two slingshot nets can be crafted with **4x Iron Nugget and 5x String.**
