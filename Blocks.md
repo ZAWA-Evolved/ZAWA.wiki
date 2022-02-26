@@ -14,7 +14,7 @@ Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo|Plants#bamb
 #### Bamboo fence
 **Bamboo fences** and **bamboo gates** are functional barriers.  
 Six bamboo fences can be crafted with **6x [[Bamboo|Plants#bamboo]] of the same variety.**  
-One bamboo gate can be crafted with **1x Bamboo Fence and 2x Bamboo of the same variety.**
+One bamboo gate can be crafted with **1x Bamboo Fence and 2x [[Bamboo|Plants#bamboo]] of the same variety.**
 
 ## Bars
 **Bars** are a staple building block for ZAWA, since early versions of Rebuilt.  
