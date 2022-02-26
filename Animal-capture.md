@@ -1,5 +1,10 @@
 ### Tranquilizer gun
+In similar fashion to the crossbow, a **tranquilizer gun** must be loaded with a **tranquilizer dart** before it is fired. Hold right click to load the gun, and once loaded a simple right click will fire the dart with the same force and speed as a crossbow and its bolt.
 
+Tranquilized animals will be stunned for only a minute; during this time they cannot move nor attack. However, as soon as the effects wear off, they continue with their [[normal behavior|Animal-stats#temperament]].
+
+One tranquilizer gun can be traded for **6x Emeralds** from a Weaponsmith villager.  
+Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Toxin Sac|Items#toxin-sac]], and 1x Wool of any color.**
 
 ### Bare hand capture
 [[Ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], and [[small|List-of-animals-by-size#small]] animals can be **picked up** by shift-right clicking them with an empty hand. Animals can be dropped by right-clicking the ground with the same bare hand.
