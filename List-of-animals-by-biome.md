@@ -85,7 +85,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Tropical ocean
 >  warm ocean, deep warm ocean
-* [[Angelfish]]
+* [[Marine Angelfish]]
 * [[Clownfish]]
 * [[Gramma]]
 
@@ -108,7 +108,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Wet rainforest
 >  jungle, jungle hills, modified jungle, swamp, swamp hills
-* [[Corydoras]]
+* [[Corydoras catfish]]
 * [[Hornbill]] (Wreathed, Wrinkled)
 * [[Macaw]] (Blue and Gold, Chestnut Fronted, Green Winged, Scarlet)
 * [[Spider Monkey]] (Brown)
