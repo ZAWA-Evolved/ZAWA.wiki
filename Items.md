@@ -1,5 +1,10 @@
 > Jump to: [Data book](#Data-book), [Enrichment](#Enrichment), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
 
+# Animal drops
+## Large meat
+## Medium meat
+## Small meat
+
 
 # Data book
 
@@ -35,6 +40,10 @@ A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 The **target stick** is an item used to safely move animals. Unlike in Rebuilt, the player can no longer order animals to stay or follow.  
 Keepers can right-click a tamed animal with the target stick, and then right-click a block. The animal will then walk to the block without needing to be [[captured|Animal-capture]]. However, the animal needs to be at full [[hunger|Animal-care#Hunger]] to comply, otherwise it will ignore the order.  
 One target stick can be crafted with **1x Red Wool and 2x Stick.**
+
+
+# Toxin sac
+**Toxin sacs** can be obtained by farming venomous animals such as the [[scorpion]] and [[tarantula]]. Right click on these animals with an empty bottle to milk them of their venom, but be careful; these animals are dangerous!
 
 
 # Zoo cart
