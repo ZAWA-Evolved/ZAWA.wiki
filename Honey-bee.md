@@ -1,56 +1,9 @@
+**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+## Spawning and taming
 
-### Scientific name
-Apis mellifera
+## Care
 
-### Kibble
+## Exhibit building
+(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
-
-### Size
-
-
-### Fertility
-
-
-### Breeding item
-
-
-### Litter size
-
-
-### Health (in hearts)
-
-
-### Damage (in hearts)
-
-
-### Diet
-
-
-### Speed
-
-
-### Drops
-
-
-### Special Features
-
-
-### Enrichment Items
-
-
-### Sex ratio (male first)
-
-
-### Rarity
-
-
-### Group size
-
-
-### Biome Range
-
-
-### Native to
-
-
-### Conservation status 
+## Variants
