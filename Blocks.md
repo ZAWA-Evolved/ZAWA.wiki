@@ -41,6 +41,18 @@ Oak, spruce, birch, jungle, acacia and dark oak hollow logs all generate in the 
 Six rope fences can be crafted with **3x [Rope](#Rope) and 3x Stick.**  
 One rope fence gate can be crafted with **1x Rope Fence and 2x Stick.**
 
+## Thatch
+**Thatch** is a building block.  
+Four thatch blocks can be crafted with **1x String and 4x [[Yellow Bamboo|Plants#bamboo]].**  
+Thatch can be crafted into **slabs, stairs, doors, fences, fence gates, and trapdoors.**  
+### Thatch door
+**Thatch doors** behave identically to vanilla wooden doors. They can be opened without the use of redstone by the player, but not by NPCs.  
+One thatch door can be crafted with **3x [[Yellow Bamboo|Plants#bamboo]] and 3x Thatch.**  
+### Thatch fence
+**Thatch fences** and **thatch gates** are functional barriers. At 1.5 blocks tall, they can contain most animals, and cannot be jumped by players.  
+Six thatch fence can be crafted with **3x Thatch and 3x [[Yellow Bamboo|Plants#bamboo]].**  
+One thatch gate can be crafted with **1x Thatch Fence and 2x [[Yellow Bamboo|Plants#bamboo]].**
+
 
 > Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
 
