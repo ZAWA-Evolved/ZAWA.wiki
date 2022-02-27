@@ -13,6 +13,7 @@ It's important to remember that other countries and territories may have differe
 * [[Sumatran orangutan]] (*Pongo abelii*)
 * [[Blue throated macaw|macaw]] (*Ara glaucogularis*)
 * [[Red eared macaw|macaw]] (*Ara rubrogenys*)
+* [[Northern giraffe|giraffe]] (*Giraffa camelopardalis*)
 * *[[Betta hendra|betta]]*
 * *[[Betta rutilans|betta]]*
 * [[Maingano cichlid|african lake cichlid]] (*Melanochromis cyaneorhabdos*)
@@ -27,6 +28,8 @@ It's important to remember that other countries and territories may have differe
 * [[Australian sea lion|sea lion]] (*Neophoca cinerea*)
 * [[Black-headed spider monkey|spider monkey]] (*Ateles fusciceps*)
 * [[White-bellied spider monkey|spider monkey]] (*Ateles belzebuth*)
+* [[Reticulated giraffe|giraffe]] (*Giraffa reticulata*)
+* [[Masai giraffe|giraffe]] (*Giraffa tippelskirchi*)
 * [[Monarch butterfly|butterfly]] (*Danaus plexippus*)
 
 ### Vulnerable
@@ -40,6 +43,7 @@ It's important to remember that other countries and territories may have differe
 * [[Red-faced spider monkey|spider monkey]] (*Ateles paniscus*)
 * [[Hyacinth macaw|macaw]] (*Ara hyacinthinus*)
 * [[Military macaw|macaw]] (*Ara militaris*)
+* [[Giant anteater]] (*Myrmecophaga tridactyla*)
 * *[[Betta splendens|betta]]*
 * *[[Betta macrostoma|betta]]*
 * *[[Betta brownorum|betta]]*
@@ -71,6 +75,7 @@ It's important to remember that other countries and territories may have differe
 * [[Green wing macaw|macaw]] (*Ara chloropterus*)
 * [[Blue and gold macaw|macaw]] (*Ara ararauna*)
 * [[Chestnut fronted macaw|macaw]] (*Ara severus*)
+* [[Southern giraffe|giraffe]] (*Giraffa giraffa*)
 * [[Green hairstreak butterfly|butterfly]] (*Callophrys rubi*)
 * [[Red hairstreak butterfly|butterfly]] (*Vanessa atalanta*)
 * [[Dogtooth cichlid|african lake cichlid]] (*Cynotilapia afra*)
