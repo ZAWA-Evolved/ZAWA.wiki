@@ -23,8 +23,8 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 * [[Red claw scorpion|scorpion]] (Tanzania)
 * [[King baboon tarantula|tarantula]] (east Africa)
 * [[African lake cichlid]] (East Africa):
-[[Aulonocara sp. orange blotched|African lake cichlid]] (Lake Malawi), [[Demason’s cichlid|African lake cichlid]] (Lake Malawi), [[dogtooth cichlid|African lake cichlid]] (Lake Malawi), [[duboisi cichlid|African lake cichlid]] (Lake Tanganyika), [[electric yellow cichlid|African lake cichlid]]
-(Lake Malawi), [[Haplochromis nyererei|African lake cichlid]] (Lake Victoria), [[maingano cichlid|African lake cichlid]] (Lake Malawi), [[red zebra cichlid|African lake cichlid]] (Lake Malawi), [[red top zebra cichlid|African lake cichlid]] (Lake Malawi), [[yellow peacock cichlid|African lake cichlid]] (Lake Malawi)
+[[German red peacock cichlid|African lake cichlid]] (domestic only, ancestors from Lake Malawi), [[Demason’s cichlid|African lake cichlid]] (Lake Malawi), [[dogtooth cichlid|African lake cichlid]] (Lake Malawi), [[duboisi cichlid|African lake cichlid]] (Lake Tanganyika), [[electric yellow cichlid|African lake cichlid]]
+(Lake Malawi), [[Flameback cichlid|African lake cichlid]] (Lake Victoria), [[maingano cichlid|African lake cichlid]] (Lake Malawi), [[red zebra cichlid|African lake cichlid]] (Lake Malawi), [[blue tiger peacock cichlid|African lake cichlid]] (domestic only, ancestors from Lake Malawi), [[yellow peacock cichlid|African lake cichlid]] (Lake Malawi)
 
 ### Antarctica
 * [[Emperor penguin]]
