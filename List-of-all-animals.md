@@ -52,8 +52,8 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * [[Flamingo]] (American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, lesser flamingo)
 * `REDACTED`
-* `REDACTED`
-* `REDACTED`
+* [[Polar bear]]
+* [[Orca]]
 * [[Sea lion]] (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
 * [[Emperor penguin]]
 * [[African lake cichlid]] (Electric yellow cichlid, red zebra cichlid, demason cichlid, maingano cichlid, dogtooth cichlid, duboisi cichlid, red blotch zebra cichlid, yellow peacock cichlid, flameback cichlid, german red peacock cichlid, blue tiger peacock cichlid)
