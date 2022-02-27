@@ -12,7 +12,8 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* [[Hornbill]] (Great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, yellow-billed hornbill)
+* [[Hornbill]] (great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, yellow-billed hornbill)
+* [[Giant anteater]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -27,6 +28,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * [[Grevy's zebra]]
 * [[African wild dog]]
+* [[Giraffe]] (Northern, Masai, reticulated, Southern)
 * `REDACTED`
 * `REDACTED`
 * [[Koala]]
