@@ -27,7 +27,7 @@ This is a list of animals by their size attribute.
 
 ### Tiny
 
-### [[Ambient|Ambient]]
+### [[Ambient]]
 * [[African lake cichlid]]
 * [[Butterfly]]
 * [[Scorpion]]
