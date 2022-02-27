@@ -10,6 +10,7 @@ Feathered bipeds.
 * [[Flamingo]]
 * [[Hornbill]]
 * [[Kakapo]]
+* [[Macaw]]
 
 ### Birds of prey
 Birds with sharp pointy bits and judgmental faces.
@@ -27,11 +28,12 @@ Large herbivores with branching horns.
 Friends with fins.
 * [[African lake cichlid]]
 * [[Betta]]
-* [[Corydoras catfish]]
+* [[Corydoras]]
 * [[Dottyback]]
 * [[Gramma]]
 * [[Marine angelfish]]
 * [[Salmon]]
+* [[Cod]]
 
 ### Marsupials
 Pals with pouches.
@@ -42,6 +44,7 @@ Pals with pouches.
 ### Parrots
 Birds with hooked beaks and weird feet.
 * [[Kakapo]]
+* [[Macaw]]
 
 ### Pinnipeds
 Water bears.
@@ -53,6 +56,11 @@ Things with thumbs.
 * [[Mandrill]]
 * [[Spider monkey]]
 * [[Sumatran orangutan]]
+
+### Marine mammals
+Mammals that rely on the ocean.
+* [[Orca]]
+* [[Sea lion]]
 
 ### Reptiles
 Stuff with scales.
@@ -70,7 +78,15 @@ Is it small, furry, and smaller than a bread box?
 ### Ungulates and hoofstock
 Homies with hooves.
 * [[Grevy's zebra]]
+* [[Giraffe]]
 
 ### Waterbirds
 Birds, but wetter.
 * [[Flamingo]]
+
+### Insects
+Cute or creepy? It depends on who you ask!
+* [[Praying mantis]]
+* [[Butterfly]]
+* [[Scorpion]] 
+* [[Tarantula]]
