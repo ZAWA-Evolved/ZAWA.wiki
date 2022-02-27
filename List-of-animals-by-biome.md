@@ -7,7 +7,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Temperate alpine
 >  wooded mountains, taiga mountains
-* [[Butterfly]] 
+* [[Butterfly]] (all variants)
 
 ### Tropical alpine
 >  modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills
@@ -29,7 +29,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 >  desert, desert hills, badlands, wooded badlands plateau, badlands plateau, desert lakes
 * [[Red kangaroo]]
 * [[Scorpion]] (common yellow, giant hairy)
-* [[Tarantula]] (Chilean rose hair, green bottle blue, Western desert)
+* [[Tarantula]] (Chilean rose hair, green bottle blue, western desert)
 
 
 # Forest
@@ -40,7 +40,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Temperate forest
 >  forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills
-* [[Butterfly]]
+* [[Butterfly]] (all variants)
 * [[Praying mantis]] (Chinese, European)
 
 ### Wet forest
@@ -56,7 +56,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Slow fresh water
 >  swamp, swamp hills
-* [[Flamingo]] (American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, lesser flamingo)
+* [[Flamingo]] (all variants)
 
 
 # Grassland
@@ -66,10 +66,10 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Dry grassland
 >  plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau
-* [[Butterfly]]
+* [[Butterfly]] (all variants)
 * [[Giant anteater]]
 * [[Praying mantis]] (African, devil's flower)
-* [[Scorpion]] (Arizona bark, Northern)
+* [[Scorpion]] (Arizona bark, northern)
 * [[Tarantula]] (Brazilian black)
 
 
@@ -85,15 +85,15 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Tropical ocean
 >  warm ocean, deep warm ocean
-* [[Marine angelfish]]
+* [[Marine angelfish]] (all variants)
 * [[Clownfish]]
-* [[Gramma]]
+* [[Gramma]] (all variants)
 
 
 # Rainforest
 ### Deep rainforest
 > jungle, jungle hills, modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills
-* [[Butterfly]]
+* [[Butterfly]] (all variants)
 * [[Hornbill]] (Palawan, rhinoceros)
 * [[Praying mantis]] (orchid)
 * [[Scorpion]] (Asian forest, emperor, red claw)
@@ -103,15 +103,15 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 ### Dry rainforest
 >  plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills
 * [[Macaw]] (hyacinth, red-shouldered)
-* [[Praying mantis]] (Ghost)
+* [[Praying mantis]] (ghost)
 * [[Tarantula]] (Antilles pinktoe, Mexican red knee)
 
 ### Wet rainforest
 >  jungle, jungle hills, modified jungle, swamp, swamp hills
-* [[Corydoras catfish]]
+* [[Corydoras catfish]] (all variants)
 * [[Hornbill]] (wreathed, wrinkled)
 * [[Macaw]] (blue and gold, chestnut fronted, green-winged, scarlet)
-* [[Spider monkey]] (Brown)
+* [[Spider monkey]] (brown)
 * [[Tarantula]] (cobalt blue, goliath birdeater)
 
 
@@ -119,7 +119,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 ### Dry savanna
 >  savanna, savanna plateau, shattered savanna, shattered savanna plateau, desert, desert hills, desert lakes
 * [[Butterfly]]
-* [[Giraffe]] (Northern)
+* [[Giraffe]] (northern)
 * [[Grevy's zebra]]
 * [[Hornbill]] (yellow-billed)
 
@@ -127,7 +127,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 >  savanna, savanna plateau
 * [[African lake cichlid]]
 * [[African wild dog]]
-* [[Giraffe]] (Masai, reticulated, Southern)
+* [[Giraffe]] (Masai, reticulated, southern)
 * [[Hornbill]] (Jackson's, red-billed, trumpeter)
 * [[Tarantula]] (king baboon)
 
