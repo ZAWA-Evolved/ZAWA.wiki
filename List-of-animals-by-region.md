@@ -28,6 +28,7 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 
 ### Antarctica
 * [[Emperor penguin]]
+* [[Polar bear]]
 
 ### Asia
 * [[Great Indian hornbill|hornbill]] (Primarily India, but also China; Nepal; Bhutan; Bangladesh Myanmar; Thailand; Laos; Vietnam; Cambodia; Malaysia; Indonesia)
@@ -100,17 +101,18 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 * [[Chilean rose hair tarantula|tarantula]] (Chile; Argentina; Bolivia)
 * [[Goliath birdeater tarantula|tarantula]] (Venezuela; northern Brazil; Guyana; French Guiana; Suriname)
 * [[Green bottle blue|tarantula]] (northern Venezuela)
-* [[Green corydoras|Corydoras catfish]] (the Andes, from Colombia and Trinidad to the Río de la Plata basin)
-* [[Gold corydoras|Corydoras catfish]] (Peru)
-* [[Panda corydoras|Corydoras catfish]] (the Amazon River Basin in Peru, Brazil, Ecuador, and Colombi)
-* [[Julii corydoras|Corydoras catfish]] (the Parnaba River of Brazil)
-* [[Skunk corydoras|Corydoras catfish]] (the Rio Unini in Brazil)
+* [[Green corydoras|Corydoras]] (the Andes, from Colombia and Trinidad to the Río de la Plata basin)
+* [[Gold corydoras|Corydoras]] (Peru)
+* [[Panda corydoras|Corydoras]] (the Amazon River Basin in Peru, Brazil, Ecuador, and Colombi)
+* [[Julii corydoras|Corydoras]] (the Parnaba River of Brazil)
+* [[Skunk corydoras|Corydoras]] (the Rio Unini in Brazil)
 
 ### Oceania
 * [[Kakapo]] (New Zealand)
 
 ### Widespread over several continents 
 * [[Greater flamingo|flamingo]] (Africa; southern Asia; the Middle East; southern Europe)
+* [[Orca]] (Found in all oceans, most abundant in colder waters in locations such as Antarctica, Norway, and Alaska)
 * [[Honey bee]] (Europe; Africa; the Middle East)
 * [[Monarch butterfly|butterfly]] (from southern Canada to South America and the Caribbean)
 * [[Cloudless sulphur butterfly|butterfly]] (from southern Canada to South America and the Caribbean)
