@@ -108,7 +108,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 ### Wet rainforest
 >  jungle, jungle hills, modified jungle, swamp, swamp hills
-* [[Corydoras catfish]] (all variants)
+* [[Corydoras]] (all variants)
 * [[Hornbill]] (wreathed, wrinkled)
 * [[Macaw]] (blue and gold, chestnut fronted, green-winged, scarlet)
 * [[Spider monkey]] (brown)
