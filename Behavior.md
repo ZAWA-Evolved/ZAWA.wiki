@@ -17,7 +17,7 @@ When in a group of the same species (or entity), birds show a special animation.
 ## Climbing
 **Climbing** is a behavior used by many animals.
 
-Animals that can climb are able to scale set block types to explore (or potentially escape) an enclosure. By default, this is **logs, stripped logs, planks, wooden fences, [[scratching posts|Blocks#Scratching-post]], [[ropes|Blocks#Rope]], and [[branches|Blocks#Branch]].** Some animals, such as tree frogs, can climb glass and glass panes.
+Animals that can climb are able to scale set block types to explore (or potentially escape) an enclosure. By default, this is **logs, stripped logs, planks, wooden fences, [[scratching posts|Blocks#Scratching-post]], [[ropes|Blocks#Rope]], and [[branches|Blocks#Branch]].** Some animals, such as , can climb glass and glass panes.
 
 Not every animal that can climb is obvious. Before building enclosures, keepers should double check what they are dealing with.
 
