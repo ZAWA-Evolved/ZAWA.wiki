@@ -16,7 +16,7 @@ Koalas have 5 hearts (10 points) of health, can deal 0.5 hearts (1 points) of da
 
 Koalas are [[small|Animal-stats#Size]] animals with modest food needs. The biggest issue that may keep koalas out of the hands of new zookeepers is their diet: koalas are [[eucalyptus|Diets#Eucalyptus]] specialists and cannot eat anything else. Players will need to find and farm [[eucalyptus trees|Plants#Eucalyptus-tree]] in arid biomes to feed and breed koalas.
 
-Koalas can use [[scented ball|Items#scented-ball]], [[rope|Blocks#rope]], [[climbing vine|Blocks#climbing-vine]], [[tire swing|Blocks#tire-swing]], [[hanging browse|Blocks#hanging-browse]], and [[apple ice treat|Items#ice-treat]] enrichment items.
+Koalas can use [[scented ball|Items#scented-ball]], [[rope|Blocks#rope]], [[climbing vine|Blocks#climbing-vine]], [[tire swing|Blocks#tire-swing]], [[hanging browse|Blocks#hanging-browse]], and [[apple ice treat|Items#ice-treats]] enrichment items.
 
 Koalas can **climb** some wooden blocks and leaves, which should be taken into account when building enclosures.
 
