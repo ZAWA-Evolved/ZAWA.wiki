@@ -1,10 +1,46 @@
-Often called the "koala bear," these animals are actually marsupials. These small, slow-moving eucalyptus specialists are often mocked for being an evolutionary joke, but are a great example of a well-specialized animal filing an otherwise empty niche. Unfortunately, their very picky palette means koalas are especially threatened by the rampant forest mismanagement in Australia, and are common road casualties as they try to travel between shrinking habitats.
+The **koala** is a [[small|List-of-animals-by-size#small]] [[marsupial|List-of-animals-by-type#marsupials]]. Native to [[Australia|List-of-animals-by-region#australia]], the koala is a charismatic, iconic animal. 
+
+In real life, koalas are solitary, slow moving animals that are notable for their specialization to feed on [[eucalyptus|Plants#Eucalyptus-tree]] foliage. Often called the "koala bear," these animals are actually marsupials. These small, slow-moving eucalyptus specialists are often mocked for being an evolutionary joke, but are a great example of a well-specialized animal filing an otherwise empty niche. Unfortunately, their very picky palette means koalas are especially threatened by the rampant forest mismanagement in Australia, and are common road casualties as they try to travel between shrinking habitats.
 
 ## Spawning and taming
+Koalas are an [[uncommon|Animal-stats#rarity]] spawn in [[dry forest biomes|List-of-animals-by-biome#dry-forest]]. They spawn alone.
+
+Koalas are a [[slow|Animal-stats#speed]], [[neutral|Animal-stats#neutral]]; they will not attack the player unless their young are threatened. They can be [[picked up|Animal-capture#bare-hand-capture]] with a right click without issue. 
+
+Of all animals in ZAWA: Evolved, koalas are one of the least difficult to capture. Once found, they can be picked up and moved with ease by the player without any [[tranquilizing|Animal-capture#tranquilizer-gun]] or extra items. 
+
+Koalas can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
 ## Care
+Koalas have 5 hearts (10 points) of health, can deal 0.5 hearts (1 points) of damage, and drop [[items#animal-drops]] upon death. 
+
+Koalas are [[small|Animal-stats#Size]] animals with modest food needs. The biggest issue that may keep koalas out of the hands of new zookeepers is their diet: koalas are [[eucalyptus|Diets#Eucalyptus]] specialists and cannot eat anything else. Players will need to find and farm [[eucalyptus trees|Plants#Eucalyptus-tree]] in arid biomes to feed and breed koalas.
+
+Koalas can use [[scented ball|Items#scented-ball]], [[rope|Blocks#rope]], [[climbing vine|Blocks#climbing-vine]], [[tire swing|Blocks#tire-swing]], [[hanging browse|Blocks#hanging-browse]], and [[apple ice treat|Items#ice-treat]] enrichment items.
+
+Koalas can **climb** some wooden blocks and leaves, which should be taken into account when building enclosures.
+
+Koalas zebras have [[poor|Animal-breeding]] fertility, and can be bred with **eucalyptus**. As small animals they have a gestation time of (unimplemented) ticks, and give birth to one joey.
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+
+Koalas are solitary animals, but with a big enough enclosure, may tolerate living with one or two other individuals.
+
+Passive, quiet and generally unbothered by other animals, koalas can be housed with other peaceful Australian animals, or animals they won't share space with. Ground-dwelling [[red kangaroos|red-kangaroo]] are a good thematic match, as well as docile dry forest birds. Koalas are slow-moving and have no defenses against predators, and should not be housed with any predatory or aggressive species.
+
+Since koalas are climbers, players should be cautious with building materials. If their koala enclosure's fence is made of planks, logs or stripped logs, they should angle the edge of the fence in, or cover the entire enclosure. Providing climbing enrichment, such as [[scratching posts|Blocks#scratching-post]] or [[ropes|Blocks#rope]] gives them a good alternative.
+
+Providing [[wall-mounted bowls|Blocks#wall-bowl]] for arboreal koalas may be the most comfortable option for them. Roughage can also be placed in a [[wall forage|Blocks#wall-forage]] on a favorite tree or climbing structure.
+
+When landscaping an exhibit with koalas, [[eucalyptus|Plants#eucalyptus-tree]] is almost a necessity. It can be quickly harvested by zookeepers to give them fresh food, and looks right at home in arid outback exhibits. Tall acacia trees, or custom-built trees, provide both climbing options, as well as shade and shelter.
 
 ## Variants
+
+Koalas have three color variants: Sydney, Queensland, and Melbourne They do not have any special variants.
+
+## Trivia
+
+The koala's current model was made for ZAWA 2.0 and is a good example of a model and texture that fits within the new Evolved style: it has clean, soft, bright colors with fur texturing, and accurate anatomy with as few pieces as possible.
+
+The new koalas were modelled and textured by [[Mnesikos|Credits#Mnesikos]].
