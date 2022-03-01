@@ -4,8 +4,14 @@ This is the **official ZAWA: Evolved wiki**! It is maintained by ZAWA staff, and
 
 Looking around the wiki, you may find empty or missing pages. This is intended! Information will not be updated until it has made a public release or reveal. :) Enjoy speculating on anything that may be `REDACTED`!
 
-## How to download?
-ZAWA: Evolved is not yet released. We will edit this page asap after the first release!
+## How to download
+Versions needed:
+* Minecraft: 1.16.5
+* Forge: 36.2.20 (or newer)
+
+ZAWA: Evolved's Curseforge page: <https://www.curseforge.com/minecraft/mc-mods/zawa-evolved>
+
+Download the latest file and put it in your mods folder! Or, you can also import ZAWA through various mod launchers.
 
 ## Modpacks
 You are permitted to add ZAWA: Evolved to your modpack; however, all public modpacks must be through Curseforge. Public redistribution of ZAWA: Evolved is **not** permitted. Support our team by downloading our mod from Curseforge!
