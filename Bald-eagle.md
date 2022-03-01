@@ -7,20 +7,20 @@ At the top of many American aquatic food chains, bald eagles are one of many rap
 ## Spawning and taming
 Bald eagles are a [[rare|Animal-stats#rarity]] spawn in [[coastal taiga biomes|List-of-animals-by-biome#coastal-taiga]]. They always spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-Bald eagles are a [[*speed*|https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-stats#speed]], [[territorial|Animal-stats#territorial]] animal and are harmless if left alone. However, players who get too close to them can be swooped until they flee out of range.
+Bald eagles are a *[[speed|Animal-stats#speed]]*, [[territorial|Animal-stats#territorial]] animal and are harmless if left alone. However, players who get too close to them can be swooped until they flee out of range.
 
 Eagles are small, flying animals, and other than getting out of range, being attacked is another complication to capture. They can technically be [[picked up|Animal-capture#bare-hand-capture]], but will thrash and deal damage to a player. Keepers' best option is to bring a [[net gun|Animal-capture#slingshot-net]] and ammunition, and net an eagle before it sees them.
 
 Bald eagles can be tamed with [[carnivore kibble|Animal-stats#kibble]]. 
 
 ## Care
-Bald eagles have 6 hearts (12 points) of health, and can deal 3 hearts (6 points) of damage. Wild eagles, as well as neglected tamed birds, can wear a player down very quickly.
+Bald eagles have 6 hearts (12 points) of health, can deal 3 hearts (6 points) of damage, and drop [[items#animal-drops]] upon death.
 
 Eagles are [[small|Animal-stats#size]] animals with modest food needs. They eat a [[small carnivore|Diets#small-carnivore-diet]] diet, consisting of small animal prey. 
 
 Eagles can use the [[beef ice treat|Blocks#Ice-treat]], [[branches|Blocks#Branches]], [[perching stand|Blocks#Perching-stand]], [[scented ball|Blocks#Scented-ball]], and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
-Bald eagles have [[fair|Animal-breeding]] fertility, and can be bred with **salmon**. As small animals they have a gestation time of x ticks, and lay 1-2 eggs.
+Bald eagles have [[fair|Animal-breeding]] fertility, and can be bred with **salmon**. As small animals they have a gestation time of (unimplemented) ticks, and lay 1-2 eggs.
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
