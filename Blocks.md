@@ -1,7 +1,7 @@
 > Jump to: [Decorative](#decorative-blocks), [Enrichment](#enrichment-blocks), [Functional](#functional-blocks)
 
 # Decorative blocks
-> Jump to: [Acrylic bars](#Acrylic-bars), [Hollow log](#Hollow-log), [Bamboo](#bamboo), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Thatch](#thatch), [Wire bars](#Wire-bars), [Zoo bars](#zoo-bars)
+> Jump to: [Acrylic bars](#Acrylic-bars), [Rotting log](#Rotting-log), [Bamboo](#bamboo), [Rope fence](#rope-fence), [Steel bars](#Steel-bars), [Thatch](#thatch), [Wire bars](#Wire-bars), [Zoo bars](#zoo-bars)
 
 ## Bamboo
 **Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.  
@@ -43,11 +43,11 @@ Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an
 **Zoo bars** have green, powder-coated bars that are perfect for old-fashioned zoos or themed buildings.  
 Eight zoo bars can be crafted with **8x [Steel Bars](#steel-bars) around 1x Green Dye.**
 
-## Hollow log
-**Hollow logs** are decorative blocks that appear as hollow, fallen logs with dirt, grass, or another substrate inside.  
-Hollow logs generate naturally as part of **fallen trees** in forest, taiga, jungle, dark forest, and savanna biomes. When broken, each block has a 10% chance to yield [feeder insects](#Bug-box).  
-Hollow logs can be placed in animal exhibits to create realistic hiding places, climbing structures, and nests. They can be **waterlogged**. [[Aquatic plants|Plants#Aquatic-plants]] can be placed on them.  
-Oak, spruce, birch, jungle, acacia and dark oak hollow logs all generate in the world, and are obtainable by zookeepers. 
+## Rotting log
+**Rotting logs** are decorative blocks that appear as hollow, fallen logs with dirt, grass, or another substrate inside.  
+Rotting logs generate naturally as part of **fallen trees** in forest, taiga, jungle, dark forest, and savanna biomes *(NOT implemented in current versions).* When broken, each block has a 10% chance to yield [feeder insects](#Bug-box) by default, and higher chances with fortune enchanted tools.  
+Rotting logs can be placed in animal exhibits to create realistic hiding places, climbing structures, and nests. They can be **waterlogged**. [[Aquatic plants|Plants#Aquatic-plants]] can be placed on them.  
+Rotting logs can be crafted with **2x Logs of their type and 1x Dirt.**
 
 ## Rope fence
 **Rope fences** are 1.5 blocks tall, they can contain most animals, and cannot be jumped by players.  
