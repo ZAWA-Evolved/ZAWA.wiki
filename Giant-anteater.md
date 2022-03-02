@@ -1,3 +1,4 @@
+**<p align="center"> This page is a work in progress! </p>**
 ## Spawning and taming
 Giant anteaters are [[rare|Animal-stats#rarity]] spawns in [[dry grassland|List-of-animals-by-biome#dry grassland]] biomes. They always spawn singularly. They have an even 1:1 sex ratio and aren't sexually dimorphic. 
 
