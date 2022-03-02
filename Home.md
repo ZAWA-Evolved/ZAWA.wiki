@@ -17,3 +17,6 @@ Download the latest file and put it in your mods folder! Or, you can also import
 You are permitted to add ZAWA: Evolved to your modpack; however, all public modpacks must be through Curseforge. Public redistribution of ZAWA: Evolved is **not** permitted. Support our team by downloading our mod from Curseforge!
 
 Does your modpack have modded items that you think should be included in ZAWA's animal's diet? Check out our guide on [[customizing ZAWA: Evolved|data-packs]]! 
+
+## ZAWA Q&A
+Have a question? Take a look at our [[Q&A discussion post|https://github.com/ZAWA-Evolved/ZAWA/discussions/2]] to see if it's already been answered.
