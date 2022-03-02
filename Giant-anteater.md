@@ -1,1 +1,19 @@
-blank
+## Spawning and taming
+Giant anteaters are [[rare|Animal-stats#rarity]] spawns in [[dry grassland|List-of-animals-by-biome#dry grassland]] biomes. They always spawn singularly. They have an even 1:1 sex ratio and aren't sexually dimorphic. 
+
+The giant anteater is a [[slow|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal and will retaliate against players who attack them.
+
+Giant anteaters can be tamed with [[insectivore kibble|Animal-stats#kibble]].
+## Care
+Giant anteaters have 10 hearts (20 points) of health, can deal 2 hearts (4 points) of damage, and drop [[medium meat|Items#medium meat]] upon death.
+
+Giant anteaters are [[medium|Animal-stats#size]] animals with moderate food needs. They eat a [[insectivore diet|Animal-stats#diet]], consisting of insects, including ZAWA's [[leaf cutter ant|Items#leaf cutter ant]].
+
+Giant anteaters can use the [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[sprinkler|Items#sprinkler]], and [[puzzle feeder|Items#puzzle feeder]] enrichment items. 
+
+Giant anteaters have [[poor|Animal-stats#fertility]] fertility, and can be bred with a [[leaf cutter ant|Items#leaf cutter ant]]. As medium-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 pup.
+
+## Exhibit building
+(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+
+## Variants
