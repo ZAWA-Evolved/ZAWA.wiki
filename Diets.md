@@ -27,7 +27,7 @@ As of version 1.0.0, there are 12 animals that eat a herbivore diet:
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* `REDACTED`
+* [[Giraffe]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -63,7 +63,7 @@ As of version 1.0.0, there are 3 animals that eat an omnivore diet.
 # Insectivore
 **Insectiviore** is for animals that eat arthropods. Insectivores can eat the item forms of [[ambient]] insects, but the most efficient way to feed them is to farm insects using a set of multiple [[bug boxes|Blocks#Bug-box]].  
 As of version 1.0.0, there are 2 animals that eat an insectivore diet. 
-* `REDACTED`
+* [[Giant anteater]]
 * `REDACTED`
 
 # Large carnivore
@@ -73,7 +73,7 @@ As of version 1.0.0, there are 8 animals that eat a large carnivore diet.
 * `REDACTED`
 * [[African wild dog]]
 * `REDACTED`
-* `REDACTED`
+* [[Polar bear]]
 * `REDACTED`
 * `REDACTED`
 * [[Komodo dragon]]
@@ -86,7 +86,7 @@ As of version 1.0.0, there are 5 animals that eat a piscivore diet.
 * `REDACTED`
 * [[Emperor penguin]]
 * [[Indian gharial]]
-* `REDACTED`
+* [[Orca]]
 * [[Sea lion]]
 
 # Scavenger
