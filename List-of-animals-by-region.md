@@ -28,6 +28,8 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 
 ### Antarctica
 * [[Emperor penguin]]
+
+### The Arctic
 * [[Polar bear]]
 
 ### Asia
