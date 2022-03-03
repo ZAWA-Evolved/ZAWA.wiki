@@ -12,7 +12,7 @@ Giant anteaters are [[medium|Animal-stats#size]] animals with moderate food need
 
 Giant anteaters can use the [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[sprinkler|Items#sprinkler]], and [[puzzle feeder|Items#puzzle feeder]] enrichment items. 
 
-Giant anteaters have [[poor|Animal-stats#fertility]] fertility, and can be bred with a [[leaf cutter ant|Items#leaf cutter ant]]. As medium-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 pup.
+Giant anteaters have [[poor|Animal-stats#fertility]] fertility, and can be bred with a [[leaf cutter ant|Items#leaf cutter ant]]. As medium-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 pup that will take 7 days to reach adulthood.
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
