@@ -1,8 +1,21 @@
+**<p align="center"> This page is a work in progress! </p>**
 Mandrills are big, colorful Old World monkeys, native to tropical rainforests in Africa. Despite their bright colors and scary looks, mandrills are reclusive, and live in close-knit family groups. Each group is led by an alpha male, who has the brightest face and butt out of the bunch. Mandrills are a popular target for bush meat hunters, and are also endangered by the deforestation of the Congo.
 
 ## Spawning and taming
+Mandrills are [[uncommon|Animal-stats#rarity]] spawns in [[tropical alpine|List-of-animals-by-biome#tropical alpine]] biomes. They always spawn in groups of 3-5 animals. They have a 1:5 sex ratio and are sexually dimorphic.
+
+The mandrill is a  [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal. 
+
+Mandrills can be tamed with [[omnivore kibble|Animal-stats#kibble]].
 
 ## Care
+Mandrills have 8 hearts (16 points) of health, can deal 2 hearts (4 points) of damage, and drop [[medium meat|Items#medium meat]] upon death. 
+
+Mandrills are [[medium|Animal-stats#size]] animals with moderate food needs. They eat a [[omnivore|Animal-stats#diet]] diet. 
+
+Mandrills can use the [[scented ball|Items#scented ball]], [[rope|Items#rope]], [[vine|Items#rope]], [[tire swing|Items#tire swing]], [[hanging browse|Items#hanging browse]], [[puzzle feeder|Items#puzzle feeder]], and [[apple ice treat|Items#apple ice treat]] enrichment items.
+
+Mandrills have [[good|Animal-stats#fertility]] fertility and can be bred with a melon block. As medium-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 young that takes 7 minecraft days to reach adulthood.
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
