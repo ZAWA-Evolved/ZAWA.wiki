@@ -1,8 +1,8 @@
 **<p align="center"> This page is a work in progress! </p>**
 ## Spawning and taming
-Giant anteaters are [[rare|Animal-stats#rarity]] spawns in [[dry grassland|List-of-animals-by-biome#dry grassland]] biomes. They always spawn singularly. They have an even 1:1 sex ratio and aren't sexually dimorphic. 
+Giant anteaters are [[rare|Animal-stats#rarity]] spawns in [[dry grassland|List-of-animals-by-biome#dry grassland]] biomes. They always spawn alone. They have an even 1:1 sex ratio and aren't sexually dimorphic. 
 
-The giant anteater is a [[slow|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit.
+The giant anteater is a [[slow|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit. They also react aggressively towards players in the vicinity of their offspring.
 
 Giant anteaters can be tamed with [[insectivore kibble|Animal-stats#kibble]].
 ## Care
