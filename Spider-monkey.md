@@ -1,6 +1,21 @@
+**<p align="center"> This page is a work in progress! </p>**
 ## Spawning and taming
+Spider monkeys are [[uncommon|Animal-stats#rarity]] spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (black-handed, red-faced), [[wet rainforest|List-of-animals-by-biome#wet rainforest]], and [[tropical alpine|List-of-animals-by-biome#tropical alpine]] (white-bellied) biomes. They always spawn in groups of 3. They have an even 1:1 sex ratio and are not sexually dimorphic. 
+
+The spider monkey is a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence. 
+
+Spider monkeys can be tamed with [[omnivore kibble|Animal-stats#omnivore kibble]].
 
 ## Care
+Spider monkeys have 6 hearts (12 points) of health, can deal 1 heart (2 points) of damage, and drop [[small meat|Items#small meat]] upon death.
+
+Spider monkeys are [[small|Animal-stats#size]] animals with modest food needs. They eat a [[frugivore diet|Animal-stats#frugivore]], consisting of fruit, seeds and grain.
+
+Spider monkeys can use the [[scented ball|Items#scented ball]], [[rope|Items#rope]], [[vine|Items#vine]], [[tire swing|Items#tire swing]], [[hanging browse|Items#hanging browse]], [[puzzle feeder|Items#puzzle feeder]], [[apple ice treat|Items#apple ice treat]], and [[climbing post|Items#climbing post]] enrichment items.
+
+Spider monkeys have [[good|Animal-stats#fertility]], and can be bred with a **melon block**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and give birth to 1 infant that will take 5 minecraft days to reach adulthood.
+
+
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
