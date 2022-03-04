@@ -4,7 +4,7 @@ Sumatran orangutans are one of three species of orangutan, and orangutans as a w
 ## Spawning and taming
 Sumatran orangutans are [[rare|Animal-stats#rarity]] spawns in [[deep rainforest biomes|List-of-animals-by-biome#deep rainforest]]. They always spawn singularly. They have a 1:3 sex ratio and are sexually dimorphic. 
 
-The Sumatran orangutan is a [[medium-speed|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal and will retaliate against players who attack them.
+The Sumatran orangutan is a [[medium-speed|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit.
 
 Sumatran orangutans can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
