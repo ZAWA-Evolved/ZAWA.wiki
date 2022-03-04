@@ -6,7 +6,7 @@ In real life, red kangroos are herd-dwelling herbivores that occupy a similar ec
 ## Spawning and taming
 Red kangaroos are [[common|Animal-stats#rarity]] spawns in [[hot desert|List-of-animals-by-biome|red kangaroo]] biomes. They spawn in groups of 2-5 animals. They have a 1:5 sex ratio and are sexually dimorphic. 
 
-The red kangaroo is a [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]], meaning they will acknowledge players, but not attack them unless hit. 
+The red kangaroo is a [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]], meaning they will acknowledge players, but not attack them unless hit. They also react aggressively towards players in the vicinity of their offspring.
 
 Red kangaroos can be tamed with [[herbivore|Animal-stats#diet]].
 
@@ -15,8 +15,9 @@ Red kangaroos have 11 hearts (22 points) of health, can deal 3 hearts (6 points)
 
 Red kangaroos are [[medium|Animal-stats#size]] animals with moderate food needs. They eat a [[ruminant diet|Animal-stats#diet]], consisting of fibrous plant material.
 
-Red kangaroos can use the [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[hanging browse|Items#hanging browse]], [[sprinker|Items#sprinkler, [[salt lick|Items#salt lick]], and [[apple ice treat|Items#apple ice treat]] enrichment items.
+Red kangaroos can use the [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[hanging browse|Items#hanging browse]], [[sprinkler|Items#sprinkler, [[salt lick|Items#salt lick]], and [[apple ice treat|Items#apple ice treat]] enrichment items.
 
+Red kangaroos have [[prolific fertility|Animal-stats#fertility]], and can be bred with a **hay bale**. As medium-sized animals they have a gestation time of (unimplemented) ticks, and give birth to 1 joey that will take 7 minecraft days to reach adulthood. 
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
