@@ -4,7 +4,7 @@ Hornbills are large, omnivorous birds, with several species across Africa and As
 ## Spawning and taming
 Hornbills are [[uncommon|Animal-stats#rarity]] spawns in [[tropical alpine|List-of-animals-by-biome#tropical alpine]] (great Indian), [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (rhinoceros, Palawan), [[wet rainforest|List-of-animals-by-biome#wet rainforest]] (wreathed, wrinkled), [[wet savanna|List-of-animals-by-biome#wet savanna]] (Jackson's, red-billed, trumpeter), and [[dry savanna|List-of-animals-by-biome#dry savanna]] (yellow-billed) biomes. They always spawn in flocks of 2-3 birds. They have a 1:2 sex ratio and are sexually dimorphic.
 
-The hornbill is a [[medium-speed|Animal-stats#speed]], [[neutral|Animal-stats#neutral]] animal that are aware of the player, but generally unbothered by their presence.
+The hornbill is a [[medium-speed|Animal-stats#speed]], [[neutral|Animal-stats#neutral]] animal; they are aware of the player, but generally unbothered by their presence.
 
 Hornbills can be tamed with [[omnivore kibble|Animal-stats#kibble]].
 
