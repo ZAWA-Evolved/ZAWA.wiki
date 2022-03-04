@@ -14,7 +14,7 @@ Polar bears are [[large|Animal-stats#size]] animals with sizeable food needs. Th
 
 Polar bears can use the [[boomer ball|Items#boomer ball]], [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[snow spray]|Items#snow spray], and [[beef ice treat|Items#beef ice treat]] enrichment items.
 
-Polar bears have [[poo fertility|Animal-stats#fertility]] and can be bred with **salmon**. As large animals they have a gestation time of (unimplemented) ticks, and birth 1-2 cubs that will take 9 minecraft days to reach adulthood.
+Polar bears have [[poor fertility|Animal-stats#fertility]] and can be bred with **salmon**. As large animals they have a gestation time of (unimplemented) ticks, and birth 1-2 cubs that will take 9 minecraft days to reach adulthood.
 
 ## Exhibit building
 (note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
