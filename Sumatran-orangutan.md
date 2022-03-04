@@ -2,9 +2,9 @@
 Sumatran orangutans are one of three species of orangutan, and orangutans as a whole are the only great ape that lives in Asia. These massive apes can weigh hundreds of pounds, but are peaceful, sensitive and intelligent. Baby orangutans stay with their mothers for years, and mothers teach them over a hundred varieties of plants that are safe for them to eat. All species of orangutan are sexually dimorphic, with males being much, much larger. The palm oil industry is the biggest threat to orangutans, and less than 14,000 remain in the wild. 
 
 ## Spawning and taming
-Sumatran orangutans are [[rare|Animal-stats#rarity]] spawns in [[deep rainforest biomes|List-of-animals-by-biome#deep rainforest]]. They always spawn singularly. They have a 1:3 sex ratio and are sexually dimorphic. 
+Sumatran orangutans are [[rare|Animal-stats#rarity]] spawns in [[deep rainforest biomes|List-of-animals-by-biome#deep rainforest]]. They always spawn alone. They have a 1:3 sex ratio and are sexually dimorphic. 
 
-The Sumatran orangutan is a [[medium-speed|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit.
+The Sumatran orangutan is a [[medium-speed|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit. They also react aggressively towards players in the vicinity of their offspring
 
 Sumatran orangutans can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
