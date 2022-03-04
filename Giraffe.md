@@ -3,7 +3,7 @@
 ## Spawning and taming
 Giraffes are [[uncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] (reticulated, masai and southern) and [[dry savanna|List-of-animals-by-biome#wet savanna]] (northern) biomes. They always spawn in herds of 3-5 animals. They have an even 1:1 sex ratio and are not sexually dimorphic.
 
-The giraffe is a [[medium|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperment]] animal; they are aware of the player, but generally unbothered by their presenc
+The giraffe is a [[medium|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperment]] animal; they are aware of the player, but generally unbothered by their presence. 
 
 Giraffes can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
