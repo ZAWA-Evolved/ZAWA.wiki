@@ -1,10 +1,22 @@
+**<p align="center"> This page is a work in progress! </p>**
 The **red kangaroo** is a [[medium-sized|List-of-animals-by-size#medium]] [[marsupial|List-of-animals-by-type#marsupials]]. Native to [[Australia|List-of-animals-by-region#australia]], the kangaroo is a common symbol of the country and its unique fauna.
 
 In real life, red kangroos are herd-dwelling herbivores that occupy a similar ecological niche to [[deer|List-of-animals-by-type#deer-and-cervid-animals]]. This massive macropod is the largest mammal native to Australia. Red kangaroos roam and graze in large herds. Male kangaroos are a lot bigger than the gray-brown females.
 
 ## Spawning and taming
+Red kangaroos are [[common|Animal-stats#rarity]] spawns in [[hot desert|List-of-animals-by-biome|red kangaroo]] biomes. They spawn in groups of 2-5 animals. They have a 1:5 sex ratio and are sexually dimorphic. 
+
+The red kangaroo is a [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]], meaning they will acknowledge players, but not attack them unless hit. 
+
+Red kangaroos can be tamed with [[herbivore|Animal-stats#diet]].
 
 ## Care
+Red kangaroos have 11 hearts (22 points) of health, can deal 3 hearts (6 points) of damage, and drop 2 [[medium meat|Items#medium meat]] and 1 bone upon death.
+
+Red kangaroos are [[medium|Animal-stats#size]] animals with moderate food needs. They eat a [[ruminant diet|Animal-stats#diet]], consisting of fibrous plant material.
+
+Red kangaroos can use the [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[hanging browse|Items#hanging browse]], [[sprinker|Items#sprinkler, [[salt lick|Items#salt lick]], and [[apple ice treat|Items#apple ice treat]] enrichment items.
+
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
