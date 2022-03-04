@@ -18,7 +18,7 @@ Grevy's zebras are [[large|animal-stats#Size]] animals with a sizable hunger bar
 
 Zebras can use [[scratching post|Blocks#Scratching-post]], [[hanging browse|Blocks#Hanging-browse]], [[sprinkler|Blocks#Sprinkler]], [[salt lick|Blocks#Salt-lick]], and [[apple ice treat|Blocks#Ice-treat]] enrichment items.
 
-Grevy's zebras have [[fair|Animal-breeding]] fertility, and can be bred with **hay bales**. As large animals they have a gestation time of (unimplemented) ticks, and give birth to one foal.
+Grevy's zebras have [[fair|Animal-breeding]] fertility, and can be bred with **hay bales**. As large animals they have a gestation time of (unimplemented) ticks, and give birth to one foal that will take 9 minecraft days to reach adulthood.
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
