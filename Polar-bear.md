@@ -1,16 +1,16 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-Polar bears are [[super rare|Animal-stats#rarity]] spawns in [[coastal tundra|List-of-animals-by-biome]] biomes. They always spawn singularly. They have an even 1:1 sex ratio and are not sexually dimorphic.
+Polar bears are [[super rare|Animal-stats#rarity]] spawns in [[coastal tundra|List-of-animals-by-biome]] biomes. They always spawn alone. They have an even 1:1 sex ratio and are not sexually dimorphic.
 
-The polar bear is a [[medium|Animal-stats#speed]] speed, [[aggressive|Animal-stats#temperment]] animal; they are an active threat to unprepared players, and will pursue and attempt to kill them on sight.
+The polar bear is a [[medium|Animal-stats#speed]] speed, [[aggressive|Animal-stats#temperament]] animal; they are an active threat to unprepared players, and will pursue and attempt to kill them on sight.
 
 Polar bears can be tamed with [[carnivore kibble|Animal-stats#carnivore kibble]].
 
 ## Care
 Polar bears have 20 hearts (40 points) of health, can deal 5 hearts (10 points) of damage, and drop [[large meat|Items#large meat]] and 2 bones upon meat. 
 
-Polar bears are [[large|Animal-stats#size]] animals with sizeable food needs. They eat a [[large carnivore diet|Animal-stats#large carnivore diet]], consisting of large animal meat.
+Polar bears are [[large|Animal-stats#size]] animals with sizeable food needs. They eat a [[large carnivore diet|Animal-stats#large carnivore diet]], consisting of [[large animal meat|Items#large animal meat]].
 
 Polar bears can use the [[boomer ball|Items#boomer ball]], [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[snow spray|Items#snow spray], and [[beef ice treat|Items#beef ice treat]] enrichment items.
 
