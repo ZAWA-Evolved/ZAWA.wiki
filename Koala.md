@@ -12,7 +12,7 @@ Of all animals in ZAWA: Evolved, koalas are one of the least difficult to captur
 Koalas can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
 ## Care
-Koalas have 5 hearts (10 points) of health, can deal 0.5 hearts (1 points) of damage, and drop [[items#animal-drops]] upon death. 
+Koalas have 5 hearts (10 points) of health, can deal 0.5 hearts (1 points) of damage, and drop [[small meat|Items#small meat]] upon death. 
 
 Koalas are [[small|Animal-stats#Size]] animals with modest food needs. The biggest issue that may keep koalas out of the hands of new zookeepers is their diet: koalas are [[eucalyptus|Diets#Eucalyptus]] specialists and cannot eat anything else. Players will need to find and farm [[eucalyptus trees|Plants#Eucalyptus-tree]] in arid biomes to feed and breed koalas.
 
@@ -20,10 +20,10 @@ Koalas can use [[scented ball|Items#scented-ball]], [[rope|Blocks#rope]], [[clim
 
 Koalas can **climb** some wooden blocks and leaves, which should be taken into account when building enclosures.
 
-Koalas zebras have [[poor|Animal-breeding]] fertility, and can be bred with **eucalyptus**. As small animals they have a gestation time of (unimplemented) ticks, and give birth to one joey.
+Koalas have [[poor|Animal-breeding]] fertility, and can be bred with **eucalyptus**. As small animals they have a gestation time of (unimplemented) ticks, and give birth to one joey that will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
 
 Koalas are solitary animals, but with a big enough enclosure, may tolerate living with one or two other individuals.
 
