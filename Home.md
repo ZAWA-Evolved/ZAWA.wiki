@@ -11,7 +11,9 @@ Versions needed:
 
 ZAWA: Evolved's Curseforge page: <https://www.curseforge.com/minecraft/mc-mods/zawa-evolved>
 
-Download the latest file and put it in your mods folder! Or, you can also import ZAWA through various mod launchers.
+Download the latest file and put it in your mods folder! Or, you can also import ZAWA through various mod launchers (CurseForge, MultiMC, GDLauncher are all good options).
+
+NEVER download ZAWA from any website that isn't curseforge.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus!
 
 ## Modpacks
 You are permitted to add ZAWA: Evolved to your modpack; however, all public modpacks must be through Curseforge. Public redistribution of ZAWA: Evolved is **not** permitted. Support our team by downloading our mod from Curseforge!
