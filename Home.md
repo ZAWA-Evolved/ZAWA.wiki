@@ -7,7 +7,7 @@ Looking around the wiki, you may find empty or missing pages. This is intended! 
 ## How to download
 Versions needed:
 * Minecraft: 1.16.5
-* Forge: 36.2.20 (or newer)
+* Forge: [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
 
 ZAWA: Evolved's Curseforge page: <https://www.curseforge.com/minecraft/mc-mods/zawa-evolved>
 
