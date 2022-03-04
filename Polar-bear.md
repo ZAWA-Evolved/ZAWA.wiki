@@ -12,7 +12,7 @@ Polar bears have 20 hearts (40 points) of health, can deal 5 hearts (10 points) 
 
 Polar bears are [[large|Animal-stats#size]] animals with sizeable food needs. They eat a [[large carnivore diet|Animal-stats#large carnivore diet]], consisting of large animal meat.
 
-Polar bears can use the [[boomer ball|Items#boomer ball]], [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[snow spray]|Items#snow spray], and [[beef ice treat|Items#beef ice treat]] enrichment items.
+Polar bears can use the [[boomer ball|Items#boomer ball]], [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[snow spray|Items#snow spray], and [[beef ice treat|Items#beef ice treat]] enrichment items.
 
 Polar bears have [[poor fertility|Animal-stats#fertility]] and can be bred with **salmon**. As large animals they have a gestation time of (unimplemented) ticks, and birth 1-2 cubs that will take 9 minecraft days to reach adulthood.
 
