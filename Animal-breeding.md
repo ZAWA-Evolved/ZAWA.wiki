@@ -1,20 +1,22 @@
 **Breeding** is an animal care mechanic in ZAWA: Evolved. 
 
-Unlike in ZAWA: Rebuilt, animals are bred with food items. To breed two animals, they must be [[tamed|Taming]], at full health, [[hunger|Animal-care#hunger]], [[thirst|Animal-care#thirst]], and [[enrichment|Animal-care#enrichment]].
+Unlike in ZAWA: Rebuilt, animals are bred with specific food items, as seen in their [[data book|Items#data-book]] profile. To breed two animals, they must be [[tamed|Taming]] and happy! This means full health, [[hunger|Animal-care#hunger]], [[thirst|Animal-care#thirst]], and [[enrichment|Animal-care#enrichment]].
 
-Animals can be put "in the mood" by hand feeding them a specific item, listed in their [[data book|Items#Data-book]] profile. They have to be hand-fed by a player. If animals eat these items off of the ground, or out of a [[feeder|Blocks#animal-feeders]], they will not attempt to breed.
+Animals can be put "in the mood" by hand feeding them their breeding item. They have to be hand-fed by a player, specifically the player who tamed them. If animals eat these items off of the ground, or out of a [[feeder|Blocks#animal-feeders]], they will not attempt to breed.
 
-Two animals tamed by different players can breed, if both are put "in the mood" by their zookeeper.
+Two animals tamed by different players can breed, each must be put "in the mood" by their own zookeeper.
 
-All animals, excluding [[ambients|Ambient]] (which breed instantly, but still have a cooldown period), have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
+All animals, excluding [[ambients|Ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].  
+*(Gestation is not in game yet!)*
 
-1. **Giant**: 
-2. **Large**: 
-3. **Medium**: 
-4. **Small**: 
-5. **Tiny**: 
+Whether or not a breeding is successful, dependent upon their [fertility](#fertility), there will be a cooldown time until both parent animals are able to breed again. An unsuccessful breeding leaves a default 5 minute cooldown, however a successfully bred pair will not breed again until their last baby or litter is full grown.
 
-Whether or not a breeding is successful, there will be a cooldown time until both parent animals are able to breed again.
+Baby growth times are scaled to the species' [[size|Animal-stats#size]]: the formula is `1 minecraft day * (size * 2 + 1)`, where tiny is 1 and giant is 5, so;
+* **Tiny:** 3 days
+* **Small:** 5 days
+* **Medium:** 7 days
+* **Large:** 9 days
+* **Giant:** 11 days
 
 # Fertility
 
