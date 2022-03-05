@@ -6,10 +6,14 @@ Animals can be put "in the mood" by hand feeding them their breeding item. They 
 
 Two animals tamed by different players can breed, each must be put "in the mood" by their own zookeeper.
 
-All animals, excluding [[ambients|Ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].  
-*(Gestation is not in game yet!)*
+Whether or not a breeding is successful, dependent upon their [fertility](#fertility), there will be a cooldown time until both parent animals are able to breed again. An unsuccessful breeding leaves a default 5 minute cooldown, however a successfully bred pair will not breed again until their last baby or litter is [full grown](#growth-times).
 
-Whether or not a breeding is successful, dependent upon their [fertility](#fertility), there will be a cooldown time until both parent animals are able to breed again. An unsuccessful breeding leaves a default 5 minute cooldown, however a successfully bred pair will not breed again until their last baby or litter is full grown.
+# Gestation
+
+*(Gestation is not in game yet!)*  
+All animals, excluding [[ambients|Ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
+
+# Growth times
 
 Baby growth times are scaled to the species' [[size|Animal-stats#size]]: the formula is `1 minecraft day * (size * 2 + 1)`, where tiny is 1 and giant is 5, so;
 * **Tiny:** 3 days
