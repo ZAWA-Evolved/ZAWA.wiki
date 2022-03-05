@@ -12,10 +12,15 @@ Whether or not a breeding is successful, dependent upon their [fertility](#ferti
 
 *(Gestation is not in game yet!)*  
 All animals, excluding [[ambients|Ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
+* **Tiny:** 
+* **Small:** 
+* **Medium:** 
+* **Large:** 
+* **Giant:** 
 
 # Growth times
 
-Baby growth times are scaled to the species' [[size|Animal-stats#size]]: the formula is `1 minecraft day * (size * 2 + 1)`, where tiny is 1 and giant is 5, so;
+Baby growth times are scaled to the species' [[size|Animal-stats#size]], and are in minecraft days. *(Remember, the minecraft chunk the animal is in must be loaded for the time to count!)*
 * **Tiny:** 3 days
 * **Small:** 5 days
 * **Medium:** 7 days
