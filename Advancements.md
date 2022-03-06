@@ -18,10 +18,10 @@ To earn this advancement, the player will need to craft (or trade for) a [[tranq
 ### Route 1 Trainer
 **Route 1 Trainer** is earned by capturing one of each [[ambient]] invertebrate.
 
-To earn this advancement, the player will need to [[net|Animal-capture#capture-net]] one of each of the following: [[butterfly]], 'REDACTED', 'REDACTED', [[honey bee]], [[leafcutter ant]], [[praying mantis]], [[scorpion]], and [tarantula]].
+To earn this advancement, the player will need to [[net|Animal-capture#capture-net]] one of each of the following: [[butterfly]], `REDACTED`, `REDACTED`, [[honey bee]], [[leafcutter ant]], [[praying mantis]], [[scorpion]], and [tarantula]].
 
 ### Seasoned Explorer
-**Seasoned Explorer** is earned by capturing one animal of each [[rarity]].
+**Seasoned Explorer** is earned by capturing one animal of each [[rarity|Animal-stats#rarity]].
 
 ### Surprise Surprise
 **Surprise Surprise** is earned by crafting a [[capture cage|Animal-capture#capture-cage]].
