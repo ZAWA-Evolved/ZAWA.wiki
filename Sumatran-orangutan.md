@@ -21,4 +21,4 @@ Sumatran orangutans have [[prolific|Animal-breeding]] fertility, and can be bred
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-There are four color variants of Sumatran orangutan. These are in-game color variants, not real subspecies. Orange, lemon, grapefruit, and tangerine. 
+There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, and tangerine. These are in-game color variants, not real subspecies. 
