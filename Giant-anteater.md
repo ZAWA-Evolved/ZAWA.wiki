@@ -15,6 +15,7 @@ Giant anteaters can use the [[scented ball|Items#scented ball]], [[scratching po
 Giant anteaters have [[poor|Animal-stats#fertility]] fertility, and can be bred with a [[leaf cutter ant|Items#leaf cutter ant]]. As medium-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 pup that will take 7 days to reach adulthood.
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
+There are four color variants of giant anteater: mealworm, termite, bullet ant, and harvester ant. These are in-game color variants, not real subspecies. 
