@@ -3,7 +3,7 @@
 ## Spawning and taming
 Giraffes are [[uncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] (reticulated, masai and southern) and [[dry savanna|List-of-animals-by-biome#wet savanna]] (northern) biomes. They always spawn in herds of 3-5 animals. They have an even 1:1 sex ratio and are not sexually dimorphic.
 
-The giraffe is a [[medium|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperment]] animal; they are aware of the player, but generally unbothered by their presence. 
+The giraffe is a [[medium|Animal-stats#speed]] speed, [[neutral|Animal-stats#temperment]] animal; they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
 Giraffes can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
@@ -17,6 +17,7 @@ Giraffes can use the [[scratching post|Items#scratching post]], [[hanging browse
 Giraffes have [[good|Animal-stats#fertility]] fertility, and can be bred with **acacia leaves**. As giant animals they have a gestation time of (unimplemented) ticks, and birth 1 calf that will take 11 minecraft days to reach adulthood.
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
+Four species of giraffe are represented: reticulated giraffe, Masai giraffe, southern giraffe, and northern giraffe. 
