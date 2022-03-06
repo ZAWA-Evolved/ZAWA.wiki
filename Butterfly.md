@@ -1,3 +1,4 @@
+**<p align="center"> This page is a work in progress! </p>**
 These jewels of the skies, whether placed in their own house or flying free around a park, bring lots of life to any building. In Evolved, you can find and breed a whopping 11 different species!
 
 ## Spawning and taming
