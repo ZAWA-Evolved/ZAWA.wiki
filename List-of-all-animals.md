@@ -26,9 +26,9 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
+* [[Giraffe]] (northern, Masai, reticulated, southern)
 * [[Grevy's zebra]]
 * [[African wild dog]]
-* [[Giraffe]] (Northern, Masai, reticulated, Southern)
 * `REDACTED`
 * `REDACTED`
 * [[Koala]]
@@ -46,7 +46,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * [[Bald eagle]]
-* [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-eared macaw)
+* [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-shouldered macaw)
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
