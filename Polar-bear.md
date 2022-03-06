@@ -20,4 +20,4 @@ Polar bears have [[poor fertility|Animal-stats#fertility]] and can be bred with 
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-Polar bears have three in-game color variants: Vanilla, butter pecan, and french vanilla
+Polar bears have three in-game color variants: Vanilla, butter pecan, and french vanilla.
