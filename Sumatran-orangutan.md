@@ -18,7 +18,7 @@ Sumatran orangutans can use the [[scented ball|Items#scented ball]], [[rope|Item
 Sumatran orangutans have [[prolific|Animal-breeding]] fertility, and can be bred with a **melon block**. As medium-sized animals they have a gestation time of (unimplemented) ticks, and give birth to 1 infant that will take 7 minecraft days to reach adulthood.  
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-
+There are four color variants of Sumatran orangutan. These are in-game color variants, not real subspecies. Orange, lemon, grapefruit, and tangerine. 
