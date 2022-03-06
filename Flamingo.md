@@ -3,7 +3,7 @@ Flamingos are smart, social, and long-lived shellfish specialists, who use uniqu
 ## Spawning and taming
 Flamingos are [[common|Animal-stats#rarity]] in [[slow fresh water|List-of-animals-by-biome#slow fresh water]] biomes. They are always in flocks of 4-6 animals. They have an even 1:1 sex ratio and are not sexually dimorphic. 
 
-The flamingo is a [[medium-speed|Animal-stats#speed]], neutral animal; they are aware of the player, but generally unbothered by their presence. 
+The flamingo is a [[medium-speed|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal; they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
 Flamingos can be tamed with [[piscivore kibble|Animal-stats#piscivore kibble]].
 
@@ -16,9 +16,8 @@ Flamingos can use the [[sprinkler|Items#sprinkler]] enrichment item.
 
 Flamingos have [[prolific fertility|Animal-stats#fertility]], and can bred with [[mussels|Items#mussels]]. As small-sized animals, they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chicks will take 5 minecraft days to reach adulthood.
 
-
-
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
+There are six species of flamingo represented in ZAWA Evolved: American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, and lesser flamingo.
