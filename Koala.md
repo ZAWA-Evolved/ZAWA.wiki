@@ -23,7 +23,7 @@ Koalas can **climb** some wooden blocks and leaves, which should be taken into a
 Koalas have [[poor|Animal-breeding]] fertility, and can be bred with **eucalyptus**. As small animals they have a gestation time of (unimplemented) ticks, and give birth to one joey that will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 Koalas are solitary animals, but with a big enough enclosure, may tolerate living with one or two other individuals.
 
@@ -37,7 +37,7 @@ When landscaping an exhibit with koalas, [[eucalyptus|Plants#eucalyptus-tree]] i
 
 ## Variants
 
-Koalas have three color variants: Sydney, Queensland, and Melbourne They do not have any special variants.
+Koalas have three color variants: Sydney, Queensland, and Melbourne. They do not have any special variants.
 
 ## Trivia
 
