@@ -6,7 +6,7 @@ In real life, red kangroos are herd-dwelling herbivores that occupy a similar ec
 ## Spawning and taming
 Red kangaroos are [[common|Animal-stats#rarity]] spawns in [[hot desert|List-of-animals-by-biome|red kangaroo]] biomes. They spawn in groups of 2-5 animals. They have a 1:5 sex ratio and are sexually dimorphic. 
 
-The red kangaroo is a [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]], meaning they will acknowledge players, but not attack them unless hit. They also react aggressively towards players in the vicinity of their offspring.
+The red kangaroo is a [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; they will acknowledge players, but not attack them unless hit. They also react aggressively towards players in the vicinity of their offspring.
 
 Red kangaroos can be tamed with [[herbivore|Animal-stats#diet]].
 
@@ -23,3 +23,4 @@ Red kangaroos have [[prolific fertility|Animal-stats#fertility]], and can be bre
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
+There are three color variants of red kangaroo: crispy, tan, and sunburnt. These are in-game color variants, not real subspecies.
