@@ -1,10 +1,24 @@
+**<p align="center"> This page is a work in progress! </p>**
 Penguins are highly specialized waterbirds that are threatened by the lack of regulation on international waters. Overfishing and nuisance killing hurt penguins as well as other pescatarian predators. Supporting the conservation legislation that protects penguins doesn't only help them; it protects all of the fish, invertebrates, and marine mammals in the ocean. 
 
 ## Spawning and taming
+Emperor penguins are [[common|Animal-stats#rarity]] spawns in [[coastal tundras|List-of-animals-by-biome#coastal tundra]] biomes. They spawn in pods of 4-6 animals. They have an even 1:1 sex ratio and are not sexually dimorphic.
 
-## Care
+The emperor penguin is a [[slow|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal; they will not attack the player unless their young are threatened.
+
+Emperor penguins can be tamed with [[piscivore kibble|Animal-stats#piscivore kibble]].
+
+## Care 
+Emperor penguins have 7 hearts (14 points) of health, can deal 0.5 points (1 heart) of damage, and drop 2 [[small meat|Items#small meat]] and 3 feathers. 
+
+Emperor penguins are [[small|Animal-stats#size]] animals with modest food needs. They eat a [[piscivore diet|Animal-stats#piscivore diet]], consisting of fish and fish products.
+
+Emperor penguins can use the [[sprinkler|Items#sprinkle]] and [[snow spray|Items#snow spray]] enrichment items.
+
+Emperor penguins have [[fair|Animal-stats#fertility]] fertility and can be bred with **salmon**. As small-sized animals they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chicks will take 5 minecraft days to reach adulthood. 
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
+There are two color variants of emperor penguin in ZAWA Evolved: Napoleon and Julius.
