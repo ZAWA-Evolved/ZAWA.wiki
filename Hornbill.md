@@ -18,7 +18,7 @@ Hornbills can use the [[perching blocks|Items#perching blocks]], [[scented ball|
 Hornbills have [[poor|Animal-stats#fertility]] fertility, and can be bred with an **apple**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chick will take 5 days to reach adulthood.
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-There are 9 hornbill species represented in ZAWA: Evolved. The great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, and the yellow-billed hornbill. All species variants can be found in the wild. 
+There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, and the yellow-billed hornbill. All species variants can be found in the wild. 
