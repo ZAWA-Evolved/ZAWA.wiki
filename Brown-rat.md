@@ -1,3 +1,4 @@
+**<p align="center"> This page is a work in progress! </p>**
 Love them or hate them, these adaptable little varmints are cute, cuddly feeder pals for your snakes, dragons and raptors. Just like bettas, rats now have breed-only colors!
 
 ## Spawning and taming
