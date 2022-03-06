@@ -17,3 +17,7 @@ Macaws can use the [[perching blocks|Items#perching blocks]], [[scented ball|Ite
 Macaws have [[poor fertility|Animal-stats#fertility]] and can be bred with **melon seeds**. As small-sized animals they have a gestation time of (unimplemented) ticks, and lay 1-3 eggs. Their chicks will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+
+Variants
+There are nine species of macaw represented in ZAWA Evolved: scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, and red-shouldered macaw. 
