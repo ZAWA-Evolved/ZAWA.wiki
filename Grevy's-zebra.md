@@ -12,7 +12,7 @@ Because of its size and aggression, it is recommended players [[tranquilize|Anim
 Grevy's zebras can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
 ## Care
-Grevy's zebras have 21 hearts (42 points) of health, can deal 3 hearts (6 points) of damage, and drop [[items#animal-drops]] upon death. 
+Grevy's zebras have 21 hearts (42 points) of health, can deal 3 hearts (6 points) of damage, and drop 3 [[medium meat|Items#medium meat]] and 2 leather upon death. 
 
 Grevy's zebras are [[large|animal-stats#Size]] animals with a sizable hunger bar. They eat a [[ruminant|Diets#Ruminant]] diet, consisting of fibrous plant roughage. 
 
