@@ -38,3 +38,4 @@ Wild bald eagles often congregate around streams and rivers, and tamed eagles an
 Landscaping realistic eagle enclosures involves a lot of stone, [[river stone|Blocks#river-stone]], and planting. Oak, dark oak and mega spruce trees are great exhibit backdrops when paired with realistic rock work. Fallen or [[hollow logs|Blocks#Hollow-log]] make great perches, and so do [branches|Blocks#branch]]. Bald eagles live in temperate climates with distinct seasons, and can tolerate temperature extremes, but like other animals should always be given the option of an indoor shelter. 
 
 ## Variants
+There are four color variants of bald eagle: Washington DC, New York, Plymouth, and Seattle. These are in-game color variants only, not real subspecies.
