@@ -2,7 +2,7 @@
 These frisky, fat feathered friends are native to New Zealand, and due to their docile nature, they are very vulnerable to invasive predators. There are less than 250 kakapos left alive today, and they are all heavily monitored by scientists and conservationists.
 
 ## Spawning and taming
-Kakapos are a [[super rare|Animal-stats#rarity]] spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They always spawn individually or in a pair. They have an even 1:1 sex ratio and are not sexually dimorphic. 
+Kakapos are a [[super rare|Animal-stats#rarity]] spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They always spawn alone or in a pair. They have an even 1:1 sex ratio and are not sexually dimorphic. 
 
 The kakapo is a [[slow|Animal-stats#speed]], [[timid|Animal-stats#temperment]] animal, meaning they are wary of the player and will flee from them on sight until cornered or captured. 
 
@@ -18,6 +18,7 @@ Kakapos can use the [[scented ball|Items#scented ball]], [[hanging browse|Items#
 Kakapos have [[poor fertility|Animal-stats#fertility]], and can be bred with **sweet berries**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and produce 1-2 chicks that will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
+There are three color variants of kakapo: ripe, unripe, and overripe. 
