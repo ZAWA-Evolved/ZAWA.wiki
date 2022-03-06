@@ -4,7 +4,7 @@ Mandrills are big, colorful Old World monkeys, native to tropical rainforests in
 ## Spawning and taming
 Mandrills are [[uncommon|Animal-stats#rarity]] spawns in [[tropical alpine|List-of-animals-by-biome#tropical alpine]] biomes. They always spawn in groups of 3-5 animals. They have a 1:5 sex ratio and are sexually dimorphic.
 
-The mandrill is a  [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; they will acknowledge players, but not attack them unless hit.
+The mandrill is a  [[medium|Animal-stats#speed]] speed, [[defensive|Animal-stats#temperment]] animal; will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
 Mandrills can be tamed with [[omnivore kibble|Animal-stats#kibble]].
 
@@ -18,6 +18,7 @@ Mandrills can use the [[scented ball|Items#scented ball]], [[rope|Items#rope]], 
 Mandrills have [[good|Animal-stats#fertility]] fertility and can be bred with a **melon block**. As medium-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 infant that takes 7 minecraft days to reach adulthood.
 
 ## Exhibit building
-(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
+There are four color variants of mandrill: army, airforce, and navy. These are in-game color variants, not real subspecies.
