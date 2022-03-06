@@ -13,7 +13,6 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * [[Hornbill]] (great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, yellow-billed hornbill)
-* [[Giant anteater]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -40,6 +39,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * [[Spider monkey]] (black-headed spider monkey, red-faced spider monkey, brown spider monkey, white-bellied spider monkey)
+* [[Giant anteater]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
