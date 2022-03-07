@@ -66,8 +66,8 @@ Species variants of animals are listed, but not breed-only colors.
 * [[Dottyback]] (blue-striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, surge dottyback)
 * [[Gramma]] (golden basslet, black cap basslet, royal gramma, yellow lined basslet)
 * [[Honey bee]]
-* [[Marine angelfish]] (Annularis angelfish, bicolor angelfish, blueface angelfish, emperor angelfish, flame angelfish, lemonpeel angelfish, majestic angelfish, peppermint angelfish)
+* [[Marine angelfish]] (annularis angelfish, bicolor angelfish, blueface angelfish, emperor angelfish, flame angelfish, lemonpeel angelfish, majestic angelfish, peppermint angelfish)
 * [[Praying mantis]] (African mantis, Chinese mantis, devil’s flower mantis, European mantis, ghost mantis, orchid mantis)
 * [[Salmon]] (ocean phase, freshwater phase)
-* [[Scorpion]] (Arizona bark scorpion, Asian forest scorpion, emperor scorpion, Northern scorpion, common yellow scorpion, giant hairy desert scorpion, red claw scorpion)
-* [[Tarantula]] (Antilles pinktoe tarantula, Brazilian black tarantula, Chilean rose hair tarantula, cobalt blue tarantula, goliath birdeater tarantula, green bottle blue tarantula, king baboon tarantula, Mexican red knee tarantula, Western desert tarantula)
+* [[Scorpion]] (Arizona bark scorpion, Asian forest scorpion, emperor scorpion, northern scorpion, common yellow scorpion, giant hairy desert scorpion, red claw scorpion)
+* [[Tarantula]] (Antilles pinktoe tarantula, Brazilian black tarantula, Chilean rose hair tarantula, cobalt blue tarantula, goliath birdeater tarantula, green bottle blue tarantula, king baboon tarantula, Mexican red knee tarantula, western desert tarantula)
