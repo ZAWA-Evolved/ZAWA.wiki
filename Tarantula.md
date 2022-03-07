@@ -17,4 +17,4 @@ Tarantulas can be bred with [[mealworms|Items#mealworm]].
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
- Tarantula	Territorial	N/A	Ambient	N/A	Mealworms	N/A	2	2	N/A	Slow	Tarantula item (species dependant)	Venom, Spider Climbing	N/A	N/A	Rare	1	
+There are nine species represented in ZAWA Evolved: Antilles pinktoe tarantula, Brazilian black tarantula, Chilean rose hair tarantula, cobalt blue tarantula, goliath birdeater tarantula, green bottle blue tarantula, king baboon tarantula, Mexican red knee tarantula, and the western desert tarantula. 	
