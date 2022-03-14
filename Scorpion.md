@@ -11,7 +11,7 @@ Scorpions have 1 heart (2 points) of health, can deal 2 hearts (4 points) of dam
 
 As ambient animals, they do not need specialized care. 
 
-Tarantulas can be bred with [[termites|Items#termite]]. 
+Scorpions can be bred with [[termites|Items#termite]]. 
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
