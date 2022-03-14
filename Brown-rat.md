@@ -8,11 +8,11 @@ As [[ambient|Animal-stats#size]], [[timid|Animal-stats#temperament]] animals the
 
 Brown rats cannot be tamed, but are still perfect for your exhibits anyways! As [[fast|Animal-stats#speed]] speed animals, it may take you a couple tries.
 ## Care
-Butterflies have 3 heart (6 points) of health, can deal 0.5 hearts (1 point) damage, and drop [[rat|Items#rat]] upon death.
+Brown rats have 3 heart (6 points) of health, can deal 0.5 hearts (1 point) damage, and drop [[rat|Items#rat]] upon death.
 
 As ambient animals, they do not need specialized care.
 
-Butterflies can be bred with **seeds**. 
+Brown rats can be bred with **seeds**. 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
