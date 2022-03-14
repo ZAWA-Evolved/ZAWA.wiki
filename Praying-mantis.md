@@ -7,14 +7,14 @@ While ambient, as [[defensive|Animal-stats#temperament]] animals, attempting to 
 Praying mantises cannot be tamed, but are still perfect for your exhibits anyways! 
 
 ## Care
-Tarantulas have 1 hearts (2 points) of health, can deal 0.5 hearts (1 point) of damage, and drop [[praying mantis item|Items#praying mantis item]] (species dependent) upon death.
+Praying mantises have 1 heart (2 points) of health, can deal 0.5 hearts (1 point) of damage, and drop [[praying mantis|Items#praying mantis item]] item (species dependent) upon death.
 
 As ambient animals, they do not need specialized care. 
 
-Tarantulas can be bred with [[mealworms|Items#mealworm]]. 
+Praying mantises can be bred with [[mealworms|Items#mealworm]]. 
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-There are six species represented in ZAWA Evolved: African mantis, Chinese mantis, devil’s flower mantis, European mantis, ghost mantis, and orchid mantis.
+There are six species of praying mantis represented in ZAWA Evolved: African mantis, Chinese mantis, devil’s flower mantis, European mantis, ghost mantis, and orchid mantis.
