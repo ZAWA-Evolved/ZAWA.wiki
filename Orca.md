@@ -1,6 +1,6 @@
 **<p align="center"> This page is a work in progress! </p>**
 ## Spawning and taming
-Orcas are [[rare|Animal-stats#rarity]] spawns in [[pelagic ocean|List-of-animals-by-biome#pelagic ocean]] biomes. They spawn in pods of 3-4 animals. They have an even 1:1 sex ratio and are sexually dimorphic.
+Orcas are [[rare|Animal-stats#rarity]] spawns in [[pelagic ocean|List-of-animals-by-biome#pelagic ocean]] biomes. They spawn in pods of 3-4 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The orca is a [[fast|Animal-stats#speed]], [[defensive|Animal-stats#temperament]] animal; they  will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring.
 
