@@ -1,6 +1,6 @@
 **<p align="center"> This page is a work in progress! </p>**
 ## Spawning and taming
-Spider monkeys are [[uncommon|Animal-stats#rarity]] spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (black-handed, red-faced), [[wet rainforest|List-of-animals-by-biome#wet rainforest]], and [[tropical alpine|List-of-animals-by-biome#tropical alpine]] (white-bellied) biomes. They always spawn in groups of 3. They have an even 1:1 sex ratio and are not sexually dimorphic. 
+Spider monkeys are [[uncommon|Animal-stats#rarity]] spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (black-handed, red-faced), [[wet rainforest|List-of-animals-by-biome#wet rainforest]], and [[tropical alpine|List-of-animals-by-biome#tropical alpine]] (white-bellied) biomes. They always spawn in groups of 3. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The spider monkey is a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal, meaning they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
