@@ -1,7 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 Flamingos are smart, social, and long-lived shellfish specialists, who use unique toothed beaks to filter feed. These gentle, gregarous birds are a wonderful addition to any zoo or park!
 ## Spawning and taming
-Flamingos are [[common|Animal-stats#rarity]] in [[slow fresh water|List-of-animals-by-biome#slow fresh water]] biomes. They are always in flocks of 4-6 animals. They have an even 1:1 sex ratio and are not sexually dimorphic. 
+Flamingos are [[common|Animal-stats#rarity]] in [[slow fresh water|List-of-animals-by-biome#slow fresh water]] biomes. They are always in flocks of 4-6 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The flamingo is a [[medium-speed|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal; they are aware of the player, but generally unbothered by their presence unless their young are attacked. 
 
