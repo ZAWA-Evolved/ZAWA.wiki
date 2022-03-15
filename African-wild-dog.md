@@ -48,10 +48,10 @@ African wild dogs have 4 natural variants: Picasso, Manet, Rembrandt and Worhol.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
-<table style="column-width=200px;">
+<table style="table-layout:fixed;">
   <tr>
-    <th>Picasso</td>
-    <th>Manet</td>
+    <th style="width:200px;">Picasso</td>
+    <th style="width:200px;">Manet</td>
   </tr>
   <tr>
     <td>Picasso image</td>
