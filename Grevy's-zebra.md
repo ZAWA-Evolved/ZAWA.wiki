@@ -3,7 +3,7 @@
 In real life, zebras are occasionally preyed on by African leopards, African lions, and other large African predators. They live in small herds of 5-10 during the dry season, comprised of several females, their young, and immature stallions.
 
 ## Spawning and taming
-Grevy's zebras are an [[uncommon|Animal-stats#rarity]] spawn in [[dry savanna biomes|List-of-animals-by-biome#dry-savanna]]. They always spawn in herds of 4. 
+Grevy's zebras are an [[uncommon|Animal-stats#rarity]] spawn in [[dry savanna biomes|List-of-animals-by-biome#dry-savanna]]. They always spawn in herds of 4. They have a 1:5 sex ratio and are not sexually dimorphic.
 
 The Grevy's zebra is a [[medium-speed|Animal-stats#speed]], [[defensive|Animal-stats#tdefensive]] animal and will retaliate against players who attack them. They also react aggressively towards players in the vicinity of their offspring. Zebras will sprint to attack aggressors or to flee predators.
 
