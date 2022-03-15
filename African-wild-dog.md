@@ -45,7 +45,22 @@ Since wild dogs are defensive carnivores, hungry dogs may be a danger to keepers
 ## Variants
 African wild dogs have 4 natural variants: Picasso, Manet, Rembrandt and Worhol. Pollock, a mostly black variant, is breed-only and does not spawn naturally.
 
-<!-- read more about markdown tables here: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables -->
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="column-width=200px;">
+  <tr>
+    <th>Picasso</td>
+    <th>Manet</td>
+  </tr>
+  <tr>
+    <td>Picasso image</td>
+    <td>Manet image</td>
+  </tr>
+</table>
+
+
+<!-- markdown table docs: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables -->
 
 Picasso | Manet | Rembrant | Worhol | Pollock
 --- | --- | --- | --- | ---
