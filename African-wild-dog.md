@@ -6,14 +6,13 @@ Like many predators, African wild dogs are threatened by habitat fragmentation, 
 
 
 ## Spawning and taming
-African wild dogs are a [[rare|Animal-stats#rarity]] spawn in [[wet savanna biomes|List-of-animals-by-biome#wet-savanna]]. They always spawn in packs of 4-6 animals. They have an even 1:1 sex ratio and are not sexually dimorphic.
+African wild dogs are a [[rare|Animal-stats#rarity]] spawn in [[wet savanna biomes|List-of-animals-by-biome#wet-savanna]]. They always spawn in packs of 4-6 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The African wild dog is a [[fast|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal; they will acknowledge players, but not attack them unless hit. Wild dogs display pack behavior, and if one dog is threatened, all dogs in the area will come to its defense. They are on much higher alert if their group includes pups, and players should be wary of approaching them. They will sprint towards players or threats to attack them and can move very quickly.
 
 Without their group, African wild dogs do not pose much of a threat; however, in packs, they can quickly overwhelm players. Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and enough darts to subdue an entire pack if trying to capture a dog. Wild dogs can be caught in [[capture nets|Animal-capture#capture-net]]. 
 
 African wild dogs can be tamed with [[carnivore kibble|Animal-stats#kibble]]. 
-
 
 ## Care
 Wild dogs have 9 hearts (18 points) of health, can deal 3 hearts (6 points) of damage, and drop [[medium meat|Items#medium-meat]] upon death.
