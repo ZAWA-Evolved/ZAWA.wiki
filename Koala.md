@@ -3,7 +3,7 @@ The **koala** is a [[small|List-of-animals-by-size#small]] [[marsupial|List-of-a
 In real life, koalas are solitary, slow moving animals that are notable for their specialization to feed on [[eucalyptus|Plants#Eucalyptus-tree]] foliage. Often called the "koala bear," these animals are actually marsupials. These small, slow-moving eucalyptus specialists are often mocked for being an evolutionary joke, but are a great example of a well-specialized animal filing an otherwise empty niche. Unfortunately, their very picky palette means koalas are especially threatened by the rampant forest mismanagement in Australia, and are common road casualties as they try to travel between shrinking habitats.
 
 ## Spawning and taming
-Koalas are an [[uncommon|Animal-stats#rarity]] spawn in [[dry forest biomes|List-of-animals-by-biome#dry-forest]]. They spawn alone.
+Koalas are an [[uncommon|Animal-stats#rarity]] spawn in [[dry forest biomes|List-of-animals-by-biome#dry-forest]]. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 Koalas are a [[slow|Animal-stats#speed]], [[neutral|Animal-stats#neutral]]; they will not attack the player unless their young are threatened. They can be [[picked up|Animal-capture#bare-hand-capture]] with a right click without issue. 
 
