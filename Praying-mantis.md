@@ -7,7 +7,7 @@ While ambient, as [[defensive|Animal-stats#temperament]] animals, attempting to 
 Praying mantises cannot be tamed, but are still perfect for your exhibits anyways! 
 
 ## Care
-Praying mantises have 1 heart (2 points) of health, can deal 0.5 hearts (1 point) of damage, and drop [[praying mantis|Items#praying mantis item]] item (species dependent) upon death.
+Praying mantises have 1 heart (2 points) of health, can deal 0.5 hearts (1 point) of damage, and drop [[praying mantis item|Items#praying mantis item]] item (species dependent) upon death.
 
 As ambient animals, they do not need specialized care. 
 
