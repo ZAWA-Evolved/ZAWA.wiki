@@ -1,7 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-Polar bears are [[super rare|Animal-stats#rarity]] spawns in [[coastal tundra|List-of-animals-by-biome]] biomes. They always spawn alone. They have an even 1:1 sex ratio and are not sexually dimorphic.
+Polar bears are [[super rare|Animal-stats#rarity]] spawns in [[coastal tundra|List-of-animals-by-biome]] biomes. They always spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The polar bear is a [[medium|Animal-stats#speed]] speed, [[aggressive|Animal-stats#temperament]] animal; they are an active threat to unprepared players, and will pursue and attempt to kill them on sight.
 
