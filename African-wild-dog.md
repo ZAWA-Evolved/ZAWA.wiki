@@ -54,8 +54,9 @@ African wild dogs have 4 natural variants: Picasso, Manet, Rembrandt and Worhol.
     <th style="width:200px;">Manet</td>
   </tr>
   <tr>
-    <td>Picasso image</td>
-    <td>Manet image</td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694712966455326/01_African_wild_dog_Picasso.png" width="200px">
+    </td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694789327945788/02_African_wild_dog_Manet.png" width="200px"></td>
   </tr>
 </table>
 
