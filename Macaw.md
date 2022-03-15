@@ -1,7 +1,7 @@
 **<p align="center"> This page is a work in progress! </p>**
 
 ## Spawning and taming
-Macaws are [[common|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] (scarlet, green-winged, blue and gold, chestnut-fronted), [[dry rainforest|List-of-animals-by-biome#dry rainforest]] (hyacinth, red-shouldered), [[dry forest|List-of-animals-by-biome#dry forest]] (spix, military, blue-throated) biomes. They always spawn in flocks of 1-4 animals. They have an even 1:1 sex ratio and are not sexually dimorphic.
+Macaws are [[common|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] (scarlet, green-winged, blue and gold, chestnut-fronted), [[dry rainforest|List-of-animals-by-biome#dry rainforest]] (hyacinth, red-shouldered), [[dry forest|List-of-animals-by-biome#dry forest]] (spix, military, blue-throated) biomes. They always spawn in flocks of 1-4 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The macaw is a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal; they are wary of the player and will flee from them on sight until cornered or captured. 
 
