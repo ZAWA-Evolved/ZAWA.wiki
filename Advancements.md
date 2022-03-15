@@ -1,9 +1,13 @@
 # General
-### Welcome to the jungle
-**Welcome to the jungle** is earned by simply joining a world with ZAWA: Evolved installed!
+### Welcome to the Jungle
+**Welcome to the Jungle** is earned by simply joining a world with ZAWA: Evolved installed!
+
+### Karma
+**Karma** is earned when a player is killed by an [[orca]]!
+
 
 # Animal capture
-For the purposes of these achievements, "capturing" means picking up or netting one of each animal. Spawning one with a spawn egg or taming them does not count.
+For the purposes of these achievements, "capturing" can mean using [[any capture method|Animal-capture]] on the specified animal. Spawning one with a spawn egg or taming them does not count.
 
 ### Catching Willy
 **Catching Willy** is earned by capturing an [[orca]]. Its name is a reference to the film, *Free Willy.*
@@ -46,7 +50,7 @@ For the purposes of this advancement, "every single animal" counts as one of eac
 ### Hanna Hard Work Award
 **Hanna Hard Work Award** is earned by crafting or obtaining one of each enrichment object.
 
-To earn this advancement, the player will need to craft or obtain all enrichment [[blocks]] and [[entities]].
+To earn this advancement, the player will need to craft or obtain all enrichment [[blocks|Blocks#enrichment-blocks]] and [[entities|Items#enrichment]].
 
 ### Ready For Anything
 **Ready For Anything** is earned by crafting or obtaining one of each capture item. 
