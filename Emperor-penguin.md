@@ -2,7 +2,7 @@
 Penguins are highly specialized waterbirds that are threatened by the lack of regulation on international waters. Overfishing and nuisance killing hurt penguins as well as other pescatarian predators. Supporting the conservation legislation that protects penguins doesn't only help them; it protects all of the fish, invertebrates, and marine mammals in the ocean. 
 
 ## Spawning and taming
-Emperor penguins are [[common|Animal-stats#rarity]] spawns in [[coastal tundras|List-of-animals-by-biome#coastal tundra]] biomes. They spawn in pods of 4-6 animals. They have an even 1:1 sex ratio and are not sexually dimorphic.
+Emperor penguins are [[common|Animal-stats#rarity]] spawns in [[coastal tundras|List-of-animals-by-biome#coastal tundra]] biomes. They spawn in pods of 4-6 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The emperor penguin is a [[slow|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal; they will not attack the player unless their young are threatened.
 
