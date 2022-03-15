@@ -2,7 +2,7 @@ This is a list of animals by general, non-scientific type. This list may be usef
 
 Some animals may appear on multiple lists. 
 
-Animals from officially supported ZAWA addons are listed. Animals from Lil' Critters are marked with a cross (†), and animals from ZAWA: Essentials are marked with an asterisk (*).
+Animals from officially supported ZAWA addons are listed. Animals from Lil' Critters are marked with a cross (†), and animals from ZAWA: Essentials (unreleased) are marked with an asterisk (*). While both of these addons are currently not available in 1.16.5, their creators hope to port them from 1.12.2 to 1.16.5 sometime soon!
 
 ### Birds
 Feathered bipeds.
