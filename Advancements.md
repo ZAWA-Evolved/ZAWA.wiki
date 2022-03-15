@@ -1,4 +1,4 @@
-## Animal capture
+# Animal capture
 For the purposes of these achievements, "capturing" means picking up or netting one of each animal. Spawning one with a spawn egg or taming them does not count.
 
 ### Catching Willy
@@ -18,7 +18,7 @@ To earn this advancement, the player will need to craft (or trade for) a [[tranq
 ### Route 1 Trainer
 **Route 1 Trainer** is earned by capturing one of each [[ambient]] invertebrate.
 
-To earn this advancement, the player will need to [[net|Animal-capture#capture-net]] one of each of the following: [[butterfly]], `REDACTED`, `REDACTED`, [[honey bee]], [[leafcutter ant]], [[praying mantis]], [[scorpion]], and [tarantula]].
+To earn this advancement, the player will need to [[net|Animal-capture#capture-net]] one of each of the following: [[butterfly]], [[praying mantis]], [[scorpion]], and [[tarantula]].
 
 ### Seasoned Explorer
 **Seasoned Explorer** is earned by capturing one animal of each [[rarity|Animal-stats#rarity]].
@@ -35,11 +35,15 @@ For the purposes of this advancement, "every single animal" counts as one of eac
 **This Isn't For Volleyball?** is earned by capturing an animal in a [[seine net|Animal-capture#seine-net]].
 
 
-## Animal husbandry
+# Animal husbandry
+
+### Conservation Sensation
+**Conservation Sensation** is earned by successfully breeding one of [[every single animal|List-of-all-animals]] in the mod. 
+
+For the purposes of this advancement, "every single animal" counts as one of each entity. Players do not have to breed one of each [[variant or species variant|Animal-stats#variant]].
 
 
-## Items and crafting
+# Items and crafting
 
 ### These will increase in value!
-
 **These will increase in value!** is earned by crafting one of each [[animal plush|Blocks#Animal-plush]] decoration block. Its name is a reference to the beanie baby craze of the late 1990's. 
