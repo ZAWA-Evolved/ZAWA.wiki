@@ -2,7 +2,7 @@
 These frisky, fat feathered friends are native to New Zealand, and due to their docile nature, they are very vulnerable to invasive predators. There are less than 250 kakapos left alive today, and they are all heavily monitored by scientists and conservationists.
 
 ## Spawning and taming
-Kakapos are a [[super rare|Animal-stats#rarity]] spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They always spawn alone or in a pair. They have an even 1:1 sex ratio and are not sexually dimorphic. 
+Kakapos are a [[super rare|Animal-stats#rarity]] spawn in [[wet forest|List-of-animals-by-biome#wet forest]] biomes. They always spawn alone or in a pair. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The kakapo is a [[slow|Animal-stats#speed]], [[timid|Animal-stats#temperment]] animal, meaning they are wary of the player and will flee from them on sight until cornered or captured. 
 
