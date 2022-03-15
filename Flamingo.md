@@ -21,3 +21,7 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 
 ## Variants
 There are six species of flamingo represented in ZAWA Evolved: American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, and lesser flamingo.
+
+American | Greater | Lesser | James' | Chilean | Andean
+--- | --- | --- | --- | --- | --- 
+![american](https://media.discordapp.net/attachments/951208236483244032/951226537481474078/01_Flamingo_American.png) | ![Greater](https://media.discordapp.net/attachments/951208236483244032/951226610881798164/02_Flamingo_Greater.png) | ![Lesser](https://media.discordapp.net/attachments/951208236483244032/951226660357820446/03_Flamingo_Lesser.png) | ![James'](https://media.discordapp.net/attachments/951208236483244032/951226706377728091/04_Flamingo_Jamess.png) | ![Chilean](https://media.discordapp.net/attachments/951208236483244032/951226764934393866/05_Flamingo_Chilean.png)| ![Andean](https://media.discordapp.net/attachments/951208236483244032/951226859817951232/06_Flamingo_Andean.png)
