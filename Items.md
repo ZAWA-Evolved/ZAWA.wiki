@@ -1,12 +1,14 @@
-> Jump to: [Data book](#Data-book), [Enrichment](#Enrichment), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
+> Jump to: [Animal Data book](#animal-data-book), [Enrichment](#Enrichment), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
+
+# Animal Data book
+An **animal data book** can be used to learn more about all the animals in ZAWA: Evolved! It has two functions: you can right click with the book itself to open and browse all encyclopedia entries for the ZAWA animals, or you can right click with the book directly on an animal for information about that specific animal and their stats!  
+An animal data book can be crafted with **1x [[earthworm|Blocks#insects]], 1x oak leaves, 2x feather, 4x dirt, 1x book.**
+
 
 # Animal drops
 ## Large meat
 ## Medium meat
 ## Small meat
-
-
-# Data book
 
 
 # Enrichment
