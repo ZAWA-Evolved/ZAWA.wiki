@@ -192,8 +192,8 @@ One wall forage can be crafted with **2x [Wire Fence](https://github.com/Mnesiko
 
 ## Bug Box
 The **bug box** is an item used to breed **insects** as animal feed. They appear as several stacked trays of substrate, with veggie scraps inside.  
-Bug boxes are slightly less than a block tall, and can be stacked and placed next to each other while functioning as normal. They are one of the first steps of a sustainable zoo food chain.  
-Bug boxes are almost entirely necessary to feed [[insectivore|Insectivore-diet]] animals, as feeder insects are otherwise rare items obtained by breaking rare blocks. Many [[ambient|Ambient]] animals also use feeder insects to breed.  
+Bug boxes can be stacked and placed next to each other while functioning as normal. They are one of the first steps of a sustainable zoo food chain.  
+Bug boxes are almost entirely necessary to feed [[insectivore|Diets#Insectivore]] animals, as feeder insects are otherwise rare items obtained by breaking rare blocks. Many [[ambient|Ambient]] animals also use feeder insects to breed.  
 The bug box has a shellfish-farming counterpart called the [mussel box](#mussel-box).
 ### Insects
 Zookeepers will need to find a starting stock of insects to start a bug box farm. There are three options, which are all found in different locations and fed different items.  
