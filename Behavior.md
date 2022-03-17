@@ -2,6 +2,8 @@ Some animal species display special **behaviors.** Whether it's a fun animation 
 
 Many behaviors are listed on animals' wiki pages, and indicated as icons in their [[data book|Items#data-book]] profile.
 
+As of the first Beef Beta version, many of these behaviors are not yet implemented and cannot be seen in-game.
+
 ## Bathing
 **Bathing** is a behavior displayed by tamed [[parrots|List-of-animals-by-type#parrots]].
 
