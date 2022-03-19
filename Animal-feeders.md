@@ -40,11 +40,11 @@ Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab and 5x Sto
 One wall bowl can be crafted with **1x Food Bowl, 1x Iron Ingot, 1x Log and 2x Iron Nugget.**
 
 ### Wall forage
-**Wall forages** are wooden boxes with a wire fenced front. They are used to provide roughage for [[herbivores]]. As such, they only display "grain" and "leaves" textures. Wall forages cannot be filled with water.
+**Wall forages** are wooden boxes with a wire fenced front. They are used to provide roughage for [[herbivores|Diets#herbivore]]. As such, they only display "grain" and "leaves" textures. Wall forages cannot be filled with water.
 
-One wall forage can be crafted with **2x [[Wire Fence|Bars#wire-fence]], 3x Wooden Slab, and 4x Stripped Log.** Because wall forages have wood variants, all of the wood used needs to be the same type.
+One wall forage can be crafted with **2x [[Wire Bars|Bars#wire-bars]], 3x Wooden Slab, and 4x Stripped Log.** Because wall forages have wood variants, all of the wood used needs to be the same type.
 
 ### Wooden trough\*
 **Wooden troughs** are hollowed out sideways logs. They are good for keeping a rustic, wilderness look in exhibits.
 
-\**Wooden troughs are only available in the [[Essentials|ZAWA:Essentials-addon]] addon.*
+\**Wooden troughs are only available in the [[Essentials|ZAWA%3A-Essentials-addon]] addon.*
