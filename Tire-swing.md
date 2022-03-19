@@ -4,4 +4,4 @@ Tire swing blocks appear different based on how they are placed. When placed on 
 
 Tire swings are great additions to play structures, climbing structures, or semi-aquatic animal pools. When within 2 blocks of a tire swing, animals instantly gain 2 enrichment points. Other than being used for animals, tire swings can be used in zoo playgrounds and rest areas for guests.
 
-One tire swing can be crafted with **1x [Rope](#rope) and 4x Black Concrete.**
+One tire swing can be crafted with **1x [[Rope]] and 4x Black Concrete.**
