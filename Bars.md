@@ -16,25 +16,25 @@ Any bars can be crafted into **two full blocks** with **4x bars**.
 Bar blocks can be crafted into **bar slabs** with **3x bar block.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates.
 
 
-#### Acrylic bars
+### Acrylic bars
 **Acrylic bars** have dark, powder-coated, thin bars.
 
 Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Black Dye.**
 
 
-#### Steel bars
+### Steel bars
 **Steel bars** are cleaner and more modern-looking than Iron Bars. Simple, versatile and sleek, they are a solid choice for building exhibits. They are also slightly cheaper to craft, requiring 2 iron nuggets instead of iron ingots.
 
 Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 
 
-#### Wire bars
+### Wire bars
 **Wire bars** are thin, clean chain-link fencing. They allow for very good visibility into and out of exhibits, while still keeping animals contained. They are cheaper than both Iron Bars and [Steel Bars](#steel-bars).
 
 Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an alternating pattern.
 
 
-#### Zoo bars
+### Zoo bars
 **Zoo bars** have green, powder-coated bars that are perfect for old-fashioned zoos or themed buildings.
 
 Eight zoo bars can be crafted with **8x [Steel Bars](#steel-bars) around 1x Green Dye.**
