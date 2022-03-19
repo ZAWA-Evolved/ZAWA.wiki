@@ -47,4 +47,4 @@ One wall forage can be crafted with **2x [[Wire Bars|Bars#wire-bars]], 3x Wooden
 ### Wooden trough\*
 **Wooden troughs** are hollowed out sideways logs. They are good for keeping a rustic, wilderness look in exhibits.
 
-\**Wooden troughs are only available in the [[Essentials|ZAWA%3A-Essentials-addon]] addon.*
+\**Wooden troughs are only available in the [Essentials](https://github.com/ZAWA-Evolved/ZAWA/wiki/ZAWA%3A-Essentials-addon) addon.*
