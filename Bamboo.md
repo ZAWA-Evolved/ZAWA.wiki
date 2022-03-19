@@ -1,3 +1,7 @@
+| **Bamboo** |
+| --- |
+| ![](https://media.discordapp.net/attachments/954857218187075644/954857350211190794/file_1.png) |
+
 **Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.  
 Four bamboo blocks can be crafted with **4x [[Bamboo|Plants#bamboo]] of the same variety.**
 
