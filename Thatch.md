@@ -1,3 +1,8 @@
+| **Thatch** |
+| --- |
+| ![](https://media.discordapp.net/attachments/954857218187075644/954857364165656586/file_3.png) |
+
+
 **Thatch** is a building block.
 
 Four thatch blocks can be crafted with **1x String and 4x [[Yellow Bamboo|Plants#bamboo]].**
