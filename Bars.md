@@ -9,7 +9,7 @@ Bars come in four variants: **acrylic, steel, wire, and zoo.** All of these bloc
 
 Bars can be crafted into **bar doors** with **3x iron nugget and 3x bars.** Despite being crafted out of metal, bar doors all behave like wooden doors and can be opened with a right-click, as well as with redstone.
 
-Any bars can be crafted into **trapdoors** with **2x iron nugget and 2x bars.** Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Temperament#aggressive]] animals.
+Any bars can be crafted into **trapdoors** with **2x iron nugget and 2x bars.** Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Animal-stats#aggressive]] animals.
 
 Any bars can be crafted into **two full blocks** with **4x bars**.
 
