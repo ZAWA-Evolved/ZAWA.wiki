@@ -11,7 +11,7 @@ Zookeepers will need to find a starting stock of insects to start a bug box farm
 **Earthworms** can be found by breaking birch, spruce and dark oak [[rotting logs|Rotting-log]]. They can be fed most organic items, including **apples, carrots, potatoes, beetroot, wheat, and seeds.**  
 **Mealworms** can be found by breaking oak and dark oak [rotting logs|Rotting-log]]. They need to be fed **carrots or potatoes.**
 
-**Termites** can be found by breaking acacia and jungle [rotting logs|Rotting-log]]. They need to be fed **sticks.**
+**Termites** can be found by breaking acacia and jungle [[rotting logs|Rotting-log]]. They need to be fed **sticks.**
 
 ### Farming
 Once a starting insect is found, the player must place one insect, as well as one or multiple feed items, in the bug box. One feed item is enough for eight "breeding attempts," which have a 50% chance of generating a new insect item on each use. One attempt to create a new insect happens per 1000 ticks. Up to a whole stack of food can be placed in the box to fuel a colony.
