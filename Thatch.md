@@ -10,9 +10,9 @@ Four thatch blocks can be crafted with **1x String and 4x [[Yellow Bamboo|Plants
 Thatch can be crafted into **slabs, stairs, doors, fences, fence gates, and trapdoors.**
 
 ### Thatch door
-| **Thatch door** |
-| --- |
-| <img src="https://media.discordapp.net/attachments/954857218187075644/955358900411039754/file_6.png" width="200px"> |
+| **Thatch door** | **Thatch trapdoor** |
+| --- | --- |
+| <img src="https://media.discordapp.net/attachments/954857218187075644/955358900411039754/file_6.png" width="200px"> | ![](https://media.discordapp.net/attachments/954857218187075644/955504714471059516/file_4.png) |
 
 **Thatch doors** and **thatch trapdoors** behave identically to vanilla wooden doors and trapdoors. They can be opened without the use of redstone by the player.
 
