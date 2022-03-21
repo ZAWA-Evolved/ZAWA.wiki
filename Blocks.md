@@ -9,10 +9,10 @@
 - Bamboo trapdoor
 
 #### [[Bars]]
-- Acrylic bars
-- Steel bars
-- Wire bars
-- Zoo bars
+- Acrylic bars, door, slab, trapdoor
+- Steel bars, door, slab, trapdoor
+- Wire bars, door, slab, trapdoor
+- Zoo bars, door, slab, trapdoor
 
 #### [[Mulch]]
 - Acacia mulch
@@ -23,6 +23,12 @@
 - Spruce mulch
 
 #### [[Rotting log]]
+- Acacia rotting log
+- Birch rotting log
+- Dark oak rotting log
+- Jungle rotting log
+- Oak rotting log
+- Spruce rotting log
 
 #### [[Rope fence]]
 
