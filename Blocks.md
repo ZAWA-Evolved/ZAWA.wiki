@@ -1,20 +1,46 @@
 ## Decorative blocks
 
-#### [[Bamboo]]
-- Bamboo door
-- Bamboo fence
-- Bamboo fence gate
-- Bamboo slab
-- Bamboo stairs
-- Bamboo trapdoor
+### [[Bamboo]]
+  - Bamboo door
+  - Bamboo fence
+  - Bamboo fence gate
+  - Bamboo slab
+  - Bamboo stairs
+  - Bamboo trapdoor
+- Black bamboo
+  - Black bamboo door
+  - Black bamboo fence
+  - Black bamboo fence gate
+  - Black bamboo slab
+  - Black bamboo stairs
+  - Black bamboo trapdoor
+- Yellow bamboo
+  - Yellow bamboo door
+  - Yellow bamboo fence
+  - Yellow bamboo fence gate
+  - Yellow bamboo slab
+  - Yellow bamboo stairs
+  - Yellow bamboo trapdoor
 
-#### [[Bars]]
-- Acrylic bars, door, slab, trapdoor
-- Steel bars, door, slab, trapdoor
-- Wire bars, door, slab, trapdoor
-- Zoo bars, door, slab, trapdoor
+### [[Bars]]
+- Acrylic bars
+  - Acrylic door
+  - Acrylic slab
+  - Acrylic trapdoor
+- Steel bars
+  - Steel door
+  - Steel slab
+  - Steel trapdoor
+- Wire bars
+  - Wire door
+  - Wire slab
+  - Wire trapdoor
+- Zoo bars
+  - Zoo door
+  - Zoo slab
+  - Zoo trapdoor
 
-#### [[Mulch]]
+### [[Mulch]]
 - Acacia mulch
 - Birch mulch
 - Dark oak mulch
@@ -22,7 +48,7 @@
 - Oak mulch
 - Spruce mulch
 
-#### [[Rotting log]]
+### [[Rotting log]]
 - Acacia rotting log
 - Birch rotting log
 - Dark oak rotting log
@@ -30,9 +56,9 @@
 - Oak rotting log
 - Spruce rotting log
 
-#### [[Rope fence]]
+### [[Rope fence]]
 
-#### [[Thatch]]
+### [[Thatch]]
 - Thatch door
 - Thatch fence
 - Thatch fence gate
@@ -44,36 +70,36 @@
 ## Enrichment blocks
 See: [[Enrichment|Animal-care#Enrichment]]
 
-#### [[Branch]]
+### [[Branch]]
 
-#### [[Climbing vine]]
+### [[Climbing vine]]
 
-#### [[Hanging browse]]
+### [[Hanging browse]]
 - Hay hanging browse
 - Leaf hanging browse
 
-#### [[Heat lamp]]
+### [[Heat lamp]]
 
-#### [[Heat rock]]
+### [[Heat rock]]
 
-#### [[Perching stand]]
+### [[Perching stand]]
 
-#### [[Puzzle feeder]]
+### [[Puzzle feeder]]
 
-#### [[Rope]]
+### [[Rope]]
 
-#### [[Salt lick]]
+### [[Salt lick]]
 
-#### [[Scratching post]]
+### [[Scratching post]]
 
-#### [[Sprinkler]]
+### [[Sprinkler]]
 
-#### [[Tire swing]]
+### [[Tire swing]]
 
 
 ## Functional blocks
 
-#### [[Animal feeders]]
+### [[Animal feeders]]
 - Food bowl
 - Metal trough
 - Pedestal feeder
@@ -82,6 +108,6 @@ See: [[Enrichment|Animal-care#Enrichment]]
 - Wall bowl
 - Wall forage
 
-#### [[Bug Box]]
+### [[Bug Box]]
 
-#### [[Mussel box]]
+### [[Mussel box]]
