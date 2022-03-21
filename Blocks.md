@@ -14,6 +14,14 @@
 - Wire bars
 - Zoo bars
 
+#### [[Mulch]]
+- Acacia mulch
+- Birch mulch
+- Dark oak mulch
+- Jungle mulch
+- Oak mulch
+- Spruce mulch
+
 #### [[Rotting log]]
 
 #### [[Rope fence]]
