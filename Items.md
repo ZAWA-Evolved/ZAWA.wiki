@@ -2,13 +2,13 @@
 
 # Animal Data book
 An **animal data book** can be used to learn more about all the animals in ZAWA: Evolved! It has two functions: you can right click with the book itself to open and browse all encyclopedia entries for the ZAWA animals, or you can right click with the book directly on an animal for information about that specific animal and their stats!  
-An animal data book can be crafted with **1x [[earthworm|Blocks#insects]], 1x oak leaves, 2x feather, 4x dirt, 1x book.**
+An animal data book can be crafted with **1x [[earthworm|Bug-Box#insects]], 1x oak leaves, 2x feather, 4x dirt, 1x book.**
 
 
 # Animal drops
-## Large meat
-## Medium meat
-## Small meat
+### Large meat
+### Medium meat
+### Small meat
 
 
 # Enrichment
@@ -36,11 +36,11 @@ A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 
 
 # Kibble
-## Carnivore kibble
-## Herbivore kibble
-## Omnivore kibble
-## Piscivore kibble
-## Shellfish kibble
+### Carnivore kibble
+### Herbivore kibble
+### Omnivore kibble
+### Piscivore kibble
+### Shellfish kibble
 
 
 # Target stick
