@@ -1,4 +1,4 @@
-> Jump to: [Animal Data book](#animal-data-book), [Enrichment](#Enrichment), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
+> Jump to: [Animal Data book](#animal-data-book), [Enrichment](#Enrichment), [Feeder items](#Feeder-items), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
 
 # Animal Data book
 An **animal data book** can be used to learn more about all the animals in ZAWA: Evolved! It has two functions: you can right click with the book itself to open and browse all encyclopedia entries for the ZAWA animals, or you can right click with the book directly on an animal for information about that specific animal and their stats!  
@@ -33,6 +33,16 @@ Scented balls come in 16 colors. Players can select what color they would like t
 Interacting with a scented ball gives animals 2 enrichment points. Animals will "attack" them (either by sprinting at them and pushing them around, or pouncing on them) until their enrichment is filled. When pushed by an animal or player, scented balls will roll.  
 The [boomer ball](#boomer-ball) is a similar, larger enrichment item for rougher play.  
 A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
+
+
+# Feeder items
+*See: [[Bug box]] and [[Mussel box]]*
+### Clam
+### Earthworm
+### Mealworms
+### Mussels
+### Shrimp
+### Termites
 
 
 # Kibble
@@ -78,4 +88,4 @@ Like with animal species variants, players can pick what color of zoo cart they 
 * The **brown** zoo cart is dark brown, yellow and blue with a bear logo.
 
 
-> Jump to: [Data book](#Data-book), [Enrichment](#Enrichment), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
+> Jump to: [Data book](#Data-book), [Enrichment](#Enrichment), [Feeder items](#Feeder-items), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
