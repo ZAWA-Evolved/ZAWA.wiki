@@ -8,9 +8,8 @@ The bug box has a shellfish-farming counterpart called the [[mussel box]].
 ### Insects
 Zookeepers will need to find a starting stock of insects to start a bug box farm. There are three options, which are all found in different locations and fed different items.
 
-**Earthworms** can be found by breaking birch, spruce and dark oak [[rotting logs|Rotting-log]]. They can be fed most organic items, including **apples, carrots, potatoes, beetroot, wheat, and seeds.**  
-**Mealworms** can be found by breaking oak and dark oak [[rotting logs|Rotting-log]]. They need to be fed **carrots or potatoes.**
-
+**Earthworms** can be found by breaking birch, spruce, and dark oak [[rotting logs|Rotting-log]]. They can be fed most organic items, including **apples, carrots, potatoes, beetroot, wheat, and seeds.**  
+**Mealworms** can be found by breaking oak and dark oak [[rotting logs|Rotting-log]]. They need to be fed **carrots or potatoes.**  
 **Termites** can be found by breaking acacia and jungle [[rotting logs|Rotting-log]]. They need to be fed **sticks.**
 
 ### Farming
