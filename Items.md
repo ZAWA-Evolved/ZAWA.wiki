@@ -1,4 +1,4 @@
-> Jump to: [Animal Data book](#animal-data-book), [Enrichment](#Enrichment), [Feeder items](#Feeder-items), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
+> Tip: Use the ctrl+F function to find a specific item!
 
 # Animal Data book
 An **animal data book** can be used to learn more about all the animals in ZAWA: Evolved! It has two functions: you can right click with the book itself to open and browse all encyclopedia entries for the ZAWA animals, or you can right click with the book directly on an animal for information about that specific animal and their stats!  
@@ -105,6 +105,3 @@ Like with animal species variants, players can pick what color of zoo cart they 
 * The **purple** zoo cart is dark purple with white and pink stripes. It has a pink and white panda logo. 
 * The **magenta** zoo cart is light pink with blue, pink and white stripes. It has a white unicorn logo.
 * The **brown** zoo cart is dark brown, yellow and blue with a bear logo.
-
-
-> Jump to: [Data book](#Data-book), [Enrichment](#Enrichment), [Feeder items](#Feeder-items), [Kibble](#Kibble), [Target Stick](#Target-stick), [Zoo Cart](#Zoo-cart)
