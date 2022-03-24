@@ -49,11 +49,11 @@ Items can be added to diets, and can generally be changed, through [[data packs|
 * [[Nectivore|Diets#Nectivore]] is a specialist diet consisting of sugar and flower nectar.
 * [[Ruminant|Diets#Ruminant]] is a diet consisting of fibrous plant material.
 * [[Omnivore|Diets#Omnivore]] is an extreme generalist diet. With the exception of animal byproducts and some toxic fruits, omnivorous animals can eat almost every food in the game, including cooked meat and prepared foods.
-* [[Insectivore|Diets#Insectivore]] is a carnivore diet consisting of [[farmed food invertebrates|Blocks#bug-box]] and other arthropods.
+* [[Insectivore|Diets#Insectivore]] is a carnivore diet consisting of [[farmed food invertebrates|Bug-box]] and other arthropods.
 * [[Large carnivore|Diets#Large-carnivore]] is a carnivore diet consisting of large animal meat.
 * [[Piscivore|Diets#Piscivore]] is a diet consisting of fish and fish products.
 * [[Scavenger|Diets#Scavenger]] is an extreme generalist carnivore diet. Scavenger animals can eat nearly every meat, fish, and animal product in the game, including eggs, bones, leather, and rotten flesh.
-* [[Shellfish|Diets#Shellfish]] is a specialist piscivore diet consisting of aquatic arthropods and [[farmed shellfish|Blocks#mussel-box]].
+* [[Shellfish|Diets#Shellfish]] is a specialist piscivore diet consisting of aquatic arthropods and [[farmed shellfish|mussel-box]].
 * [[Small carnivore|Diets#Small-carnivore]] is a carnivore diet consisting of small animals, small animal meat, and eggs.
 
 # Thirst
