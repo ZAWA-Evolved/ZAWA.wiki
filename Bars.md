@@ -16,7 +16,7 @@ Any bars can be crafted into **two full blocks** with **4x bars**.
 Bar blocks can be crafted into **bar slabs** with **3x bar block.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates.
 
 
-### Acrylic bars
+## Acrylic bars
 | **Acrylic bars** | **Acrylic door** | **Acrylic trapdoor** |
 | --- | --- | --- |
 | ![](https://media.discordapp.net/attachments/954857218187075644/954873371340984381/file.png) | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943671115796/file_8.png" width="200px"> | ![](https://media.discordapp.net/attachments/954857218187075644/955504778971066438/file.png) |
@@ -26,7 +26,7 @@ Bar blocks can be crafted into **bar slabs** with **3x bar block.** Bar slabs ar
 Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Black Dye.**
 
 
-### Steel bars
+## Steel bars
 | **Steel bars** | **Steel door** | **Steel trapdoor** |
 | --- | --- | --- |
 | ![](https://media.discordapp.net/attachments/954857218187075644/954873371542290462/file_1.png) | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943457185812/file.png" width="200px"> | ![](https://media.discordapp.net/attachments/954857218187075644/955504779273052241/file_3.png) |
@@ -36,7 +36,7 @@ Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Bl
 Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 
 
-### Wire bars
+## Wire bars
 | **Wire bars** | **Wire door** | **Wire trapdoor** |
 | --- | --- | --- |
 | ![](https://media.discordapp.net/attachments/954857218187075644/954873371764604988/file_2.png) | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943205556234/file_1.png" width="200px"> | ![](https://media.discordapp.net/attachments/954857218187075644/955504779507941397/file_5.png) |
@@ -46,7 +46,7 @@ Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an alternating pattern.
 
 
-### Zoo bars
+## Zoo bars
 | **Zoo bars** | **Zoo door** | **Zoo trapdoor** |
 | --- | --- | --- |
 | ![](https://media.discordapp.net/attachments/954857218187075644/954873371970138142/file_3.png) | <img src="https://media.discordapp.net/attachments/954857218187075644/955358942941298758/file_2.png" width="200px"> | ![](https://media.discordapp.net/attachments/954857218187075644/955504779780579388/file_7.png) |
