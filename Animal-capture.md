@@ -6,7 +6,7 @@ Tranquilized animals will be stunned for only a minute; during this time they ca
 Tranquilizer guns are only traded by Weaponsmiths and cannot be crafted in survival. While difficult to obtain, they have 1028 uses and can be repaired with an **iron ingot** in an anvil.
 
 One tranquilizer gun can be traded for **6x Emeralds** from a Weaponsmith villager.  
-Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Venom bottle|Items#venom-bottle]], and 1x Wool of any color.**
+Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Venom bottle]], and 1x Wool of any color.**
 
 
 # Bare hand capture
@@ -24,7 +24,7 @@ Using the capture net on an entity deals 1 heart (2 points) of damage to an anim
 
 Capture nets have four uses before breaking. They can be repaired in an anvil with an **iron ingot.**
 
-One capture net can be crafted with **3x [[Rope|Blocks#rope]], 1x Iron and 1x Stick.**
+One capture net can be crafted with **3x [[Rope]], 1x Iron and 1x Stick.**
 
 
 # Capture cage
@@ -46,7 +46,7 @@ Only placeable in water, these net blocks are the perfect tool for safely catchi
 
 Once a seine net has caught an animal, it will break into an item containing them and try to float to the surface. Unfortunately, these nets become entangled after use, and as such will break once the animal is released.
 
-Four seine nets can be crafted with **4x Iron and 5x [[Rope|Blocks#rope]].**
+Four seine nets can be crafted with **4x Iron and 5x [[Rope]].**
 
 
 # Slingshot net
