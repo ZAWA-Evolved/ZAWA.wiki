@@ -3,15 +3,52 @@
 ## Animal drops
 ### Brown rat
 ### Butterfly
+- Monarch butterfly
+- Green hairstreak butterfly
+- Red admiral butterfly
+- Cabbage white butterfly
+- Eastern tiger swallowtail butterfly
+- Black swallowtail butterfly
+- Cloudless sulphur butterfly
+- Blue morpho butterfly
+- Zebra swallowtail butterfly
+- Tawny emperor butterfly
+- White checkered butterfly
 ### Large meat
 ### Medium meat
+### Praying mantis
+- African praying mantis
+- Chinese praying mantis
+- Devils flower praying mantis
+- European praying mantis
+- Ghost praying mantis
+- Orchid praying mantis
 ### Scorpion
+- Arizona bark scorpion
+- Asian forest scorpion
+- Emperor scorpion
+- Northern scorpion
+- Common yellow scorpion
+- Giant hairy desert scorpion
+- Red claw scorpion
 ### Small meat
 ### Tarantula
+- Antilles pinktoe tarantula
+- Brazilian black tarantula
+- Chilean rosehair tarantula
+- Cobalt blue tarantula
+- Goliath birdeater tarantula
+- Greenbottle blue tarantula
+- King baboon tarantula
+- Mexican red knee tarantula
+- Western desert tarantula
 
 ## Enrichment entities
+See: [[Enrichment|Animal-care#Enrichment]]
 ### [[Boomer ball]]
 ### [[Ice treat]]
+- Apple ice treat
+- Beef ice treat
 ### [[Scented ball]]
 
 ## Feeder items
