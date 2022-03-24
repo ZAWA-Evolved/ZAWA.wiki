@@ -1,11 +1,11 @@
 > Tip: Use the ctrl+F function to find a specific item!
 
-# Animal Data book
+## Animal Data book
 An **animal data book** can be used to learn more about all the animals in ZAWA: Evolved! It has two functions: you can right click with the book itself to open and browse all encyclopedia entries for the ZAWA animals, or you can right click with the book directly on an animal for information about that specific animal and their stats!  
 An animal data book can be crafted with **1x [[earthworm|Bug-Box#insects]], 1x oak leaves, 2x feather, 4x dirt, 1x book.**
 
 
-# Animal drops
+## Animal drops
 ### Brown rat
 ### Butterfly
 ### Large meat
@@ -15,8 +15,8 @@ An animal data book can be crafted with **1x [[earthworm|Bug-Box#insects]], 1x o
 ### Tarantula
 
 
-# [[Capture cage|Animal-capture#capture-cage]]
-# [[Capture net|Animal-capture#capture-net]]
+## [[Capture cage|Animal-capture#capture-cage]]
+## [[Capture net|Animal-capture#capture-net]]
 
 
 # Enrichment
@@ -43,7 +43,7 @@ The [boomer ball](#boomer-ball) is a similar, larger enrichment item for rougher
 A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 
 
-# Feeder items
+## Feeder items
 *See: [[Rotting log]], [[Rock hide]], [[Bug box]], and [[Mussel box]]*
 ### Clam
 ### Earthworm
@@ -53,7 +53,7 @@ A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 ### Termites
 
 
-# Kibble
+## Kibble
 ### Carnivore kibble
 ### Herbivore kibble
 ### Omnivore kibble
@@ -61,28 +61,28 @@ A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 ### Shellfish kibble
 
 
-# [[Net launcher|Animal-capture#slingshot-net]]
-# [[Seine net|Animal-capture#seine-net]]
-# [[Slingshot net|Animal-capture#slingshot-net]]
+## [[Net launcher|Animal-capture#slingshot-net]]
+## [[Seine net|Animal-capture#seine-net]]
+## [[Slingshot net|Animal-capture#slingshot-net]]
 
 
-# Target stick
+## Target stick
 The **target stick** is an item used to safely move animals. Unlike in Rebuilt, the player can no longer order animals to stay or follow.  
 Keepers can right-click a tamed animal with the target stick, and then right-click a block. The animal will then walk to the block without needing to be [[captured|Animal-capture]]. However, the animal needs to be at full [[hunger|Animal-care#Hunger]] to comply, otherwise it will ignore the order.  
 One target stick can be crafted with **1x Red Wool and 2x Stick.**
 
 
-# [[Tranquilizer dart|Animal-capture#tranquilizer-gun]]
-# [[Tranquilizer gun|Animal-capture#tranquilizer-gun]]
+## [[Tranquilizer dart|Animal-capture#tranquilizer-gun]]
+## [[Tranquilizer gun|Animal-capture#tranquilizer-gun]]
 
 
-# Toxin sac
+## Toxin sac
 **Toxin sacs** were the old item obtained by farming venomous animals, however they have been replaced with the [Venom bottle](#venom-bottle). *You should craft **1x toxin sac** and **1x glass bottle** together to get the new venom bottles, do this before this item is removed in a future update!*
-# Venom bottle
+## Venom bottle
 **Venom bottles** can be obtained by farming venomous animals such as the [[scorpion]] and [[tarantula]]. Right click on these animals with an empty bottle to milk them of their venom, but be careful; these animals are dangerous!
 
 
-# Zoo cart
+## Zoo cart
 The **zoo cart** is a utility vehicle.  
 When placed by the player, the zoo cart can be ridden with a right click. It is approximately as fast as the fastest horse mobs, and can drive up 1-block slopes.  
 Zoo carts can also be used for storage and item transportation. When shift-right clicked, they have a 48-item (double chest) inventory. This can allow players to move large quantities of food, building blocks, or animal nets across a map or a large zoo build with ease.  
