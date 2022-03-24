@@ -1,13 +1,13 @@
 Some animal species display special **behaviors.** Whether it's a fun animation that guests will want to see, or a habit like climbing or swimming that may cause containment issues, keepers should study up on animals' behavior.
 
-Many behaviors are listed on animals' wiki pages, and indicated as icons in their [[data book|Items#data-book]] profile.
+Many behaviors are listed on animals' wiki pages, and indicated as icons in their [[animal data book]] profile.
 
 As of the first Beef Beta version, many of these behaviors are not yet implemented and cannot be seen in-game.
 
 ## Bathing
 **Bathing** is a behavior displayed by tamed [[parrots|List-of-animals-by-type#parrots]].
 
-When parrots are given access to a water source block or a [[feeder|Blocks#feeders]] block filled with water, they will splash around in it and spray water particles around. 
+When parrots are given access to a water source block or a [[feeder|animal-feeders]] block filled with water, they will splash around in it and spray water particles around. 
 
 
 ## Chatter
@@ -19,11 +19,11 @@ When in a group of the same species (or entity), birds show a special animation.
 ## Climbing
 **Climbing** is a behavior used by many animals.
 
-Animals that can climb are able to scale set block types to explore (or potentially escape) an enclosure. By default, this is **logs, stripped logs, planks, wooden fences, [[scratching posts|Blocks#Scratching-post]], [[ropes|Blocks#Rope]], and [[branches|Blocks#Branch]].** Some animals can also climb glass and glass panes.
+Animals that can climb are able to scale set block types to explore (or potentially escape) an enclosure. By default, this is **logs, stripped logs, planks, wooden fences, [[scratching posts|Scratching-post]], [[ropes|Rope]], and [[branches|Branch]].** Some animals can also climb glass and glass panes.
 
 Not every animal that can climb is obvious. Before building enclosures, keepers should double check what they are dealing with.
 
-Animal climbing can be prevented by building carefully. Covering exhibits with [[bars|Blocks#Bars]] can prevent climbing animals from getting up a high tree or building and jumping out, and building overhangs on wooden walls and fences will stop animals from scaling them. 
+Animal climbing can be prevented by building carefully. Covering exhibits with [[bars|Bars]] can prevent climbing animals from getting up a high tree or building and jumping out, and building overhangs on wooden walls and fences will stop animals from scaling them. 
 
 
 ## Pack behavior
