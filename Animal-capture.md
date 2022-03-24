@@ -6,7 +6,7 @@ Tranquilized animals will be stunned for only a minute; during this time they ca
 Tranquilizer guns are only traded by Weaponsmiths and cannot be crafted in survival. While difficult to obtain, they have 1028 uses and can be repaired with an **iron ingot** in an anvil.
 
 One tranquilizer gun can be traded for **6x Emeralds** from a Weaponsmith villager.  
-Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Toxin Sac|Items#toxin-sac]], and 1x Wool of any color.**
+Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Venom bottle|Items#venom-bottle]], and 1x Wool of any color.**
 
 ### Bare hand capture
 [[Ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], and [[small|List-of-animals-by-size#small]] animals can be **picked up** by right clicking them with an empty hand. Animals can then be set down by sneaking.
