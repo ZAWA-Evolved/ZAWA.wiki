@@ -1,4 +1,4 @@
-**Rotting logs** are decorative blocks that appear as hollow, fallen logs with dirt, grass, or another substrate inside. *\*Not implemented in current versions:* These blocks generate naturally as part of **fallen trees** in forest, taiga, jungle, dark forest, and savanna biomes. 
+**Rotting logs** are decorative blocks that appear as hollow, fallen logs with dirt, grass, or another substrate inside. These blocks generate naturally\* as part of **fallen trees** in forest, taiga, jungle, dark forest, and savanna biomes.
 
 When broken, each block has a 10% chance to yield 1-4 [[feeder insects|Bug-box]] by default, and a fortune enchanted tools increases that chance.
  - Acacia rotting logs drop **termites.**
@@ -11,3 +11,5 @@ When broken, each block has a 10% chance to yield 1-4 [[feeder insects|Bug-box]]
 Rotting logs can be placed in animal exhibits to create realistic hiding places, climbing structures, and nests. They can be **waterlogged**. [[Aquatic plants|Plants#Aquatic-plants]] can be placed on them.
 
 Rotting logs can be crafted with **2x Logs of their type and 1x Dirt.**
+
+*\*Natural generation is not implemented in current versions, you must craft them to obtain them.*
