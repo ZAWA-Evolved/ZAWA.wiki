@@ -60,7 +60,9 @@ One target stick can be crafted with **1x Red Wool and 2x Stick.**
 
 
 # Toxin sac
-**Toxin sacs** can be obtained by farming venomous animals such as the [[scorpion]] and [[tarantula]]. Right click on these animals with an empty bottle to milk them of their venom, but be careful; these animals are dangerous!
+**Toxin sacs** were the old item obtained by farming venomous animals, however they have been replaced with the [Venom bottle](#venom-bottle). *You should craft **1x toxin sac** and **1x glass bottle** together to get the new venom bottles, do this before this item is removed in a future update!*
+# Venom bottle
+**Venom bottles** can be obtained by farming venomous animals such as the [[scorpion]] and [[tarantula]]. Right click on these animals with an empty bottle to milk them of their venom, but be careful; these animals are dangerous!
 
 
 # Zoo cart
