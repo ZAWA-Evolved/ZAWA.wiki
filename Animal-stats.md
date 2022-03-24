@@ -10,7 +10,7 @@
 
 ## Name
 **Naming animals** is not necessary, but may help keepers keep track of individual animals. Also, if you were a zoo animal, wouldn't you want a name?  
-Tamed animals can be renamed from their individual [[data book|Items#Data-book]] profile. Using a name tag item is not necessary.
+Tamed animals can be renamed from their individual [[animal data book]] profile. Using a name tag item is not necessary.
 
 
 
@@ -24,8 +24,8 @@ Some animals also use **sexed spawning.** Males or females may be more common, u
 
 
 ## Size
-**Size** is a stat that defines several other animal attributes, such as [[hunger|animal-care#hunger]] and [[gestation time|Animal-breeding]].  
-The size stat directly correlates to an animal's real-life size, and can be assumed with some accuracy without the use of the [[data book|Items#Data-book]]. Animals are categorized into five different sizes: **tiny, small, medium, large, and giant.**  
+**Size** is a stat that defines several other animal attributes, such as [[hunger|animal-care#hunger]] and [[gestation time|Animal-breeding#gestation]].  
+The size stat directly correlates to an animal's real-life size, and can be assumed with some accuracy without the use of the [[animal data book]]. Animals are categorized into five different sizes: **tiny, small, medium, large, and giant.**  
 [[Ambient]] is technically a size but is never applied to full ZAWA animals.  
 A list of animals by size can be found [[here|List-of-animals-by-size]].
 
