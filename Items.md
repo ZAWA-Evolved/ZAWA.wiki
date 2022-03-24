@@ -6,9 +6,17 @@ An animal data book can be crafted with **1x [[earthworm|Bug-Box#insects]], 1x o
 
 
 # Animal drops
+### Brown rat
+### Butterfly
 ### Large meat
 ### Medium meat
+### Scorpion
 ### Small meat
+### Tarantula
+
+
+# [[Capture cage|Animal-capture#capture-cage]]
+# [[Capture net|Animal-capture#capture-net]]
 
 
 # Enrichment
@@ -36,7 +44,7 @@ A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 
 
 # Feeder items
-*See: [[Bug box]] and [[Mussel box]]*
+*See: [[Rotting log]], [[Rock hide]], [[Bug box]], and [[Mussel box]]*
 ### Clam
 ### Earthworm
 ### Mealworms
@@ -53,10 +61,19 @@ A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
 ### Shellfish kibble
 
 
+# [[Net launcher|Animal-capture#slingshot-net]]
+# [[Seine net|Animal-capture#seine-net]]
+# [[Slingshot net|Animal-capture#slingshot-net]]
+
+
 # Target stick
 The **target stick** is an item used to safely move animals. Unlike in Rebuilt, the player can no longer order animals to stay or follow.  
 Keepers can right-click a tamed animal with the target stick, and then right-click a block. The animal will then walk to the block without needing to be [[captured|Animal-capture]]. However, the animal needs to be at full [[hunger|Animal-care#Hunger]] to comply, otherwise it will ignore the order.  
 One target stick can be crafted with **1x Red Wool and 2x Stick.**
+
+
+# [[Tranquilizer dart|Animal-capture#tranquilizer-gun]]
+# [[Tranquilizer gun|Animal-capture#tranquilizer-gun]]
 
 
 # Toxin sac
