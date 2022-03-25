@@ -28,7 +28,7 @@ Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trap
 
 One bamboo door can be crafted with **6x [[Bamboo]] of the same variety.**
 
-Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the same variety..**
+Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the same variety.**
 
 
 ### Bamboo fence
