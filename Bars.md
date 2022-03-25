@@ -20,7 +20,7 @@ Bar blocks can be crafted into **bar slabs** with **3x bar block.** Bar slabs ar
 ## Acrylic bars
 | **Acrylic bars** | **Acrylic door** | **Acrylic fence** | **Acrylic slab** | **Acrylic trapdoor** |
 | --- | --- | --- | --- | --- |
-| img | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943671115796/file_8.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371340984381/file.png" height="200px"> | img | <img src="https://media.discordapp.net/attachments/954857218187075644/955504778971066438/file.png" width="200px"> |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031126290006076/file.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943671115796/file_8.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371340984381/file.png" height="200px"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031126503931994/file_7.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955504778971066438/file.png" width="200px"> |
 
 **Acrylic bars** have dark, powder-coated, thin bars.
 
@@ -30,7 +30,7 @@ Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Bl
 ## Steel bars
 | **Steel bars** | **Steel door** | **Steel fence** | **Steel slab** | **Steel trapdoor** |
 | --- | --- | --- | --- | --- |
-| img | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943457185812/file.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371542290462/file_1.png" height="200px"> | img | <img src="https://media.discordapp.net/attachments/954857218187075644/955504779273052241/file_3.png" width="200px"> |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031126797537350/file_1.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943457185812/file.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371542290462/file_1.png" height="200px"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031127011438622/file_6.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955504779273052241/file_3.png" width="200px"> |
 
 **Steel bars** are cleaner and more modern-looking than Iron Bars. Simple, versatile and sleek, they are a solid choice for building exhibits. They are also slightly cheaper to craft, requiring 2 iron nuggets instead of iron ingots.
 
@@ -40,7 +40,7 @@ Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 ## Wire bars
 | **Wire bars** | **Wire door** | **Wire fence** | **Wire slab** | **Wire trapdoor** |
 | --- | --- | --- | --- | --- |
-| img | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943205556234/file_1.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371764604988/file_2.png" height="200px"> | img | <img src="https://media.discordapp.net/attachments/954857218187075644/955504779507941397/file_5.png" width="200px"> |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031127263109140/file_2.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955358943205556234/file_1.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371764604988/file_2.png" height="200px"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031127510548500/file_5.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955504779507941397/file_5.png" width="200px"> |
 
 **Wire bars** are thin, clean chain-link fencing. They allow for very good visibility into and out of exhibits, while still keeping animals contained. They are cheaper than both Iron Bars and [Steel Bars](#steel-bars).
 
@@ -50,7 +50,7 @@ Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an
 ## Zoo bars
 | **Zoo bars** | **Zoo door** | **Zoo fence** | **Zoo slab** | **Zoo trapdoor** |
 | --- | --- | --- | --- | --- |
-| img | <img src="https://media.discordapp.net/attachments/954857218187075644/955358942941298758/file_2.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371970138142/file_3.png" height="200px"> | img | <img src="https://media.discordapp.net/attachments/954857218187075644/955504779780579388/file_7.png" width="200px"> |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031127703502868/file_3.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955358942941298758/file_2.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/954873371970138142/file_3.png" height="200px"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957031127963545640/file_4.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955504779780579388/file_7.png" width="200px"> |
 
 **Zoo bars** have green, powder-coated bars that are perfect for old-fashioned zoos or themed buildings.
 
