@@ -13,6 +13,6 @@ Zookeepers will need to find a starting stock of insects to start a bug box farm
 **Termites** can be found by breaking acacia and jungle [[rotting logs|Rotting-log]]. They need to be fed **sticks.**
 
 ### Farming
-Once a starting insect is found, the player must place one insect, as well as one or multiple feed items, in the bug box. One feed item is enough for eight "breeding attempts," which have a 50% chance of generating a new insect item on each use. One attempt to create a new insect happens per 1000 ticks. Up to a whole stack of food can be placed in the box to fuel a colony.
+Once a starting insect is found, the player can place one insect and their appropriate feed items in the bug box. One insect item is enough for up to eight "breeding attempts," as long as eight feed items are provided. There is a 50% chance of generating a new insect item on each attempt. One attempt to create a new insect happens per 1000 ticks if feed exists. Up to a whole stack of food can be placed in the box to fuel a colony.
 
 The bug box has 5 slots to "breed" insects into, and each can store one stack of bugs.
