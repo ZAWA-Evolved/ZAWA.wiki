@@ -1,3 +1,7 @@
+| **Mussel box** |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/957041427563573268/mussel_box.png" height="200px"> |
+
 The **mussel box** is an item used to breed **shellfish** as animal feed.
 
 Mussel boxes can be stacked and placed next to each other while functioning as normal. They are one of the first steps of a sustainable zoo food chain.
