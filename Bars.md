@@ -1,7 +1,8 @@
-**Bars** are a staple building block for ZAWA, since early versions of Rebuilt.  
+**Bars** are a staple building block for ZAWA, since early versions of Rebuilt.
+
 Bars come in four variants: **acrylic, steel, wire, and zoo.** All of these blocks share the same features.
-* They are 1-block tall and have the same hitbox as vanilla Iron Bars.
-* They connect to each other, as well as solid blocks, wall blocks, and glass.
+* The fences are 1-block tall and have the same hitbox as vanilla Iron Bars.
+* The fences connect to each other, as well as solid blocks, wall blocks, and glass.
 * They can be crafted into doors and trapdoors.
 * They can be crafted into full blocks and slabs.
 * All bars and bar-related blocks can be waterlogged.
