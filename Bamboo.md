@@ -8,14 +8,14 @@ Both bamboo plants behave identically to vanilla minecraft's bamboo: they can be
 
 
 # Bamboo blocks
-| **Bamboo** | **Bamboo stairs** | **Bamboo slab** |
+| **Bamboo** | **Bamboo slab** | **Bamboo stairs** |
 | --- | --- | --- |
 | <img src="https://media.discordapp.net/attachments/954857218187075644/954863780267974737/ezgif.com-gif-maker.gif" height="200px"> | img | img |
 
 **Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.  
 Four bamboo blocks can be crafted with **4x [[Bamboo]] of the same variety.**
 
-Bamboo can be crafted into **slabs, doors, fences, fence gates, and trapdoors.**
+Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trapdoors.**
 
 
 ### Bamboo door
@@ -37,4 +37,4 @@ Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the sa
 **Bamboo fences** and **bamboo fence gates** are functional barriers.  
 Six bamboo fences can be crafted with **6x [[Bamboo]] of the same variety.**
 
-One bamboo gate can be crafted with **1x Bamboo Fence and 2x [[Bamboo]] of the same variety.**
+One bamboo fence gate can be crafted with **1x Bamboo Fence and 2x [[Bamboo]] of the same variety.**
