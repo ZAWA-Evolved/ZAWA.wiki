@@ -2,7 +2,8 @@ The **bug box** is an item used to breed **insects** as animal feed. They appear
 
 Bug boxes can be stacked and placed next to each other while functioning as normal. They are one of the first steps of a sustainable zoo food chain.
 
-Bug boxes are almost entirely necessary to feed [[insectivore|Diets#Insectivore]] animals, as feeder insects are otherwise rare items obtained by breaking rare blocks. Many [[ambient|Ambient]] animals also use feeder insects to breed.  
+Bug boxes are almost entirely necessary to feed [[insectivore|Diets#Insectivore]] animals, as feeder insects are otherwise rare items obtained by breaking rare blocks. Many [[ambient|Ambient]] animals also use feeder insects to breed.
+
 The bug box has a shellfish-farming counterpart called the [[mussel box]].
 
 ### Insects
