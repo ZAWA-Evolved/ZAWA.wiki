@@ -1,6 +1,6 @@
 | **Thatch** | **Thatch slab** | **Thatch stairs** |
 | --- | --- | --- |
-| <img src="https://media.discordapp.net/attachments/954857218187075644/954857364165656586/file_3.png" height="200px"> | img | img |
+| <img src="https://media.discordapp.net/attachments/954857218187075644/954857364165656586/file_3.png" height="200px"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957034011207815168/file_11.png" width="200x"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957034010977108078/file_12.png" height="200x"> |
 
 **Thatch** is a building block.
 
