@@ -8,9 +8,9 @@ Both bamboo plants behave identically to vanilla minecraft's bamboo: they can be
 
 
 # Bamboo blocks
-| **Bamboo** |
-| --- |
-| <img src="https://media.discordapp.net/attachments/954857218187075644/954863780267974737/ezgif.com-gif-maker.gif" height="200px"> |
+| **Bamboo** | **Bamboo stairs** | **Bamboo slab** |
+| --- | --- | --- |
+| <img src="https://media.discordapp.net/attachments/954857218187075644/954863780267974737/ezgif.com-gif-maker.gif" height="200px"> | img | img |
 
 **Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.  
 Four bamboo blocks can be crafted with **4x [[Bamboo]] of the same variety.**
