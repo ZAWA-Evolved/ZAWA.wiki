@@ -9,7 +9,7 @@ As [[ambient|Animal-stats#size]], [[timid|Animal-stats#temperament]] animals the
 Butterflies cannot be tamed, but are still perfect for your exhibits anyways! As [[medium|Animal-stats#speed]] speed animals, it may take you a couple tries.
 
 ## Care
-Butterflies have 1 heart (2 points) of health, can deal 0 damage, and drop [[butterfly item|Items#butterfly item]] (species dependent) upon death.
+Butterflies have 1 heart (2 points) of health, can deal 0 damage, and drop [[butterfly item|Items#butterfly]] (species dependent) upon death.
 
 As ambient animals, they do not need specialized care.
 
