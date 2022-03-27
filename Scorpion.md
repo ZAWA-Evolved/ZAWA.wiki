@@ -7,7 +7,7 @@ While ambient, as [[territorial|Animal-stats#temperament]] animals, attempting t
 Scorpions cannot be tamed, but are still perfect for your exhibits anyways! 
 
 ## Care
-Scorpions have 1 heart (2 points) of health, can deal 2 hearts (4 points) of damage, and drop [[scorpion item|Items#scorpion item]] (species dependent) upon death.
+Scorpions have 1 heart (2 points) of health, can deal 2 hearts (4 points) of damage, and drop [[scorpion item|Items#scorpion]] (species dependent) upon death.
 
 As ambient animals, they do not need specialized care. 
 
