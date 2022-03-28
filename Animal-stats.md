@@ -1,6 +1,6 @@
 ## [[Breeding item|Animal-breeding]]
 ## [[Diet|Animal-care#diets]]
-## [[Enrichment]]
+## [[Enrichment|Animal-care#enrichment]]
 ## [[Fertility|Animal-breeding#fertility]]
 
 
