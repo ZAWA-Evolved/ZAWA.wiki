@@ -1,26 +1,15 @@
-## Diet
-
-
-## Fertility
+## [[Breeding item|Animal-breeding]]
+## [[Diet|Animal-care#diets]]
+## [[Enrichment]]
+## [[Fertility|Animal-breeding#fertility]]
 
 
 ## Kibble
 **Kibble** is needed to [[tame|Animal-taming]] ZAWA animals. Down from ZAWA: Rebuilt, ZAWA: Evolved only has [[5 types of craftable kibble|Items#kibble]].
 
 
-## Name
-**Naming animals** is not necessary, but may help keepers keep track of individual animals. Also, if you were a zoo animal, wouldn't you want a name?  
-Tamed animals can be renamed from their individual [[animal data book]] profile. Using a name tag item is not necessary.
-
-
-
+## Litter size
 ## Rarity
-
-
-## Sex
-An animal's **sex** affects breeding. Only a male and female and animal of the same species (or entity, for species variants) can be bred together.  
-Many animal species are sexually dimorphic, meaning the two sexes have physical differences. This may be minor, such as markings, or in animals like the [[mandrill]] or [[hornbill]], the two sexes may look like completely different species.  
-Some animals also use **sexed spawning.** Males or females may be more common, up to 5 females to 1 male.
 
 
 ## Size
