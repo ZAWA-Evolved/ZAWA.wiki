@@ -15,6 +15,11 @@ Different species of animals have different sets of enrichment equipment they ca
 
 
 # Health
+**Health** is vital.
+
+You can keep track of and check an animal's health with an [[animal data book]].
+
+An injured, tamed animal can be hand fed [[kibble|Items#kibble]], each restoring 5 points! Alternatively, an injured [[ambient]] animal can be hand fed their [[breeding item|animal-stats#breeding-item]], each restoring 1 point.
 
 
 # Hunger
@@ -36,7 +41,7 @@ An animal's diet dictates what food items the animal can eat. Depending on an an
 
 Animals who are not kept fed will revert to wild behaviors based on their [[temperament|Animal-stats#temperament]], and if left hungry for too long, may die. Animals who are left without any food for 4 minecraft days (96000 ticks) will starve to death.  
 
-Edible items can be consumed by tamed animals out of [[feeders|animal-feeders]], off the ground, or when fed by hand. 
+Edible items can be consumed by tamed animals out of [[feeders|animal-feeders]] or when fed manually by hand. 
 
 Individual animals have a **favorite food** that yields 2x the usual food points. Animals will prioritize eating their favorite food out of [[feeders|animal-feeders]]. An animal's favorite food can be seen by right clicking them with the [[animal data book]].
 
@@ -69,7 +74,7 @@ Every animal has a thirst meter equal to its [hunger](#hunger), which is based o
 
 Animals need water to survive, and will begin to dehydrate to death after 4 days (96000 ticks) without access to it. Animals do not display [[wild behavior|Animal-stats#temperament]] when deprived of water, so it's important to monitor them. 
 
-Animals can consume water out of water-filled [[feeder blocks|Animal-feeders]], or from water source blocks. Building ponds, moats, watering holes and other water features can be a creative way to meet animals' water needs while keeping enclosures themed.
+Animals can consume water out of water-filled [[feeder blocks|Animal-feeders]], from water source blocks, or when given manually by hand with a bucket or water bottle. Building ponds, moats, watering holes and other water features can be a creative way to meet animals' water needs while keeping enclosures themed.
 
 
 > Jump to: [Enrichment](#enrichment), [Health](#health), [Hunger](#hunger), [Thirst](#thirst)
