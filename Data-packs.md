@@ -1,15 +1,15 @@
 A few features of ZAWA: Evolved have been coded to allow **customization via [data packs](https://minecraft.fandom.com/wiki/Data_pack)!** With this information, you will be able to customize things such as: adding new variants to existing animals, changing an animal's breeding item or kibble, altering the items within a diet, and more.
 
 # Creating a data pack
-First, follow [this guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack) for the basics.
+First, follow [this guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_data_pack) to get started with a working base data pack.
 
 ## Animal data
 *See: [[animal stats]]*
 
-All animal data files exist within the `entity_stats` data type. For example, the african wild dog data file would be located at `data/zawa/entity_stats/african_wild_dog.json`.
+All animal data files exist within the `entity_stats` data type. For example, the `zawa:african_wild_dog` file is located at `data/zawa/entity_stats/african_wild_dog.json`.
 
 **Temperament**, an enum: `timid`, `neutral`, `defensive`, `territorial`, or `aggressive`.  
-**Kibble**, an item. This can be any item that exists in your world, written as `namespace:item_id`.  
+**Kibble**, an item. This can be any item that exists in your world, written as `namespace:id`.  
 **Size**, an enum: `ambient`, `tiny`, `small`, `medium`, `large`, or `giant`.  
 **Fertility**, an enum: `low`, `medium`, or `high`.  
 **Breeding item**, an item. This can be any item that exists in your world, written as `namespace:id`.  
