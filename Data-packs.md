@@ -8,8 +8,6 @@ First, follow [this guide](https://minecraft.fandom.com/wiki/Tutorials/Creating_
 
 All animal data files exist within the `entity_stats` data type. For example, the african wild dog data file would be located at `data/zawa/entity_stats/african_wild_dog.json`.
 
-Different data is required for a full zoo animal than for an [[ambient]] animal. We will use the african wild dog and butterfly as our examples.
-
 **Temperament**, an enum: `timid`, `neutral`, `defensive`, `territorial`, or `aggressive`.  
 **Kibble**, an item. This can be any item that exists in your world, written as `namespace:item_id`.  
 **Size**, an enum: `ambient`, `tiny`, `small`, `medium`, `large`, or `giant`.  
@@ -21,6 +19,8 @@ Different data is required for a full zoo animal than for an [[ambient]] animal.
 **Enrichment**, a list of enrichment type lists: `zawa:blocks` is a list of any blocks that exist in your world, written as `namespace:id`; `zawa:entities` is a list of any entities that exist in your world, written as `namespace:id`.  
 **Variant count**, an integer.  
 **Captive variants**, an optional integer.
+
+Data requirements for a full zoo animal differ from an [[ambient]] animal. We will use the african wild dog and butterfly as our examples.
 
 #### `african_wild_dog.json`
 ```json
