@@ -40,6 +40,32 @@
   - Zoo slab
   - Zoo trapdoor
 
+### [[Bench]]
+- Concrete benches
+  - Black bench
+  - Blue bench
+  - Brown bench
+  - Cyan bench
+  - Gray bench
+  - Green bench
+  - Light blue bench
+  - Light gray bench
+  - Lime bench
+  - Magenta bench
+  - Orange bench
+  - Pink bench
+  - Purple bench
+  - Red bench
+  - White bench
+  - Yellow bench
+- Wooden benches
+  - Acacia bench
+  - Birch bench
+  - Dark oak bench
+  - Jungle bench
+  - Oak bench
+  - Spruce bench
+
 ### [[Mulch]]
 - Acacia mulch
 - Birch mulch
