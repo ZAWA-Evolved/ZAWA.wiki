@@ -9,19 +9,105 @@ All animal plushies have a **poem tooltip** contributed by ZAWA fanchat members 
 As of version 1.0, there are 26 animal plushies available. Crafting every animal plush available in the game earns the player the **These Will Increase In Value!** [[advancement|Advancements#these-will-increase-in-value]].
 
 
-### African wild dog plush
+## African wild dog plush
 This plush is the soft, cuddly counterpart of the [[African wild dog]].
 
 One wild dog plush can be crafted with **1x String, 2x Black Wool, 3x Brown Wool and 3x White Wool.**
 
 
-### Penguin plush
+## Eagle plush
+> _Bald is in my name, but I do have feathers!_  
+_I like to fly in all kinds of weather._  
+_You may see me fly, especially during the day!_  
+_Guess what I am? A bird of prey!_
+
+This plush is the soft, cuddly counterpart of the [[bald eagle]].
+
+One eagle plush can be crafted with **1x String, 3x White Wool, 4x Brown Wool, and 1x Yellow Wool.**
+
+
+## Flamingo plush
+This plush is the soft, cuddly counterpart of the [[flamingo]].
+
+One flamingo plush can be crafted with **1x String, 1x Black Wool, 2x Yellow Wool, and 5x Pink Wool.**
+
+
+## Giraffe plush
+> _I am spotted and the tallest mammal on earth!_  
+_My babies are 6 feet tall at birth!_  
+_I love to eat leaves, and my tongue is blue!_  
+_I can grow up to 20 feet! Wow! Who knew?_
+
+This plush is the soft, cuddly counterpart of the [[giraffe]].
+
+One giraffe plush can be crafted with **1x String, 4x Yellow Wool and 4x Orange Wool.**
+
+
+## Kangaroo plush
+This plush is the soft, cuddly counterpart of the [[red kangaroo]].
+
+One kangaroo plush can be crafted with **1x String, 1x Gray Wool, 3x Orange Wool and 4x White Wool.**
+
+
+## Koala plush
+This plush is the soft, cuddly counterpart of the [[koala]].
+
+One koala plush can be crafted with **1x String, 1x Gray Wool, 3x Light Gray Wool and 4x White Wool.**
+
+
+## Lion plush
+This plush is the soft, cuddly counterpart of the African lion.
+
+One lion plush can be crafted with **1x String, 3x Brown Wool and 5x Yellow Wool.**
+
+
+## Macaw plush
+This plush is the soft, cuddly counterpart of the [[macaw]]. It has two variants: the **scarlet macaw** and the **blue and gold macaw.**
+
+One red macaw plush can be crafted with **1x String, 1x Black Wool, 1x Yellow Wool, 1x Blue Wool, 1x White Wool and 4x Red Wool.**
+
+One blue macaw plush can be crafted with **1x String, 1x Black Wool, 1x White Wool, 1x Blue Wool, 3x Yellow Wool and 2x Blue Wool.**
+
+
+## Mandrill plush
+This plush is the soft, cuddly counterpart of the [[mandrill]].
+
+One mandrill plush can be crafted with **1x String, 1x Red Wool, 1x Light Blue Wool, 1x Yellow Wool, 1x Brown Wool, 2x Gray Wool and 2x White Wool.**
+
+
+## Monkey plush
+This plush is the soft, cuddly counterpart of the [[spider monkey]].
+
+One monkey plush can be crafted with **1x String, 1x Pink Wool and 7x Black Wool.**
+
+
+## Orangutan plush
+This plush is the soft, cuddly counterpart of the [[Sumatran orangutan]].
+
+One orangutan plush can be crafted with **1x String, 3x Gray Wool and 5x Orange Wool.**
+
+
+## Orca plush
+This plush is the soft, cuddly counterpart of the [[orca]].
+
+One orca plush can be crafted with **1x String, 3x White Wool and 5x Black Wool.**
+
+
+## Panda plush
+This plush is the soft, cuddly counterpart of the giant panda. It also has a **pink** variant.
+
+One panda plush can be crafted with **1x String, 4x White Wool, and 4x Black Wool.**
+
+One pink panda plush can be crafted with **1x String, 4x White Wool, and 4x Pink Wool.**
+
+
+## Penguin plush
 This plush is the soft, cuddly counterpart of the [[emperor penguin]].
 
 One penguin plush can be crafted with **1x String, 1x Yellow Wool, 1x Orange Wool, 3x Black Wool and 3x White Wool.**
 
 
-### Zebra plush
+## Zebra plush
 This plush is the soft, cuddly counterpart of the [[Grevy's zebra]]. It also has a **rainbow** variant.
 
 One zebra plush can be crafted with **1x String, 1x Gray Wool, 3x Black Wool and 4x White Wool.**
