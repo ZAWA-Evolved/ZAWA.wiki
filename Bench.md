@@ -1,0 +1,16 @@
+**Benches** are decorative blocks; they can be crafted in two main types: **wooden benches** and **concrete benches.** Wooden benches use stripped wooden panels on top of a rough concrete base. Concrete benches use colorful panels on top of a rough concrete base.
+
+When placed next to each other, and facing the same direction, bench blocks will connect.
+
+### Concrete bench
+Concrete benches can be crafted in any of the 16 dye colors. 
+
+Four concrete benches can be crafted with **5x Concrete and 4x Light Gray Concrete Powder.** All concrete colors use the same light gray powder in their crafting recipe.
+
+### Wooden bench
+
+Wooden benches can be crafted in any of the 7 wood types. Their color scheme matches [[waste bins|waste-bin]].
+
+Four wood benches can be crafted with **5x Wood Planks and 4x Concrete Powder.**
+
+Different wood types use different concrete powder. Birch and Warped wood use **white concrete powder,** Oak and Jungle wood use **light gray concrete powder,** and Acacia, Crimson, and Dark Oak wood use **gray concrete powder.**
