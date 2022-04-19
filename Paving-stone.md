@@ -1,0 +1,1 @@
+Paving stone comes in two color variants: dark and light. The recipe changes depending on what concrete powder is used.
