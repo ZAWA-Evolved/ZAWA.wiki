@@ -1,4 +1,12 @@
-## Decorative blocks
+# Decorative blocks
+Like Rebuilt, ZAWA:Evolved adds many **decorative blocks.** Decorative blocks provide no immediate animal husbandry function, but can help keepers to build a better zoo.
+
+Some decorative blocks, like fences and lamps, may have additional functions, just not ones immediately affecting zoo animals.
+
+> Tip: try using your browsers "find" function (ctrl+f) to search for a specific block!
+
+
+## Building and amenities
 
 ### [[Bamboo]]
   - Bamboo door
@@ -66,22 +74,6 @@
   - Oak bench
   - Spruce bench
 
-### [[Mulch]]
-- Acacia mulch
-- Birch mulch
-- Dark oak mulch
-- Jungle mulch
-- Oak mulch
-- Spruce mulch
-
-### [[Rotting log]]
-- Acacia rotting log
-- Birch rotting log
-- Dark oak rotting log
-- Jungle rotting log
-- Oak rotting log
-- Spruce rotting log
-
 ### [[Rope fence]]
 
 ### [[Thatch]]
@@ -91,6 +83,7 @@
 - Thatch slab
 - Thatch stairs
 - Thatch trapdoor
+
 
 
 ## Enrichment blocks
@@ -123,6 +116,7 @@ See: [[Enrichment|Animal-care#Enrichment]]
 ### [[Tire swing]]
 
 
+
 ## Functional blocks
 
 ### [[Animal feeders]]
@@ -131,9 +125,93 @@ See: [[Enrichment|Animal-care#Enrichment]]
 - Pedestal feeder
 - Stone bowl
 - Stone trough
+- Underwater feeder
 - Wall bowl
 - Wall forage
+  - Acacia wall forage
+  - Birch wall forage
+  - Dark oak wall forage
+  - Jungle wall forage
+  - Oak wall forage
+  - Spruce wall forage
 
 ### [[Bug Box]]
 
 ### [[Mussel box]]
+
+
+
+## Gift shop and fun decorations
+
+### [[Animal plush]]
+- African wild dog plush
+- Blue macaw plush
+- Eagle plush
+- Flamingo plush
+- Giraffe plush
+- Kangaroo plush
+- Koala plush
+- Lion plush
+- Mandrill plush
+- Monkey plush
+- Orangutan plush
+- Orca plush
+- Panda plush
+- Penguin plush
+- Pink panda plush
+- Rainbow zebra plush
+- Red macaw plush
+- Zebra plush
+
+
+
+## Landscaping
+
+### [[Mixed stone]]
+  - Mixed stone slab
+  - Mixed stone stairs
+  - Mixed stone wall
+- Mixed mossy stone
+  - Mixed mossy stone slab
+  - Mixed mossy stone stairs
+  - Mixed mossy stone wall
+
+### [[Mulch]]
+- Acacia mulch
+- Birch mulch
+- Dark oak mulch
+- Jungle mulch
+- Oak mulch
+- Spruce mulch
+
+### [[Paving stone]]
+- Dark paving stone
+  - Dark paving stone slab
+  - Dark paving stone stairs
+- Light paving stone
+  - Light paving stone slab
+  - Light paving stone stairs
+
+### [[River stone]]
+  - River stone slab
+  - River stone stairs
+  - River stone wall
+
+### [[Rock hide]]
+- Blackstone rock hide
+- Cobblestone rock hide
+- Sandstone rock hide
+
+### [[Rotting log]]
+- Acacia rotting log
+- Birch rotting log
+- Dark oak rotting log
+- Jungle rotting log
+- Oak rotting log
+- Spruce rotting log
+
+
+
+## Signs and paintings
+
+### [[Animal plaque]]
