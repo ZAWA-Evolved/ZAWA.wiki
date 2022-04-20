@@ -18,8 +18,8 @@ Botanists require a [[seed bank]] to refresh their trades.
 * Birch sapling x1 - 2 emeralds
 * Oak sapling x1 - 2 emeralds
 * Spruce sapling x1 - 2 emeralds
-* [[Black bamboo|bamboo#black-bamboo]] x1 - 5 emeralds
-* [[Yellow bamboo|bamboo#yellow-bamboo]] x1 - 5 emeralds
+* [[Black bamboo|bamboo]] x1 - 5 emeralds
+* [[Yellow bamboo|bamboo]] x1 - 5 emeralds
 
 **Journeyman level trades**
 * Acacia sapling x1 - 4 emeralds
