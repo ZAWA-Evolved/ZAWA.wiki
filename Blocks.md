@@ -1,9 +1,64 @@
+# Functional blocks
+
+> Tip: try using your browsers "find" function (ctrl+f) to search for a specific block!
+
+### [[Animal feeders]]
+- Food bowl
+- Metal trough
+- Pedestal feeder
+- Stone bowl
+- Stone trough
+- Underwater feeder
+- Wall bowl
+- Wall forage
+  - Acacia wall forage
+  - Birch wall forage
+  - Dark oak wall forage
+  - Jungle wall forage
+  - Oak wall forage
+  - Spruce wall forage
+
+### [[Bug Box]]
+
+### [[Mussel box]]
+
+
+
+## Enrichment blocks
+See: [[Enrichment|Animal-care#Enrichment]]
+
+### [[Branch]]
+
+### [[Climbing vine]]
+
+### [[Hanging browse]]
+- Hay hanging browse
+- Leaf hanging browse
+
+### [[Heat lamp]]
+
+### [[Heat rock]]
+
+### [[Perching stand]]
+
+### [[Puzzle feeder]]
+
+### [[Rope]]
+
+### [[Salt lick]]
+
+### [[Scratching post]]
+
+### [[Sprinkler]]
+
+### [[Tire swing]]
+
+
+
 # Decorative blocks
 Like Rebuilt, ZAWA:Evolved adds many **decorative blocks.** Decorative blocks provide no immediate animal husbandry function, but can help keepers to build a better zoo.
 
 Some decorative blocks, like fences and lamps, may have additional functions, just not ones immediately affecting zoo animals.
-
-> Tip: try using your browsers "find" function (ctrl+f) to search for a specific block!
 
 
 ## Building and amenities
@@ -84,60 +139,7 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 - Thatch stairs
 - Thatch trapdoor
 
-
-
-## Enrichment blocks
-See: [[Enrichment|Animal-care#Enrichment]]
-
-### [[Branch]]
-
-### [[Climbing vine]]
-
-### [[Hanging browse]]
-- Hay hanging browse
-- Leaf hanging browse
-
-### [[Heat lamp]]
-
-### [[Heat rock]]
-
-### [[Perching stand]]
-
-### [[Puzzle feeder]]
-
-### [[Rope]]
-
-### [[Salt lick]]
-
-### [[Scratching post]]
-
-### [[Sprinkler]]
-
-### [[Tire swing]]
-
-
-
-## Functional blocks
-
-### [[Animal feeders]]
-- Food bowl
-- Metal trough
-- Pedestal feeder
-- Stone bowl
-- Stone trough
-- Underwater feeder
-- Wall bowl
-- Wall forage
-  - Acacia wall forage
-  - Birch wall forage
-  - Dark oak wall forage
-  - Jungle wall forage
-  - Oak wall forage
-  - Spruce wall forage
-
-### [[Bug Box]]
-
-### [[Mussel box]]
+### [[Waste bin]]
 
 
 
