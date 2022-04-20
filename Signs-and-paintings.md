@@ -1,3 +1,5 @@
+**<p align="center">While these blocks have been revealed, they haven't been added in-game yet. Hang tight, they're coming!<p align="center">**
+
 ZAWA: Evolved adds several types of **signs, sign boards, and paintings.** 
 
 Most signs work similarly to vanilla paintings. Once placed, they can be shift-right clicked by the player. This opens a GUI where specific designs of each sign can be picked.
