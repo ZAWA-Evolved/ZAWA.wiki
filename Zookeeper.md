@@ -1,19 +1,19 @@
-**Zookeepers** are NPCs that can be `REDACTED`. They are `REDACTED`, and can even be `REDACTED`.
+**Zookeepers** are NPCs that can be hired by the player to perform zoo husbandry tasks. They are versatile helpers in both animal keeping and zoo maintenance, and can even be assigned to give other players items or speak dialogue for multiplayer servers.
 
 Zookeepers have 10 hearts (20 health points) just like the player.
 
-2-5 zookeepers can spawn with a `REDACTED`. `REDACTED` can generate in plains, savanna, jungle, extreme hills and taiga biomes. Zookeepers can spawn in 1 of 8 textures, and can even be further customized with dyes. Zookeepers, like animals, can be named in their GUI without the use of a name tag.
+2-5 zookeepers can spawn with a **research post** structure. Research posts can generate in plains, savanna, jungle, extreme hills and taiga biomes. Zookeepers can spawn in 1 of 8 textures, and can even be further customized with dyes. Zookeepers, like animals, can be named in their GUI without the use of a name tag.
 
 Zookeepers seek shelter indoors at night. Players should consider building shelter buildings in or around exhibits where they plan on housing zookeepers.
 
 Like villager NPCs, zookeepers can open and close doors. They cannot, however, use gates or trapdoors.
 
-Zookeepers will never be attacked by animals, even wild or unhappy tamed animals. Their secret is, presumably, their `REDACTED` which the player can obtain.
+Zookeepers will never be attacked by animals, even wild or unhappy tamed animals. Their secret is, presumably, their [[keeper uniforms|zookeeper-uniform]].
 
 ## Trading
-Zookeepers are a reliable method of obtaining [[zoo decor|Blocks#decorative-blocks]] and [[animal care|Animal-care]] items. Unless a player has `REDACTED`, repeated trading is `REDACTED`. 
+Zookeepers are a reliable method of obtaining [[zoo decor|Blocks#decorative-blocks]] and [[animal care|Animal-care]] items. Unless a player has large sums of emeralds, repeated trading is the most practical way to hire them.
 
-Zookeepers' job site block is the `REDACTED`, which they need to refresh trades.
+Zookeepers' job site block is the [[animal care kit]], which they need to refresh trades.
 
 **Novice level trades**
 * [[Carnivore kibble|Items#carnivore-kibble]] x 3 - 4 emeralds
@@ -24,29 +24,29 @@ Zookeepers' job site block is the `REDACTED`, which they need to refresh trades.
 * [[Shellfish kibble|Items#shellfish-kibble]] x 3 - 4 emeralds
 
 **Apprentice level trades**
-* [[Bug box|Blocks#Bug-box]] x1 - 8 emeralds
-* `REDACTED` x 2 - 10 emeralds
-* `REDACTED` x1 - 4 emeralds
-* `REDACTED` x1 - 8 emeralds
+* [[Bug box]] x1 - 8 emeralds
+* [[Capture net]] x 2 - 10 emeralds
+* [[Target stick|Items#target-stick]] x1 - 4 emeralds
+* [[Mussel box]] x1 - 8 emeralds
 
 **Journeyman level trades**
-* [[Acrylic fence|Blocks#acrylic-fence]] x 32 - 25 emeralds
-* [[Bar fence|Blocks#bar-fence]] x32 - 25 emeralds
-* [[Steel bars|Blocks#steel-bars]] x32 - 25 emeralds
-* [[Wire fence|Blocks#wire-fence]] x32 - 25 emeralds
+* [[Acrylic fence|Bars#acrylic-fence]] x 32 - 25 emeralds
+* [[Zoo fence|Bars#zoo-fence]] x32 - 25 emeralds
+* [[Steel bars|Bars#steel-bars]] x32 - 25 emeralds
+* [[Wire fence|Bars#wire-fence]] x32 - 25 emeralds
 
 **Expert level trades**
-* `REDACTED` x1 - 30 emeralds
-* `REDACTED` x1 - 30 emeralds
+* [[Net launcher|Animal-capture#net-launcher]] x1 - 30 emeralds
+* [[Capture cage|Animal-capture#capture-cage]] x1 - 30 emeralds
 
 **Master level trades**
-* `REDACTED` x1 - 20 emeralds
-* `REDACTED` x1 - 60 emeralds
+* [[Zookeeper hat|zookeeper-unform#hat]] x1 - 20 emeralds
+* [[Zookeeper uniform]] x1 - 60 emeralds
 * [[Zoo cart|Items#Zoo-cart]] x1 - 64 emeralds
 * Spawn zookeeper x1 - 64 emeralds
 
 
-## `REDACTED`
+## Hiring
 `REDACTED` costs 20 emeralds up front, or automatically by getting them to Master level, but is permanent. They've got to pay off their student loans somehow.
 
 `REDACTED` zookeepers' GUI can be opened by shift-right clicking them. Right clicking them is used for `REDACTED`, and cannot open their GUI.
