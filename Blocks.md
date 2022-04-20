@@ -217,3 +217,7 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 ## Signs and paintings
 
 ### [[Animal plaque]]
+### [[Animal portrait|Signs-and-paintings#animal-portrait]]
+### [[Educational sign|Signs-and-paintings#educational-sign]]
+### [[Map|Signs-and-paintings#map]]
+### [[Zoo sign|Signs-and-paintings#zoo-sign]]
