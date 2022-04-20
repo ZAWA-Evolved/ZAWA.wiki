@@ -1,3 +1,5 @@
+**<p align="center">While this vehicle has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+
 The **zoo cart** is a utility vehicle.
 
 When placed by the player, the zoo cart can be ridden with a right click. It is approximately as fast as the fastest horse mobs, and can drive up 1-block slopes.
