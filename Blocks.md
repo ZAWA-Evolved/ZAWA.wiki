@@ -129,6 +129,8 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
   - Oak bench
   - Spruce bench
 
+### [[Coin feeder]]
+
 ### [[Rope fence]]
 
 ### [[Thatch]]
