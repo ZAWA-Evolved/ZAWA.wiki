@@ -49,58 +49,58 @@ Zookeepers' job site block is the [[animal care kit]], which they need to refres
 
 
 ## Hiring
-`REDACTED` costs 20 emeralds up front, or automatically by getting them to Master level, but is permanent. They've got to pay off their student loans somehow.
+Hiring a zookeeper costs 20 emeralds up front, or automatically by getting htem to Master level, but is permanent. They've got to pay off their student loans somehow.
 
-`REDACTED` zookeepers' GUI can be opened by shift-right clicking them. Right clicking them is used for `REDACTED`, and cannot open their GUI.
+Hired zookeepers' GUI can be opened by shift-right clicking them. Right clicking them is used for some tasks, and cannot open their job GUI.
 
-Once a zookeeper is `REDACTED`, they can be given `REDACTED`. Zookeepers can `REDACTED` within a 20 block radius of their position. Zookeepers have a 24-item inventory, as well as `REDACTED`. 
+Once a zookeeper is hired, they can be given different tasks by the player. Zookeepers can seek out and perform tasks within a 20 block radius of their position. Zookeepers have a 24-item inventory, as well as several other options in their GUI once hired.
 
-### `REDACTED`
-If `REDACTED`, a zookeeper will `REDACTED`. They will `REDACTED`. This can be used to make sure `REDACTED`, and to ensure `REDACTED`.
+### Check doors
+If ordered to **check doors,** a zookeeper will search for door blocks that are in an open state. They will attempt to reach them and close them. This can be used to make sure building perimeters are secure, and to ensure animals cannot escape.
 
-### `REDACTED`
-Unlike players, zookeepers spent 4 years in college and seem to have an innate ability to make animals happy. If `REDACTED`, zookeepers will `REDACTED`. They can instantly `REDACTED`. 
+### Enrich animals
+Unlike players, zookeepers spent 4 years in college and seem to have an innate ability to make animals happy. If ordered to **enrich animals,** zookeepers will seek out animals that are below 10 enrichment and interact with them. They can instantly grant an animal 5 enrichment points, with a 12000 tick cooldown.
 
-### `REDACTED`
-If `REDACTED`, zookeepers will `REDACTED`. If they have `REDACTED`, they will `REDACTED`. 
+### Feed animals
+If ordered to **feed animals**, zookeepers will seek out animals below half of their hunger bar. If they have items the animal can eat, they will feed them until they are no longer hungry. 
 
-`REDACTED`. `REDACTED`.
+Unlike when hand-fed by players, animals do not attempt to breed if hand-fed by zookeepers. This makes them a good option for animals like the [[koala]] with very limited diets.
 
-Zookeepers need appropriate `REDACTED` to `REDACTED`. Players should provide keepers with `REDACTED` needed for `REDACTED`.
+Zookeepers need appropriate items in their inventory to perform this task. Players should provide keepers with the exact types of food needed for animals in their area.
 
-### `REDACTED`
-If `REDACTED`, zookeepers will `REDACTED`. Zookeepers need appropriate `REDACTED` to `REDACTED`.
+### Give
+If ordered to **give,** zookeepers will give an item from their inventory when right-clicked. Zookeepers need appropriate items in their inventory to perform this task.
 
-This is useful for `REDACTED`.
+This is useful for creating interactive zoo staff in maps and multiplayer servers.
 
-### `REDACTED`
-If `REDACTED`, zookeepers will `REDACTED`. 
+### Follow
+If ordered to **follow,** zookeepers will follow the player as closely as possible.
 
-### `REDACTED`
-If `REDACTED`, zookeepers will `REDACTED`.
+### Refill feeders
+If ordered to **refill feeders,** zookeepers will look for feeders with under full stacks of items and top them off.
 
-Zookeepers need appropriate `REDACTED` to `REDACTED`. Players should provide keepers with `REDACTED` needed for `REDACTED`. 
+Zookeepers need appropriate items in their inventory to perform this task. Players should provide keepers with the exact types of food needed for animals in their area. 
 
-Keepers will always `REDACTED`, and `REDACTED`. They can `REDACTED` and `REDACTED`. Players should be mindful and always `REDACTED` if using zookeeper NPCs. 
+Keepers will always keep one of each item in their inventory, and can **open chests** to refill their inventory with the same items. They can transport items to feeders with much smaller inventory sizes and "top off" existing stacks. Players should be mindful and always keep at least one item of each type they would like in a feeder if using zookeeper NPCs.
 
-### `REDACTED`
-If `REDACTED`, zookeepers will `REDACTED`.
+### Stay
+If ordered to **stay**, zookeepers will stand at their current position and not move until given further instructions.
 
-### `REDACTED`
-If `REDACTED`, the player will be asked to `REDACTED`. When the keeper is right-clicked by a player, they will `REDACTED`. This is useful for `REDACTED`.
+### Talk
+If ordered to **talk**, the player will be asked to input several lines of chat dialogue. When the keeper is right-clicked by a player, they will show the text in the world chat. This is useful for creating interactive zoo staff in maps and multiplayer servers.
 
-### `REDACTED`
-If `REDACTED`, zookeepers will `REDACTED`.
+### Trade
+If ordered to **trade,** zookeepers will offer their trades from before they were hired.
 
 
 ## Customization
-Once `REDACTED`, zookeepers can be customized.
+Once hired, zookeepers can be customized.
 
-Like with zoo animals in the [[data book|Items#Data-book]], zookeepers can be named in their GUI. Players should give zookeepers nice, normal names, because they will show up in world chat. 
+Like with zoo animals in the [[data book]], zookeepers can be named in their GUI. Players should give zookeepers nice, normal names, because they will show up in world chat. 
 
-They have a GUI slot where a **dye** can be placed. This will change their uniform color to any of the **16 unique themed colors.** Zookeeper uniforms match the themes of [[zoo carts|Items#Zoo-cart]].
+They have a GUI slot where a **dye** can be placed. This will change their uniform color to any of the **16 unique themed colors.** Zookeeper uniforms match the themes of the [[zoo cart]].
 
-Players can also `REDACTED`.
+Players can also obtain, and dye, matching [[zookeeper uniforms|zookeeper-uniform]].
 
 * The **default** zookeeper uniform is khaki with green, yellow and lime colored lettering on the back.
 * The **black** zookeeper uniform uses neon colors and a cockatoo theme. Zookeepers get a matching beaded bracelet.
