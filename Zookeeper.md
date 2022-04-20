@@ -27,24 +27,24 @@ Zookeepers' job site block is the [[animal care kit]], which they need to refres
 
 **Apprentice level trades**
 * [[Bug box]] x1 - 8 emeralds
-* [[Capture net]] x 2 - 10 emeralds
-* [[Target stick|Items#target-stick]] x1 - 4 emeralds
+* [[Capture net|Animal-capture#capture-net]] x 2 - 10 emeralds
+* [[Target stick]] x1 - 4 emeralds
 * [[Mussel box]] x1 - 8 emeralds
 
 **Journeyman level trades**
-* [[Acrylic fence|Bars#acrylic-fence]] x 32 - 25 emeralds
-* [[Zoo fence|Bars#zoo-fence]] x32 - 25 emeralds
+* [[Acrylic fence|Bars#acrylic-bars]] x 32 - 25 emeralds
+* [[Zoo fence|Bars#zoo-bars]] x32 - 25 emeralds
 * [[Steel bars|Bars#steel-bars]] x32 - 25 emeralds
-* [[Wire fence|Bars#wire-fence]] x32 - 25 emeralds
+* [[Wire fence|Bars#wire-bars]] x32 - 25 emeralds
 
 **Expert level trades**
-* [[Net launcher|Animal-capture#net-launcher]] x1 - 30 emeralds
+* [[Net launcher|Animal-capture#slingshot-net]] x1 - 30 emeralds
 * [[Capture cage|Animal-capture#capture-cage]] x1 - 30 emeralds
 
 **Master level trades**
 * [[Zookeeper hat|zookeeper-unform#hat]] x1 - 20 emeralds
 * [[Zookeeper uniform]] x1 - 60 emeralds
-* [[Zoo cart|Items#Zoo-cart]] x1 - 64 emeralds
+* [[Zoo cart]] x1 - 64 emeralds
 * Spawn zookeeper x1 - 64 emeralds
 
 
