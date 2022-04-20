@@ -5,9 +5,9 @@ Botanists seek shelter indoors at night. Like other NPCs, they can use doors, bu
 Botanists appear as kind old gardeners, and are able to sell their plant growing and maintenance services to players.
 
 ## Trading
-Botanists are a good way to obtain [[plants|Plants]] and landscaping items, especially `REDACTED` which is needed to craft several zoo building blocks.
+Botanists are a good way to obtain [[plants]] and landscaping items, especially [[bamboo]] which is needed to craft several zoo building blocks.
 
-Botanists require a `REDACTED` to refresh their trades.
+Botanists require a [[seed bank]] to refresh their trades.
 
 **Novice level trades**
 * Coarse dirt x4 - 4 emeralds
@@ -18,8 +18,8 @@ Botanists require a `REDACTED` to refresh their trades.
 * Birch sapling x1 - 2 emeralds
 * Oak sapling x1 - 2 emeralds
 * Spruce sapling x1 - 2 emeralds
-* `REDACTED` x 1 - 5 emeralds
-* `REDACTED` x 1 - 5 emeralds
+* [[Black bamboo|bamboo#black-bamboo]] x1 - 5 emeralds
+* [[Yellow bamboo|bamboo#yellow-bamboo]] x1 - 5 emeralds
 
 **Journeyman level trades**
 * Acacia sapling x1 - 4 emeralds
@@ -27,29 +27,29 @@ Botanists require a `REDACTED` to refresh their trades.
 * Jungle sapling x1 - 4 emeralds
 
 **Expert level trades**
-* `REDACTED` x1 -
-* `REDACTED` x1 - 
+* [[Eucalyptus tree]] x1 -
+* [[Prickly pear cactus]] x1 - 
 * Coarse dirt x32 -
 * Podzol x32 -
-* `REDACTED` x16
-* `REDACTED` x16 -
+* [[Dark paving stone|Paving-stone]] x16
+* [[River stone]] x16 -
 
 **Master level trades**
 * 
 
-## `REDACTED`
-`REDACTED` costs 20 emeralds up front, or automatically by getting them to Master level, but is permanent. They need money to buy butter cookies and hard candies for your zoo guests, of course!
+## Hiring
+Hiring a botanist costs 20 emeralds up front, or automatically by getting them to Master level, but is permanent. They need money to buy butter cookies and hard candies for your zoo guests, of course!
 
-A botanist's GUI can be opened by shift-right clicking them. 
+Hired zookeepers' GUI can be opened by shift-right clicking them. 
 
-Once a botanist is `REDACTED`, they can `REDACTED`. They have a 24-item inventory, as well as `REDACTED`. Once `REDACTED`, botanists can also be named. Players should give botanists nice, normal names, because they will show up in world chat.
+Once a botanist is hired, they can be given tasks by the player. They have a 24-item inventory, as well as some task options. Once hired, botanists can also be named. Players should give botanists nice, normal names, because they will show up in world chat with certain task interactions.
 
-### `REDACTED`
-If `REDACTED`, botanists will `REDACTED`. In their GUI, they can `REDACTED`.
+### Harvest crops
+If ordered to **harvest crops**, botanists will look for fully-grown crop blocks (including eucalyptus and prickly pear plants) and harvest them. In their GUI, they can be toggled between **keep crops** and **store crops.**
 
-If `REDACTED`, botanists will `REDACTED`. If `REDACTED`, they will `REDACTED`. `REDACTED`.
+If told to keep crops, botanists will keep their crops in their inventory. If their inventory fills up, they will stop harvesting. Any crops in their inventory can be collected by right-clicking them.
 
-If `REDACTED`, botanists will `REDACTED` and, `REDACTED`.
+If told to store crops, botanists will look for a chest with empty space and, once their inventory is full, deposit as many crops as is possible.
 
-### `REDACTED`
-If `REDACTED`, the player will need to `REDACTED`. This will `REDACTED`. After roughly 12000 ticks, the botanist will `REDACTED`. This is a good way to `REDACTED`.
+### Grow plants
+If ordered to **grow plants,** the player will need to give the botanist a plant or sapling. This will consume the plant. After roughly 12000 ticks, the botanist will have created four of the plant, for a net gain of 3 new plant blocks. This is a good way to duplicate rare decorative plants.
