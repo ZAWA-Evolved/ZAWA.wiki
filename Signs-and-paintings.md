@@ -5,7 +5,7 @@ Most signs work similarly to vanilla paintings. Once placed, they can be shift-r
 Several signs are contributed by non-team artists. Their names and contributions can be found on the [[credits]] page. 
 
 ## Animal portrait
-**Animal potraits** are 1x1 signs that display a detailed photo of an animal. Portraits exist for most ZAWA animals and species variants, as well as some farm animals and [[ancestor species|Click-For-Hot-Chicks].
+**Animal potraits** are 1x1 signs that display a detailed photo of an animal. Portraits exist for most ZAWA animals and species variants, as well as some farm animals and [[ancestor species|Click-For-Hot-Chicks]].
 
 One animal portrait can be crafted with **1x Lime Dye and 8x [[Black Bamboo|bamboo]].**
 
