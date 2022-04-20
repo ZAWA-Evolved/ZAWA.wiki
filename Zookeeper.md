@@ -1,3 +1,5 @@
+**<p align="center">While this NPC has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+
 **Zookeepers** are NPCs that can be hired by the player to perform zoo husbandry tasks. They are versatile helpers in both animal keeping and zoo maintenance, and can even be assigned to give other players items or speak dialogue for multiplayer servers.
 
 Zookeepers have 10 hearts (20 health points) just like the player.
