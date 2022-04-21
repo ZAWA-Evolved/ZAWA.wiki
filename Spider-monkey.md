@@ -13,7 +13,7 @@ Spider monkeys are [[small|Animal-stats#size]] animals with modest food needs. T
 
 Spider monkeys can use the [[scented ball|Items#scented ball]], [[rope|Items#rope]], [[vine|Items#vine]], [[tire swing|Items#tire swing]], [[hanging browse|Items#hanging browse]], [[puzzle feeder|Items#puzzle feeder]], [[apple ice treat|Items#apple ice treat]], and [[climbing post|Items#climbing post]] enrichment items.
 
-Spider monkeys have [[good|Animal-stats#fertility]], and can be bred with a **melon block**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and give birth to 1 infant that will take 5 minecraft days to reach adulthood.
+Spider monkeys are a [[high|Animal-breeding]] fertility species, and can be bred with a **melon block**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and give birth to 1 infant that will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
