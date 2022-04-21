@@ -15,7 +15,7 @@ Hornbills are [[small|Animal-stats#size]] animals with modest food needs. They e
 
 Hornbills can use the [[perching blocks|Items#perching blocks]], [[scented ball|Items#scented ball]], [[tire swing|Items#tire swing]], [[hanging browse|Items#hanging browse]], [[sprinkler|Items#sprinkler]], [[puzzle feeder|Items#puzzle feeder]], and [[apple ice treat|Items#apple ice treat]] enrichment items. 
 
-Hornbills have [[poor|Animal-stats#fertility]] fertility, and can be bred with an **apple**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chick will take 5 days to reach adulthood.
+Hornbills are a [[low|Animal-breeding]] fertility species, and can be bred with an **apple**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chick will take 5 days to reach adulthood.
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
