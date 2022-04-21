@@ -1,5 +1,21 @@
 > Tip: Use the ctrl+F function to find a specific item!
 
+## Tools and helpful items
+### [[Animal data book]]
+### [[Capture cage|Animal-capture#capture-cage]]
+### [[Capture net|Animal-capture#capture-net]]
+### [[Handling glove]]
+### [[Motor boat]]
+### [[Net launcher|Animal-capture#slingshot-net]]
+### [[Seine net|Animal-capture#seine-net]]
+### [[Slingshot net|Animal-capture#slingshot-net]]
+### [[Target stick]]
+### [[Tranquilizer dart|Animal-capture#tranquilizer-gun]]
+### [[Tranquilizer gun|Animal-capture#tranquilizer-gun]]
+### [[Toxin sac]]
+### [[Venom bottle]]
+### [[Zoo cart]]
+
 ## Animal drops
 ### Brown rat
 ### Butterfly
@@ -66,18 +82,3 @@ See: [[Enrichment|Animal-care#Enrichment]]
 ### Omnivore kibble
 ### Piscivore kibble
 ### Shellfish kibble
-
-## Other
-### [[Animal Data book]]
-### [[Capture cage|Animal-capture#capture-cage]]
-### [[Capture net|Animal-capture#capture-net]]
-### [[Motor boat]]
-### [[Net launcher|Animal-capture#slingshot-net]]
-### [[Seine net|Animal-capture#seine-net]]
-### [[Slingshot net|Animal-capture#slingshot-net]]
-### [[Target stick]]
-### [[Tranquilizer dart|Animal-capture#tranquilizer-gun]]
-### [[Tranquilizer gun|Animal-capture#tranquilizer-gun]]
-### [[Toxin sac]]
-### [[Venom bottle]]
-### [[Zoo cart]]
