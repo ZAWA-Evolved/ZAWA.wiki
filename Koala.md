@@ -20,7 +20,7 @@ Koalas can use [[scented ball|Items#scented-ball]], [[rope|Blocks#rope]], [[clim
 
 Koalas can **climb** some wooden blocks and leaves, which should be taken into account when building enclosures.
 
-Koalas have [[poor|Animal-breeding]] fertility, and can be bred with **eucalyptus**. As small animals they have a gestation time of (unimplemented) ticks, and give birth to one joey that will take 5 minecraft days to reach adulthood.
+Koalas are a [[low|Animal-breeding]] fertility species, and can be bred with **eucalyptus**. As small animals they have a gestation time of (unimplemented) ticks, and give birth to one joey that will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
