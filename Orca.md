@@ -13,7 +13,7 @@ Orcas are [[giant|Animal-stats#size]] animals with massive food needs. They eat 
 
 Orcas can use the [[boomer ball|Items#boomer ball]], [[sprinkler|Items#sprinkler]] enrichment items.
 
-Orcas have [[fair fertility|animal-stats#fertility]] and can be bred with [[large meat|Items#large meat]]. As giant-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 calf that will take 11 minecraft days to reach adulthood. 
+Orcas are a [[medium|Animal-breeding]] fertility species, and can be bred with [[large meat|Items#large meat]]. As giant-sized animals they have a gestation time of (unimplemented) ticks, and birth 1 calf that will take 11 minecraft days to reach adulthood. 
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
