@@ -13,4 +13,4 @@ Wooden benches can be crafted in any of the 7 wood types. Their color scheme mat
 
 Four wood benches can be crafted with **5x Wood Planks and 4x Concrete Powder.**
 
-Different wood types use different concrete powder. Birch and Warped wood use **white concrete powder,** Oak and Jungle wood use **light gray concrete powder,** and Acacia, Crimson, and Dark Oak wood use **gray concrete powder.**
+Different wood types use different concrete powder. Birch and Warped wood use **white concrete powder,** Oak and Jungle wood use **light gray concrete powder,** and Acacia, Crimson, Dark Oak, and Spruce wood use **gray concrete powder.**
