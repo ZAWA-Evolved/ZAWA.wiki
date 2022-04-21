@@ -20,7 +20,7 @@ Eagles are [[small|Animal-stats#size]] animals with modest food needs. They eat 
 
 Eagles can use the [[beef ice treat|Blocks#Ice-treat]], [[branches|Blocks#Branches]], [[perching stand|Blocks#Perching-stand]], [[scented ball|Blocks#Scented-ball]], and [[sprinkler|Blocks#Sprinkler]] enrichment items.
 
-Bald eagles have [[fair|Animal-breeding]] fertility, and can be bred with **salmon**. As small animals they have a gestation time of (unimplemented) ticks, and lay 1-2 eggs. Their chicks will take 5 minecraft days to reach adulthood. 
+Bald eagles are a [[medium|Animal-breeding]] fertility species, and can be bred with **salmon**. As small animals they have a gestation time of (unimplemented) ticks, and lay 1-2 eggs. Their chicks will take 5 minecraft days to reach adulthood. 
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
