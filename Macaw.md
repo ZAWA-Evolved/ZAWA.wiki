@@ -14,7 +14,7 @@ Macaws are [[small|Animal-stats#size]], [[neutral|Animal-stats#temperament]] ani
 
 Macaws can use the [[perching blocks|Items#perching blocks]], [[scented ball|Items#scented ball]], [[tire swing|Items#tire swing]], [[hanging browse|Items#hanging browse]], [[sprinkler|Items#sprinkler]], [[puzzle feeder|Items#puzzle feeder]], and [[apple ice treat|Items#apple ice treat]] enrichment items.
 
-Macaws have [[poor fertility|Animal-stats#fertility]] and can be bred with **melon seeds**. As small-sized animals they have a gestation time of (unimplemented) ticks, and lay 1-3 eggs. Their chicks will take 5 minecraft days to reach adulthood.
+Macaws are a [[low|Animal-breeding]] fertility species, and can be bred with **melon seeds**. As small-sized animals they have a gestation time of (unimplemented) ticks, and lay 1-3 eggs. Their chicks will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
