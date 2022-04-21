@@ -14,7 +14,7 @@ Flamingos are a [[small|Animal-stats#Size]] animals with modest food needs. They
 
 Flamingos can use the [[sprinkler|Items#sprinkler]] enrichment item.
 
-Flamingos have [[prolific fertility|Animal-stats#fertility]], and can bred with [[mussels|Items#mussels]]. As small-sized animals, they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chicks will take 5 minecraft days to reach adulthood.
+Flamingos are a [[high|Animal-breeding]] fertility species, and can bred with [[mussels|Items#mussels]]. As small-sized animals, they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chicks will take 5 minecraft days to reach adulthood.
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
