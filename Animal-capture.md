@@ -12,9 +12,9 @@ Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Venom bottle]
 # Bare hand capture
 [[Ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], and [[small|List-of-animals-by-size#small]] animals can be **picked up** by right clicking them with an empty hand. Animals can then be set down by sneaking.
 
-Timid, neutral, and tamed animals of all [[temperaments|Animal-stats#Temperament]] will tolerate this, but wild defensive, territorial, or aggressive animals consider this an attack and will begin to deal damage to the player.
+Timid, neutral, and tamed animals of all [[temperaments|Animal-stats#Temperament]] will tolerate this, but wild defensive, territorial, or aggressive animals consider this an attack and will begin to deal damage to the player. Any damage can be negated while holding these dangerous animals if the player has a [[handling glove]] equipped in their offhand.
 
-This is a safe option to move smaller tame animals around a zoo facility, and potentially a viable way to bring less dangerous wild animals into a safe location to tame them. 
+This is a safe option to move smaller tame animals around a zoo facility, and potentially a viable way to bring less dangerous wild animals into a safe location to tame them.
 
 
 # Capture net
