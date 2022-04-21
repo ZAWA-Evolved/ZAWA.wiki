@@ -21,7 +21,7 @@ Wild dogs are [[medium|Animal-stats#size]] animals with moderate food needs. The
 
 African wild dogs can use the [[scented ball|Items#scented-ball]], [[scratching post|Blocks#Scratching-post]], [[heat rock|Blocks#Heat-rock]], [[sprinkler|Blocks#Sprinkler]], and [[beef ice treat|Items#ice-treats]] enrichment items.
 
-African wild dogs have [[prolific|Animal-breeding]] fertility, and can be bred with **large meat**. As medium-sized animals they have a gestation time of (unimplemented) ticks, and give birth to 4-5 pups that will take 7 minecraft days to reach adulthood.
+African wild dogs are a [[high|Animal-breeding]] fertility species, and can be bred with **large meat**. As medium-sized animals they have a gestation time of (unimplemented) ticks, and give birth to 4-5 pups that will take 7 minecraft days to reach adulthood.
 
 
 ## Exhibit building
