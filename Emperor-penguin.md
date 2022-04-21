@@ -15,7 +15,7 @@ Emperor penguins are [[small|Animal-stats#size]] animals with modest food needs.
 
 Emperor penguins can use the [[sprinkler|Items#sprinkle]] and [[snow spray|Items#snow spray]] enrichment items.
 
-Emperor penguins have [[fair|Animal-stats#fertility]] fertility and can be bred with **salmon**. As small-sized animals they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chicks will take 5 minecraft days to reach adulthood. 
+Emperor penguins are a [[medium|Animal-breeding]] fertility species, and can be bred with **salmon**. As small-sized animals they have a gestation time of (unimplemented) ticks, and lay 1 egg. Their chicks will take 5 minecraft days to reach adulthood. 
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
