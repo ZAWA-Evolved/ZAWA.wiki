@@ -1,32 +1,32 @@
-This is a list of animals by ZAWA's habitat ranges, including their vanilla Minecraft biomes, for where they live in-game by default. If you are interested in seeing which animals live in real-life locations and biomes, please see the [[list of animals by region|List-of-animals-by-region]] page.
+This is a list of animals by ZAWA's habitat ranges, including the biome list for each range, for where they live in-game by default. If you are interested in seeing which animals live in real-life locations and biomes, please see the [[list of animals by region|List-of-animals-by-region]] page.
 
 # Alpine
 ### Dry alpine
-> savanna plateau, wooded badlands plateau, badlands plateau, shattered savanna plateau, modified wooded badlands plateau, modified badlands plateau
+  > **minecraft: savanna plateau, wooded badlands plateau, badlands plateau, shattered savanna plateau, modified wooded badlands plateau, modified badlands plateau** // byg: stone forest, pointed stone forest, canyons // bop: 
 * 
 
 ### Temperate alpine
->  wooded mountains, taiga mountains
+  > **minecraft: wooded mountains, taiga mountains** // byg: cika mountains, pointed stone forest // bop:
 * [[Butterfly]] (all variants)
 
 ### Tropical alpine
->  modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills
+  > **minecraft: modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: // bop:
 * [[Hornbill]] (great Indian)
 * [[Mandrill]]
 * [[Spider monkey]] (white-bellied)
 
 ### Tundra alpine
->  snowy mountains, snowy taiga mountains
+  >  **minecraft: snowy mountains, snowy taiga mountains** // byg: // bop:
 * 
 
 
 # Desert
 ### Coastal desert
->  mushroom field shore, beach, stone shore, savanna
+  > **minecraft: mushroom field shore, beach, stone shore, savanna** // byg: // bop:
 * 
 
 ### Hot desert
->  desert, desert hills, badlands, wooded badlands plateau, badlands plateau, desert lakes
+  > **minecraft: desert, desert hills, badlands, wooded badlands plateau, badlands plateau, desert lakes** // byg: // bop:
 * [[Red kangaroo]]
 * [[Scorpion]] (common yellow, giant hairy)
 * [[Tarantula]] (Chilean rose hair, green bottle blue, western desert)
@@ -34,38 +34,38 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 # Forest
 ### Dry forest
->  savanna plateau, shattered savanna plateau, forest, wooded hills, birch forest, birch forest hills, flower forest
+  > **minecraft: savanna plateau, shattered savanna plateau, forest, wooded hills, birch forest, birch forest hills, flower forest** // byg: // bop:
 * [[Koala]]
 * [[Macaw]] (blue-throated, military, spix)
 
 ### Temperate forest
->  forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills
+  > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: // bop:
 * [[Butterfly]] (all variants)
 * [[Praying mantis]] (Chinese, European)
 
 ### Wet forest
->  dark forest, dark forest hills
+  > **minecraft: dark forest, dark forest hills** // byg: // bop:
 * [[Brown rat]]
 * [[Kakapo]]
 
 
 # Fresh water
 ### Fast fresh water
->  river, frozen river
+  > **minecraft: river, frozen river** // byg: // bop:
 * [[Salmon]]
 
 ### Slow fresh water
->  swamp, swamp hills
+  > **minecraft: swamp, swamp hills** // byg: // bop:
 * [[Flamingo]] (all variants)
 
 
 # Grassland
 ### Cold grassland
->  plains, snowy tundra, sunflower plains
+  > **minecraft: plains, snowy tundra, sunflower plains** // byg: // bop:
 * 
 
 ### Dry grassland
->  plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau
+  > **minecraft: plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau** // byg: // bop:
 * [[Butterfly]] (all variants)
 * [[Giant anteater]]
 * [[Praying mantis]] (African, devil's flower)
@@ -75,16 +75,16 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 # Ocean
 ### Pelagic ocean
->  ocean, deep ocean, lukewarm ocean, deep lukewarm ocean
+  > **minecraft: ocean, deep ocean, lukewarm ocean, deep lukewarm ocean** // byg: // bop:
 * [[Cod]]
 * [[Orca]]
 
 ### Polar ocean
->  frozen ocean, cold ocean, deep cold ocean, deep frozen ocean
+  > **minecraft: frozen ocean, cold ocean, deep cold ocean, deep frozen ocean** // byg: // bop:
 * 
 
 ### Tropical ocean
->  warm ocean, deep warm ocean
+  > **minecraft: warm ocean, deep warm ocean** // byg: // bop:
 * [[Marine angelfish]] (all variants)
 * [[Clownfish]]
 * [[Gramma]] (all variants)
@@ -92,7 +92,7 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 # Rainforest
 ### Deep rainforest
-> jungle, jungle hills, modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills
+  > **minecraft: jungle, jungle hills, modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: // bop:
 * [[Butterfly]] (all variants)
 * [[Hornbill]] (Palawan, rhinoceros)
 * [[Praying mantis]] (orchid)
@@ -101,13 +101,13 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 * [[Sumatran orangutan]]
 
 ### Dry rainforest
->  plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills
+  > **minecraft: plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: // bop:
 * [[Macaw]] (hyacinth, red-shouldered)
 * [[Praying mantis]] (ghost)
 * [[Tarantula]] (Antilles pinktoe, Mexican red knee)
 
 ### Wet rainforest
->  jungle, jungle hills, modified jungle, swamp, swamp hills
+  > **minecraft: jungle, jungle hills, modified jungle, swamp, swamp hills** // byg: // bop:
 * [[Corydoras]] (all variants)
 * [[Hornbill]] (wreathed, wrinkled)
 * [[Macaw]] (blue and gold, chestnut fronted, green-winged, scarlet)
@@ -117,14 +117,14 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 # Savanna
 ### Dry savanna
->  savanna, savanna plateau, shattered savanna, shattered savanna plateau, desert, desert hills, desert lakes
+  > **minecraft: savanna, savanna plateau, shattered savanna, shattered savanna plateau, desert, desert hills, desert lakes** // byg: // bop:
 * [[Butterfly]]
 * [[Giraffe]] (northern)
 * [[Grevy's zebra]]
 * [[Hornbill]] (yellow-billed)
 
 ### Wet savanna
->  savanna, savanna plateau
+  > **minecraft: savanna, savanna plateau** // byg: // bop:
 * [[African lake cichlid]]
 * [[African wild dog]]
 * [[Giraffe]] (Masai, reticulated, southern)
@@ -134,16 +134,16 @@ This is a list of animals by ZAWA's habitat ranges, including their vanilla Mine
 
 # Taiga
 ### Coastal taiga
->  taiga, giant tree taiga, beach, stone shore, snowy beach
+  > **minecraft: taiga, giant tree taiga, beach, stone shore, snowy beach** // byg: // bop:
 * [[Bald eagle]]
 
 
 # Tundra
 ### Coastal tundra
->  frozen ocean, frozen river, snowy beach, ice spikes
+  > **minecraft: frozen ocean, frozen river, snowy beach, ice spikes** // byg: // bop:
 * [[Emperor penguin]]
 * [[Polar bear]]
 
 ### Inland tundra
->  snowy tundra, snowy mountains, snowy taiga, snowy taiga mountains
+  > **minecraft: snowy tundra, snowy mountains, snowy taiga, snowy taiga mountains** // byg: // bop:
 * 
