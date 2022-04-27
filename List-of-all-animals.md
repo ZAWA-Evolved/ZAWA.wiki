@@ -17,7 +17,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* `REDACTED`
+* [[Giraffe]] (northern, Masai, reticulated, southern)
 * `REDACTED`
 * [[Coquerel's sifaka]]
 * [[Mandrill]]
@@ -25,7 +25,6 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* [[Giraffe]] (northern, Masai, reticulated, southern)
 * [[Grevy's zebra]]
 * [[African wild dog]]
 * `REDACTED`
@@ -33,29 +32,28 @@ Species variants of animals are listed, but not breed-only colors.
 * [[Koala]]
 * [[Red kangaroo]]
 * [[Kakapo]]
-* `REDACTED`
+* [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-shouldered macaw)
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
 * [[Spider monkey]] (black-headed spider monkey, red-faced spider monkey, brown spider monkey, white-bellied spider monkey)
+* `REDACTED`
+* `REDACTED`
 * [[Giant anteater]]
 * `REDACTED`
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
+* [[Polar bear]]
 * [[Bald eagle]]
-* [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-shouldered macaw)
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
 * [[Flamingo]] (American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, lesser flamingo)
 * `REDACTED`
-* [[Polar bear]]
+* `REDACTED`
 * [[Orca]]
 * [[Sea lion]] (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
 * [[Emperor penguin]]
+### Ambients
 * [[African lake cichlid]] (Electric yellow cichlid, red zebra cichlid, demason cichlid, maingano cichlid, dogtooth cichlid, duboisi cichlid, red blotch zebra cichlid, yellow peacock cichlid, flameback cichlid, german red peacock cichlid, blue tiger peacock cichlid)
 * [[Betta]] (*Betta splendens*, *Betta hendra*, *Betta macrostoma*, *Betta rutilans*, *Betta mahachaiensis*, *Betta brownorum*)
 * [[Brown rat]]
