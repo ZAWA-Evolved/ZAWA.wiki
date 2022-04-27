@@ -3,7 +3,7 @@ Species variants of animals are listed, but not breed-only colors.
 > Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
 
 ## ZAWA: Evolved 1.0.0
-* `REDACTED`
+* [[Giant panda]]
 * `REDACTED`
 * [[Indian gharial]]
 * [[Red panda]]
@@ -14,6 +14,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * [[Hornbill]] (great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, yellow-billed hornbill)
 * `REDACTED`
+* [[Snow leopard]]
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
@@ -24,7 +25,7 @@ Species variants of animals are listed, but not breed-only colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* `REDACTED`
+* [[African lion]]
 * [[Grevy's zebra]]
 * [[African wild dog]]
 * `REDACTED`
