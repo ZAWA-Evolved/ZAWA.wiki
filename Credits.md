@@ -28,7 +28,7 @@
 **Totemaster** is a veteran artist. He contributed the majority of [[plants|Plants]] to Rebuilt and Evolved.
 
 ### Serali
-**Serali** is a modeler. She has worked on the [[ambient|Ambient]] insect models.
+**Serali** is a modeler. She has worked on the [[ambient|Ambient]] [[invertebrate|List-of-animals-by-type#invertebrates]] models.
 
 ### gaintapple
 **gaintapple** is a modeler. She is responsible for many [[large animal|List-of-animals-by-type#megafauna]] remodels. 
