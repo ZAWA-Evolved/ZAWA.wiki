@@ -8,6 +8,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 ### Temperate alpine
   > **minecraft: wooded mountains, taiga mountains** // byg: cika mountains, pointed stone forest // bop:
 * [[Butterfly]] (all variants)
+* [[Giant panda]]
 
 ### Tropical alpine
   > **minecraft: modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: crag gardens // bop:
@@ -17,7 +18,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 ### Tundra alpine
   >  **minecraft: snowy mountains, snowy taiga mountains** // byg: alps, bluff peaks // bop:
-* 
+* [[Snow leopard]]
 
 
 # Desert
@@ -118,6 +119,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Savanna
 ### Dry savanna
   > **minecraft: savanna, savanna plateau, shattered savanna, shattered savanna plateau, desert, desert hills, desert lakes** // byg: baobab savanna, dunes, mojave desert, red desert, red desert dunes, lush red desert // bop:
+* [[African lion]]
 * [[Butterfly]]
 * [[Giraffe]] (northern)
 * [[Grevy's zebra]]
