@@ -22,11 +22,11 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Desert
 ### Coastal desert
-  > **minecraft: mushroom field shore, beach, stone shore, savanna** // byg: // bop:
+  > **minecraft: mushroom field shore, beach, stone shore, savanna** // byg: dunes, mojave desert, red desert, red desert dunes, lush red desert, oasis // bop:
 * 
 
 ### Hot desert
-  > **minecraft: desert, desert hills, badlands, wooded badlands plateau, badlands plateau, desert lakes** // byg: // bop:
+  > **minecraft: desert, desert hills, badlands, wooded badlands plateau, badlands plateau, desert lakes** // byg: white beach, rainbow beach, basalt barrera, baobab savanna // bop:
 * [[Red kangaroo]]
 * [[Scorpion]] (common yellow, giant hairy)
 * [[Tarantula]] (Chilean rose hair, green bottle blue, western desert)
