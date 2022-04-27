@@ -33,7 +33,10 @@ It's important to remember that other countries and territories may have differe
 * [[Monarch butterfly|butterfly]] (*Danaus plexippus*)
 
 ### Vulnerable
+* [[African lion]] (*Panthera leo*)
+* [[Giant panda]] (*Ailuropoda melanoleuca*)
 * [[Polar bear]] (*Ursus maritimus*)
+* [[Snow leopard]] (*Panthera uncia*)
 * [[Andean flamingo|flamingo]] (*Phoenicoparrus andinus*)
 * [[Great Indian hornbill|hornbill]] (*Buceros bicornis*)
 * [[Palawan hornbill|hornbill]] (*Anthracoceros marchei*)
