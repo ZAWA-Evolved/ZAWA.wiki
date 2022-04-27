@@ -1,8 +1,9 @@
 # Bamboo
 **Bamboo** is an extreme specialist diet.  
 To feed bamboo specialist animals, the player can grow any of the three types: vanilla minecraft's green bamboo, or ZAWA's yellow or black [[bamboo]].  
-As of version 1.0.0, there is 1 animal that eats a bamboo diet:
+As of version 1.0.0, there are 2 animals that eat a bamboo diet:
 * [[Giant panda]]
+* [[Red panda]]
 
 # Eucalyptus
 **Eucalyptus** is an extreme specialist diet, used solely by the [[koala]].  
