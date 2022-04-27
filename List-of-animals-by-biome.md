@@ -55,17 +55,17 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Salmon]]
 
 ### Slow fresh water
-  > **minecraft: swamp, swamp hills** // byg: // bop:
+  > **minecraft: swamp, swamp hills** // byg: bayou, cold swamplands, cypress swamplands, glowshroom bayou, mangrove marshes, vibrant swamplands, coral mangroves, bog, marshlands, great lakes, vibrant swamplands, coral mangroves, bog, fresh water lake, frozen lake, marshlands, oasis, polluted lake, canyon edge // bop:
 * [[Flamingo]] (all variants)
 
 
 # Grassland
 ### Cold grassland
-  > **minecraft: plains, snowy tundra, sunflower plains** // byg: // bop:
+  > **minecraft: plains, snowy tundra, sunflower plains** // byg: allium fields, amaranth fields, autumnal valley, dead sea, grassland plateau, grove, enchanted grove, meadow, lush tundra, orchard, prairie, shrublands, flowering grove, flowering enchanted grove, polluted lake, prairie clearing, wooded grassland plateau, flowering meadow, wooded meadow, rose fields, twilight valley, twilight valley hills // bop:
 * 
 
 ### Dry grassland
-  > **minecraft: plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau** // byg: // bop:
+  > **minecraft: plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, shrublands, sierra valley, flowering grove, flowering enchanted grove, prairie clearing, wooded grassland plateau, flowering meadow, wooded meadow, rose fields", "minecraft:badlands", "minecraft:badlands plateau // bop:
 * [[Butterfly]] (all variants)
 * [[Giant anteater]]
 * [[Praying mantis]] (African, devil's flower)
