@@ -39,7 +39,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Macaw]] (blue-throated, military, spix)
 
 ### Temperate forest
-  > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, guiana clearing, jacaranda clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna, pointed stone forest, guiana springs", "minecraft:bamboo jungle", "minecraft:bamboo jungle hills, crag gardens // bop:
+  > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, guiana clearing, jacaranda clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna, pointed stone forest, guiana springs, crag gardens // bop:
 * [[Butterfly]] (all variants)
 * [[Praying mantis]] (Chinese, European)
 
@@ -65,7 +65,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * 
 
 ### Dry grassland
-  > **minecraft: plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, shrublands, sierra valley, flowering grove, flowering enchanted grove, prairie clearing, wooded grassland plateau, flowering meadow, wooded meadow, rose fields", "minecraft:badlands", "minecraft:badlands plateau // bop:
+  > **minecraft: plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, shrublands, sierra valley, flowering grove, flowering enchanted grove, prairie clearing, wooded grassland plateau, flowering meadow, wooded meadow, rose fields // bop:
 * [[Butterfly]] (all variants)
 * [[Giant anteater]]
 * [[Praying mantis]] (African, devil's flower)
@@ -75,16 +75,16 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Ocean
 ### Pelagic ocean
-  > **minecraft: ocean, deep ocean, lukewarm ocean, deep lukewarm ocean** // byg: // bop:
+  > **minecraft: ocean, deep ocean, lukewarm ocean, deep lukewarm ocean** // byg: dead sea // bop:
 * [[Cod]]
 * [[Orca]]
 
 ### Polar ocean
-  > **minecraft: frozen ocean, cold ocean, deep cold ocean, deep frozen ocean** // byg: // bop:
+  > **minecraft: frozen ocean, cold ocean, deep cold ocean, deep frozen ocean** // bop:
 * 
 
 ### Tropical ocean
-  > **minecraft: warm ocean, deep warm ocean** // byg: // bop:
+  > **minecraft: warm ocean, deep warm ocean** // bop:
 * [[Marine angelfish]] (all variants)
 * [[Clownfish]]
 * [[Gramma]] (all variants)
@@ -92,7 +92,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Rainforest
 ### Deep rainforest
-  > **minecraft: jungle, jungle hills, modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: // bop:
+  > **minecraft: jungle, jungle hills, modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: crag gardens, tropical fungal forest, tropical rainforest, fungal patch, tropical fungal rainforest hills, tropical rainforest hills // bop:
 * [[Butterfly]] (all variants)
 * [[Hornbill]] (Palawan, rhinoceros)
 * [[Praying mantis]] (orchid)
@@ -101,13 +101,13 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Sumatran orangutan]]
 
 ### Dry rainforest
-  > **minecraft: plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: // bop:
+  > **minecraft: plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, flowering grove, flowering enchanted grove, wooded grassland plateau, flowering meadow, wooded meadow, rose fields, crag gardens, guiana clearing, jacaranda clearing, guiana springs // bop:
 * [[Macaw]] (hyacinth, red-shouldered)
 * [[Praying mantis]] (ghost)
 * [[Tarantula]] (Antilles pinktoe, Mexican red knee)
 
 ### Wet rainforest
-  > **minecraft: jungle, jungle hills, modified jungle, swamp, swamp hills** // byg: // bop:
+  > **minecraft: jungle, jungle hills, modified jungle, swamp, swamp hills** // byg: guiana shield, tropical fungal forest, tropical rainforest, fungal patch, jacaranda forest hills, tropical fungal rainforest hills, tropical rainforest hills, bayou, cold swamplands, cypress swamplands, glowshroom bayou, mangrove marshes, vibrant swamplands, coral mangroves, bog, marshlands // bop:
 * [[Corydoras]] (all variants)
 * [[Hornbill]] (wreathed, wrinkled)
 * [[Macaw]] (blue and gold, chestnut fronted, green-winged, scarlet)
@@ -117,14 +117,14 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Savanna
 ### Dry savanna
-  > **minecraft: savanna, savanna plateau, shattered savanna, shattered savanna plateau, desert, desert hills, desert lakes** // byg: // bop:
+  > **minecraft: savanna, savanna plateau, shattered savanna, shattered savanna plateau, desert, desert hills, desert lakes** // byg: baobab savanna, dunes, mojave desert, red desert, red desert dunes, lush red desert // bop:
 * [[Butterfly]]
 * [[Giraffe]] (northern)
 * [[Grevy's zebra]]
 * [[Hornbill]] (yellow-billed)
 
 ### Wet savanna
-  > **minecraft: savanna, savanna plateau** // byg: // bop:
+  > **minecraft: savanna, savanna plateau** // byg: red desert dunes, oasis, red rock lowlands, red rock highlands // bop:
 * [[African lake cichlid]]
 * [[African wild dog]]
 * [[Giraffe]] (Masai, reticulated, southern)
@@ -134,16 +134,16 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Taiga
 ### Coastal taiga
-  > **minecraft: taiga, giant tree taiga, beach, stone shore, snowy beach** // byg: // bop:
+  > **minecraft: taiga, giant tree taiga, beach, stone shore, snowy beach** // byg: blue taiga, cika woods, coniferous forest, evergreen taiga, great lakes, seasonal taiga, snowy blue taiga, the black forest, zelkova forest, evergreen clearing, coniferous clearing, zelkova clearing, boreal clearing, black forest clearing, forest fault, great lake isles, seasonal giant taiga, seasonal taiga hills, red spruce taiga, snowy rocky black beach, snowy black beach, white beach, rainbow beach, basalt barrera // bop:
 * [[Bald eagle]]
 
 
 # Tundra
 ### Coastal tundra
-  > **minecraft: frozen ocean, frozen river, snowy beach, ice spikes** // byg: // bop:
+  > **minecraft: frozen ocean, frozen river, snowy beach, ice spikes** // byg: shattered glacier, alpine foothills, frozen lake, snowy rocky black beach, snowy black beach // bop:
 * [[Emperor penguin]]
 * [[Polar bear]]
 
 ### Inland tundra
-  > **minecraft: snowy tundra, snowy mountains, snowy taiga, snowy taiga mountains** // byg: // bop:
+  > **minecraft: snowy tundra, snowy mountains, snowy taiga, snowy taiga mountains** // byg: alps, shattered glacier, snowy coniferous forest, snowy deciduous forest, snowy evergreen taiga, snowy evergreen clearing, snowy evergreen hills, snowy coniferous clearing, snowy deciduous clearing, northern forest, bluff peaks, snowy blue giant taiga, snowy blue taiga hills // bop:
 * 
