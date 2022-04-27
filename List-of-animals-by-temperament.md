@@ -26,6 +26,7 @@ This is a list of animals by **temperament.**
 ### Defensive
 * [[Sumatran orangutan]]
 * [[Giant anteater]]
+* [[Giant panda]]
 * [[African wild dog]]
 * [[Praying mantis]]
 * [[Mandrill]]
@@ -37,6 +38,8 @@ This is a list of animals by **temperament.**
 * [[Scorpion]]
 * [[Tarantula]]
 * [[Bald eagle]]
+* [[Snow leopard]]
 
 ### Aggressive
+* [[African lion]]
 * [[Polar bear]]
