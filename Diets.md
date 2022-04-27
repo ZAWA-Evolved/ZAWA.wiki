@@ -1,9 +1,8 @@
-# `REDACTED`
-**`REDACTED`** is an extreme specialist diet used by the `REDACTED` and `REDACTED`.  
-To feed `REDACTED` specialist animals, the player can grow any of the three types: vanilla minecraft's `REDACTED`, or ZAWA's `REDACTED` or `REDACTED`.  
-As of version 1.0.0, there are 2 animals that eat a `REDACTED` diet:
-* `REDACTED`
-* `REDACTED`
+# Bamboo
+**Bamboo** is an extreme specialist diet.  
+To feed bamboo specialist animals, the player can grow any of the three types: vanilla minecraft's green bamboo, or ZAWA's yellow or black [[bamboo]].  
+As of version 1.0.0, there is 1 animal that eats a bamboo diet:
+* [[Giant panda]]
 
 # Eucalyptus
 **Eucalyptus** is an extreme specialist diet, used solely by the [[koala]].  
@@ -70,10 +69,11 @@ As of version 1.0.0, there are 2 animals that eat an insectivore diet.
 **Large carnivore** is primarily by [[big cats|List-of-animals-by-type#feline-and-catlike-animals]] and pack hunters like [[African wild dogs|African-wild-dog]].  
 Animals that use the large carnivore diet are hypercarnivores, and can only eat raw meat from large prey animals. Feeding many large carnivore animals without a large farm can be difficult.  
 As of version 1.0.0, there are 8 animals that eat a large carnivore diet.
-* `REDACTED`
+* [[African lion]]
 * [[African wild dog]]
 * `REDACTED`
 * [[Polar bear]]
+* [[Snow leopard]]
 * `REDACTED`
 * `REDACTED`
 * [[Komodo dragon]]
