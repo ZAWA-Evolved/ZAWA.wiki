@@ -4,6 +4,11 @@ Some animals may appear on multiple lists.
 
 Animals from officially supported ZAWA addons are listed. Animals from Lil' Critters are marked with a cross (†), and animals from ZAWA: Essentials (unreleased) are marked with an asterisk (*). While both of these addons are currently not available in 1.16.5, their creators hope to port them from 1.12.2 to 1.16.5 sometime soon!
 
+### Bears
+Short-tailed, big pawed caniform carnivores.
+* [[Giant panda]]
+* [[Polar bear]]
+
 ### Birds
 Feathered bipeds.
 * [[Bald eagle]]
@@ -20,26 +25,46 @@ Birds with sharp pointy bits and judgmental faces.
 Caniforms and things that look like them.
 * [[African wild dog]]
 
+### Cetaceans
+Big, fat, hairless hippos that live in the ocean.
+* [[Orca]]
+
 ### Deer and cervid animals
 Large herbivores with branching horns.
 * [[Tufted deer†|Lil-Critters-addon#Tufted-deer]]
+
+### Feline and catlike animals
+Cat and cat-adjacent critters.
+* [[African lion]]
+* [[Snow leopard]]
 
 ### Fish
 Friends with fins.
 * [[African lake cichlid]]
 * [[Betta]]
+* [[Cod]]
 * [[Corydoras]]
 * [[Dottyback]]
 * [[Gramma]]
 * [[Marine angelfish]]
 * [[Salmon]]
-* [[Cod]]
+
+### Invertebrates
+Cute or creepy? It depends on who you ask!
+* [[Butterfly]]
+* [[Praying mantis]]
+* [[Scorpion]] 
+* [[Tarantula]]
 
 ### Marsupials
 Pals with pouches.
 * [[Koala]]
 * [[Opossum†|Lil-Critters-addon#Opossum]]
 * [[Red kangaroo]]
+
+### Megafauna
+Very big.
+* [[Giraffe]]
 
 ### Parrots
 Birds with hooked beaks and weird feet.
@@ -56,11 +81,6 @@ Things with thumbs.
 * [[Mandrill]]
 * [[Spider monkey]]
 * [[Sumatran orangutan]]
-
-### Marine mammals
-Mammals that rely on the ocean.
-* [[Orca]]
-* [[Sea lion]]
 
 ### Reptiles
 Stuff with scales.
@@ -83,10 +103,3 @@ Homies with hooves.
 ### Waterbirds
 Birds, but wetter.
 * [[Flamingo]]
-
-### Insects
-Cute or creepy? It depends on who you ask!
-* [[Praying mantis]]
-* [[Butterfly]]
-* [[Scorpion]] 
-* [[Tarantula]]
