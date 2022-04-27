@@ -3,6 +3,7 @@ This is a list of animals by **what real-world country or region they are native
 For a list of animals by minecraft biome, please see the [[list of animals by biome|List-of-animals-by-biome]] page.
 
 ### Africa
+* [[African lion]] (sub-Saharan Africa)
 * [[Coquerel's sifaka]] (Madagascar)
 * [[African wild dog]] (sub-Saharan Africa)
 * [[Lesser flamingo|flamingo]] sub-Saharan Africa, can extend into India)
@@ -33,6 +34,8 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 * [[Polar bear]]
 
 ### Asia
+* [[Snow leopard]] (Mountainous east Asia)
+* [[Giant panda]] (east Asia)
 * [[Great Indian hornbill|hornbill]] (Primarily India, but also China; Nepal; Bhutan; Bangladesh Myanmar; Thailand; Laos; Vietnam; Cambodia; Malaysia; Indonesia)
 * [[Palawan hornbill|hornbill]] (the Philippines)
 * [[Rhinoceros hornbill|hornbill]] (Indonesia; Thailand; Sumatra; Malaysia)
