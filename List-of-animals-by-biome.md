@@ -10,13 +10,13 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Butterfly]] (all variants)
 
 ### Tropical alpine
-  > **minecraft: modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: // bop:
+  > **minecraft: modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: crag gardens // bop:
 * [[Hornbill]] (great Indian)
 * [[Mandrill]]
 * [[Spider monkey]] (white-bellied)
 
 ### Tundra alpine
-  >  **minecraft: snowy mountains, snowy taiga mountains** // byg: // bop:
+  >  **minecraft: snowy mountains, snowy taiga mountains** // byg: alps, bluff peaks // bop:
 * 
 
 
