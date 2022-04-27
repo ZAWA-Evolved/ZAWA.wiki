@@ -34,17 +34,17 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Forest
 ### Dry forest
-  > **minecraft: savanna plateau, shattered savanna plateau, forest, wooded hills, birch forest, birch forest hills, flower forest** // byg: // bop:
+  > **minecraft: savanna plateau, shattered savanna plateau, forest, wooded hills, birch forest, birch forest hills, flower forest** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna // bop:
 * [[Koala]]
 * [[Macaw]] (blue-throated, military, spix)
 
 ### Temperate forest
-  > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: // bop:
+  > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, guiana clearing, jacaranda clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna, pointed stone forest, guiana springs", "minecraft:bamboo jungle", "minecraft:bamboo jungle hills, crag gardens // bop:
 * [[Butterfly]] (all variants)
 * [[Praying mantis]] (Chinese, European)
 
 ### Wet forest
-  > **minecraft: dark forest, dark forest hills** // byg: // bop:
+  > **minecraft: dark forest, dark forest hills** // byg: orchard, northern forest, wooded meadow, bayou, glowshroom bayou, mangrove marshes // bop:
 * [[Brown rat]]
 * [[Kakapo]]
 
