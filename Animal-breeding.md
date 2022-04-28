@@ -29,11 +29,11 @@ Individual fertility comes in four stats: **Prolific, good, fair, and poor,** an
 # Gestation\*
 *(Gestation is not in game yet!)*  
 All animals, excluding [[ambients|Ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
-* **Tiny:** 
-* **Small:** 
-* **Medium:** 
-* **Large:** 
-* **Giant:** 
+* **Tiny:** 1 day.
+* **Small:** 1 2/3 days.
+* **Medium:** 2 1/3 days.
+* **Large:** 3 days.
+* **Giant:** 3 2/3 days.
 
 
 # Growth times\*
