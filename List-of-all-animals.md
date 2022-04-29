@@ -1,4 +1,4 @@
-Species variants of animals are listed, but not breed-only colors.
+Species variants of animals are listed, but not captive-bred colors.
 
 > Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
 
@@ -54,7 +54,8 @@ Species variants of animals are listed, but not breed-only colors.
 * [[Orca]]
 * [[Sea lion]] (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
 * [[Emperor penguin]]
-### Ambients
+
+### 1.0.0 Ambients
 * [[African lake cichlid]] (Electric yellow cichlid, red zebra cichlid, demason cichlid, maingano cichlid, dogtooth cichlid, duboisi cichlid, red blotch zebra cichlid, yellow peacock cichlid, flameback cichlid, german red peacock cichlid, blue tiger peacock cichlid)
 * [[Betta]] (*Betta splendens*, *Betta hendra*, *Betta macrostoma*, *Betta rutilans*, *Betta mahachaiensis*, *Betta brownorum*)
 * [[Brown rat]]
