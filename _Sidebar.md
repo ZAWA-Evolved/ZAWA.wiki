@@ -18,4 +18,4 @@
 
 ### [[Advancements]]
 
-#### [[Addons]], [[Compatible Mods]], and [[Data packs]]
+#### [[Addons]], [[Compatible Mods]], [[Configuration]], and [[Data packs]]
