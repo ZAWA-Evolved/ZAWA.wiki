@@ -29,9 +29,9 @@ Mandrills have 3 natural variants: army, airforce, and navy. These are in-game c
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="25%">Army</th>
-    <th width="25%">Airforce</th>
-    <th width="25%">Navy</th>
+    <th width="26%">Army</th>
+    <th width="26%">Airforce</th>
+    <th width="26%">Navy</th>
     <th width="20%">Baby</th>
   </tr>
 
