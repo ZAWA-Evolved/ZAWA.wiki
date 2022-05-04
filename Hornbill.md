@@ -27,58 +27,58 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:400px;" colspan="2"> Great Indian </td>
-    <th style="width:400px;" colspan="2"> Yellow-billed </td>
-    <th style="width:400px;" colspan="2"> Red-billed </td>
+    <th colspan="2"> Great Indian </td>
+    <th colspan="2"> Yellow-billed </td>
+    <th colspan="2"> Red-billed </td>
   </tr>
   <tr align="center">
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939171025125456/01_Great_indian_hornbill_-_adult.png" width="200px"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939171025125456/01_Great_indian_hornbill_-_adult.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939225815318568/02_Great_indian_hornbill_-_baby.png" width="200px"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940090538221588/17_Yellow-billed_hornbill_-_adult.png" width="200px"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940090538221588/17_Yellow-billed_hornbill_-_adult.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940140525944832/18_Yellow-billed_hornbill_-_baby.png" width="200px"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939990957047838/15_Red-billed_hornbill_-_adult.png" width="200px"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939990957047838/15_Red-billed_hornbill_-_adult.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940043914330142/16_Red-billed_hornbill_-_baby.png" width="200px"></td>
   </tr>
 </table>
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:400px;" colspan="2"> Trumpeter </td>
-    <th style="width:400px;" colspan="2"> Palawan </td>
-    <th style="width:400px;" colspan="2"> Rhinoceros </td>
+    <th colspan="2"> Trumpeter </td>
+    <th colspan="2"> Palawan </td>
+    <th colspan="2"> Rhinoceros </td>
   </tr>
   <tr align="center">
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939904541810738/13_Trumpeter_hornbill_-_adult.png" width="200px"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939904541810738/13_Trumpeter_hornbill_-_adult.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939942802231387/14_Trumpeter_hornbill_-_baby.png" width="200px"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939812007063603/11_Palawan_hornbill_-_adult.png" width="200px"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939812007063603/11_Palawan_hornbill_-_adult.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939855351013486/12_Palawan_hornbill_-_baby.png" width="200px"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939293704331264/03_Rhinoceros_hornbill_-_adult.png" width="200px"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939293704331264/03_Rhinoceros_hornbill_-_adult.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939344623206400/04_Rhinoceros_hornbill_-_baby.png" width="200px"></td>
   </tr>
 </table>
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:600px;" colspan="3"> Wreathed </td>
-    <th style="width:600px;" colspan="3"> Wrinkled </td>
+    <th colspan="3"> Wreathed </td>
+    <th colspan="3"> Wrinkled </td>
   </tr>
   <tr align="center">
-    <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939450646790194/05_Wreathed_hornbill_-_male.png" width="200px"></td>
-    <td>Female<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939511401300008/06_Wreathed_hornbill_-_female.png" width="200px"></td>
+    <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939450646790194/05_Wreathed_hornbill_-_male.png" width="300px"></td>
+    <td>Female<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939511401300008/06_Wreathed_hornbill_-_female.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939573862866994/07_Wreathed_hornbill_-_baby.png" width="200px"></td>
-    <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939639025586196/08_Wrinkled_hornbill_-_male.png" width="200px"></td>
-    <td>Female<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939701042556928/09_Wrinkled_hornbill_-_female.png" width="200px"></td>
+    <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939639025586196/08_Wrinkled_hornbill_-_male.png" width="300px"></td>
+    <td>Female<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939701042556928/09_Wrinkled_hornbill_-_female.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939766486274088/10_Wrinkled_hornbill_-_baby.png" width="200px"></td>
   </tr>
 </table>
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:600px;" colspan="3"> Jackson's </td>
+    <th colspan="3"> Jackson's </td>
   </tr>
   <tr align="center">
-    <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952940203692130384/19_Jacksons_hornbill_-_male.png" width="200px"></td>
-    <td>Female<br><img src="https://media.discordapp.net/attachments/951208236483244032/952940278476591204/20_Jacksons_hornbill_-_female.png" width="200px"></td>
+    <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952940203692130384/19_Jacksons_hornbill_-_male.png" width="300px"></td>
+    <td>Female<br><img src="https://media.discordapp.net/attachments/951208236483244032/952940278476591204/20_Jacksons_hornbill_-_female.png" width="300px"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940320352501790/21_Jacksons_hornbill_-_baby.png" width="200px"></td>
   </tr>
 </table>
