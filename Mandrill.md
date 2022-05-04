@@ -23,46 +23,34 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 ## Variants
 Mandrills have 3 natural variants: army, airforce, and navy. These are in-game color variants, not real subspecies. Adult mandrills are sexually dimorphic, meaning males and females of the same variant will look different.
 
+
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:200px;" colspan="2">Army</td>
-</td>
+    <th></th>
+    <th width="25%">Army</th>
+    <th width="25%">Airforce</th>
+    <th width="25%">Navy</th>
+    <th width="20%">Baby</th>
   </tr>
+
   <tr align="center">
-    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/970741656041173082/01_Mandrill_Army_-_male.png" width="200px"></td>
-    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/970741746659123250/02_Mandrill_Army_-_female.png" width="200px"></td>
+    <th scope="row">Male</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741656041173082/01_Mandrill_Army_-_male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742069268189264/03_Mandrill_Airforce_-_male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742306342854686/05_Mandrill_Navy_-_female.png"></td>
+    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/970742424446058606/07_Mandrill_Baby.png"></td>
   </tr>
+
+  <tr align="center">
+    <th scope="row">Female</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741746659123250/02_Mandrill_Army_-_female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742161018617926/04_Mandrill_Airforce_-_male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742380250669136/06_Mandrill_Navy_-_female.png"></td>
+  </tr>
+
 </table>
 
-<table style="table-layout:fixed;">
-  <tr>
-    <th style="width:200px;" colspan="2">Airforce</td>
-  </tr>
-  <tr align="center">
-    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/970742069268189264/03_Mandrill_Airforce_-_male.png" width="200px"></td>
-    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/970742161018617926/04_Mandrill_Airforce_-_male.png" width="200px"></td>
-  </tr>
-</table>
-
-<table style="table-layout:fixed;">
-  <tr>
-    <th style="width:200px;" colspan="2">Navy</td>
-  </tr>
-  <tr align="center">
-    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/970742306342854686/05_Mandrill_Navy_-_female.png" width="200px"></td>
-    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/970742380250669136/06_Mandrill_Navy_-_female.png" width="200px"></td>
-  </tr>
-</table>
-
-<table style="table-layout:fixed;">
-  <tr>
-    <th style="width:200px;">Baby</td>
-  </tr>
-  <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742424446058606/07_Mandrill_Baby.png" width="200px"></td>
-  </tr>
-</table>
 
 *Variant images by discord user Gianluca Zanna#0063*
