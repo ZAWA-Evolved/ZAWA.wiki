@@ -27,9 +27,9 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:200px;" colspan="2"> Great Indian </td>
-    <th style="width:200px;" colspan="2"> Yellow-billed </td>
-    <th style="width:200px;" colspan="2"> Red-billed </td>
+    <th style="width:400px;" colspan="2"> Great Indian </td>
+    <th style="width:400px;" colspan="2"> Yellow-billed </td>
+    <th style="width:400px;" colspan="2"> Red-billed </td>
   </tr>
   <tr align="center">
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939171025125456/01_Great_indian_hornbill_-_adult.png" width="200px"></td>
@@ -43,9 +43,9 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:200px;" colspan="2"> Trumpeter </td>
-    <th style="width:200px;" colspan="2"> Palawan </td>
-    <th style="width:200px;" colspan="2"> Rhinoceros </td>
+    <th style="width:400px;" colspan="2"> Trumpeter </td>
+    <th style="width:400px;" colspan="2"> Palawan </td>
+    <th style="width:400px;" colspan="2"> Rhinoceros </td>
   </tr>
   <tr align="center">
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939904541810738/13_Trumpeter_hornbill_-_adult.png" width="200px"></td>
@@ -59,8 +59,8 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:200px;" colspan="3"> Wreathed </td>
-    <th style="width:200px;" colspan="3"> Wrinkled </td>
+    <th style="width:600px;" colspan="3"> Wreathed </td>
+    <th style="width:600px;" colspan="3"> Wrinkled </td>
   </tr>
   <tr align="center">
     <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952939450646790194/05_Wreathed_hornbill_-_male.png" width="200px"></td>
@@ -74,7 +74,7 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
 
 <table style="table-layout:fixed;">
   <tr>
-    <th style="width:200px;" colspan="3"> Jackson's </td>
+    <th style="width:600px;" colspan="3"> Jackson's </td>
   </tr>
   <tr align="center">
     <td>Male<br><img src="https://media.discordapp.net/attachments/951208236483244032/952940203692130384/19_Jacksons_hornbill_-_male.png" width="200px"></td>
