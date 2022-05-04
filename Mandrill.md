@@ -21,7 +21,7 @@ Mandrills are a [[high|Animal-breeding]] fertility species, and can be bred with
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-Mandrills have 3 natural variants: army, airforce, and navy. These are in-game color variants, not real subspecies. Adult mandrills are sexually dimorphic!
+Mandrills have 3 natural variants: army, airforce, and navy. These are in-game color variants, not real subspecies. Adult mandrills are sexually dimorphic, meaning males and females of the same variant will look different.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
