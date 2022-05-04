@@ -30,9 +30,9 @@ Mandrills have 3 natural variants: army, airforce, and navy. These are in-game c
     <th style="width:200px;" colspan="2">Army</td>
 </td>
   </tr>
-  <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741656041173082/01_Mandrill_Army_-_male.png" width="200px"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741746659123250/02_Mandrill_Army_-_female.png" width="200px"></td>
+  <tr align="center">
+    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/970741656041173082/01_Mandrill_Army_-_male.png" width="200px"></td>
+    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/970741746659123250/02_Mandrill_Army_-_female.png" width="200px"></td>
   </tr>
 </table>
 
@@ -40,9 +40,9 @@ Mandrills have 3 natural variants: army, airforce, and navy. These are in-game c
   <tr>
     <th style="width:200px;" colspan="2">Airforce</td>
   </tr>
-  <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742069268189264/03_Mandrill_Airforce_-_male.png" width="200px"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742161018617926/04_Mandrill_Airforce_-_male.png" width="200px"></td>
+  <tr align="center">
+    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/970742069268189264/03_Mandrill_Airforce_-_male.png" width="200px"></td>
+    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/970742161018617926/04_Mandrill_Airforce_-_male.png" width="200px"></td>
   </tr>
 </table>
 
@@ -50,9 +50,9 @@ Mandrills have 3 natural variants: army, airforce, and navy. These are in-game c
   <tr>
     <th style="width:200px;" colspan="2">Navy</td>
   </tr>
-  <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742306342854686/05_Mandrill_Navy_-_female.png" width="200px"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742380250669136/06_Mandrill_Navy_-_female.png" width="200px"></td>
+  <tr align="center">
+    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/970742306342854686/05_Mandrill_Navy_-_female.png" width="200px"></td>
+    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/970742380250669136/06_Mandrill_Navy_-_female.png" width="200px"></td>
   </tr>
 </table>
 
