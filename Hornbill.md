@@ -23,20 +23,64 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 ## Variants
 There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, and the yellow-billed hornbill. All species variants can be found in the wild. 
 
-Great Indian | Great Indian chick | Yellow-billed | Yellow-billed chick | Red-billed | Red-billed chick
---- | --- | --- | --- | --- | --- 
-![great Indian](https://media.discordapp.net/attachments/951208236483244032/952939171025125456/01_Great_indian_hornbill_-_adult.png?width=974&height=609) | ![great Indian chick](https://media.discordapp.net/attachments/951208236483244032/952939225815318568/02_Great_indian_hornbill_-_baby.png?width=608&height=609) | ![Yellow-billed](https://media.discordapp.net/attachments/951208236483244032/952940090538221588/17_Yellow-billed_hornbill_-_adult.png?width=974&height=609) | ![Yellow-billed chick](https://media.discordapp.net/attachments/951208236483244032/952940140525944832/18_Yellow-billed_hornbill_-_baby.png?width=608&height=609) | ![Red-billed](https://media.discordapp.net/attachments/951208236483244032/952939990957047838/15_Red-billed_hornbill_-_adult.png?width=974&height=609)| ![Red-billed chick](https://media.discordapp.net/attachments/951208236483244032/952940043914330142/16_Red-billed_hornbill_-_baby.png?width=608&height=609)
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
-Trumpeter | Trumpeter chick | Palawan | Palawan chick | Rhinoceros | Rhinoceros chick
---- | --- | --- | --- | --- | --- 
-![trumpeter](https://media.discordapp.net/attachments/951208236483244032/952939904541810738/13_Trumpeter_hornbill_-_adult.png?width=974&height=609) | ![trumpeter chick](https://media.discordapp.net/attachments/951208236483244032/952939942802231387/14_Trumpeter_hornbill_-_baby.png?width=608&height=609) | ![Palawan](https://media.discordapp.net/attachments/951208236483244032/952939812007063603/11_Palawan_hornbill_-_adult.png?width=974&height=609) | ![Palawan chick](https://media.discordapp.net/attachments/951208236483244032/952939855351013486/12_Palawan_hornbill_-_baby.png?width=608&height=609) | ![Rhinoceros](https://media.discordapp.net/attachments/951208236483244032/952939293704331264/03_Rhinoceros_hornbill_-_adult.png?width=974&height=609)| ![Rhinoceros chick](https://media.discordapp.net/attachments/951208236483244032/952939344623206400/04_Rhinoceros_hornbill_-_baby.png?width=608&height=609)
+<table style="table-layout:fixed;">
+  <tr>
+    <th style="width:200px;" colspan="2"> Great Indian </td>
+    <th style="width:200px;" colspan="2"> Yellow-billed </td>
+    <th style="width:200px;" colspan="2"> Red-billed </td>
+  </tr>
+  <tr align="center">
+    <td>Adult<img src="https://media.discordapp.net/attachments/951208236483244032/952939171025125456/01_Great_indian_hornbill_-_adult.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952939225815318568/02_Great_indian_hornbill_-_baby.png" width="200px"></td>
+    <td>Adult<img src="https://media.discordapp.net/attachments/951208236483244032/952940090538221588/17_Yellow-billed_hornbill_-_adult.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952940140525944832/18_Yellow-billed_hornbill_-_baby.png" width="200px"></td>
+    <td>Adult<img src="https://media.discordapp.net/attachments/951208236483244032/952939990957047838/15_Red-billed_hornbill_-_adult.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952940043914330142/16_Red-billed_hornbill_-_baby.png" width="200px"></td>
+  </tr>
+</table>
 
-Male wreathed | Female wreathed | Wreathed chick | Male wrinkled | Female wrinkled | Wrinkled chick
---- | --- | --- | --- | --- | --- 
-![Male wreathed](https://media.discordapp.net/attachments/951208236483244032/952939450646790194/05_Wreathed_hornbill_-_male.png?width=974&height=609) | ![Female wreathed](https://media.discordapp.net/attachments/951208236483244032/952939511401300008/06_Wreathed_hornbill_-_female.png?width=974&height=609) | ![Wreathed chick](https://media.discordapp.net/attachments/951208236483244032/952939573862866994/07_Wreathed_hornbill_-_baby.png?width=608&height=609) | ![Male wrinkled](https://media.discordapp.net/attachments/951208236483244032/952939639025586196/08_Wrinkled_hornbill_-_male.png?width=974&height=609) | ![Female wrinkled](https://media.discordapp.net/attachments/951208236483244032/952939701042556928/09_Wrinkled_hornbill_-_female.png?width=974&height=609)| ![Wrinkled chick](https://media.discordapp.net/attachments/951208236483244032/952939766486274088/10_Wrinkled_hornbill_-_baby.png?width=608&height=609)
+<table style="table-layout:fixed;">
+  <tr>
+    <th style="width:200px;" colspan="2"> Trumpeter </td>
+    <th style="width:200px;" colspan="2"> Palawan </td>
+    <th style="width:200px;" colspan="2"> Rhinoceros </td>
+  </tr>
+  <tr align="center">
+    <td>Adult<img src="https://media.discordapp.net/attachments/951208236483244032/952939904541810738/13_Trumpeter_hornbill_-_adult.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952939942802231387/14_Trumpeter_hornbill_-_baby.png" width="200px"></td>
+    <td>Adult<img src="https://media.discordapp.net/attachments/951208236483244032/952939812007063603/11_Palawan_hornbill_-_adult.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952939855351013486/12_Palawan_hornbill_-_baby.png" width="200px"></td>
+    <td>Adult<img src="https://media.discordapp.net/attachments/951208236483244032/952939293704331264/03_Rhinoceros_hornbill_-_adult.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952939344623206400/04_Rhinoceros_hornbill_-_baby.png" width="200px"></td>
+  </tr>
+</table>
 
-Male Jackson's | Female Jackson's | Jackson's chick | Male wrinkled | Female wrinkled | Wrinkled chick
---- | --- | --- | --- | --- | --- 
-![Male Jackson's](https://media.discordapp.net/attachments/951208236483244032/952940203692130384/19_Jacksons_hornbill_-_male.png?width=974&height=609) | ![Female Jackson's](https://media.discordapp.net/attachments/951208236483244032/952940278476591204/20_Jacksons_hornbill_-_female.png?width=974&height=609) | ![Jackson's chick](https://media.discordapp.net/attachments/951208236483244032/952940320352501790/21_Jacksons_hornbill_-_baby.png?width=608&height=609) | ![Male wrinkled](https://media.discordapp.net/attachments/951208236483244032/952939639025586196/08_Wrinkled_hornbill_-_male.png?width=974&height=609) | ![Female wrinkled](https://media.discordapp.net/attachments/951208236483244032/952939701042556928/09_Wrinkled_hornbill_-_female.png?width=974&height=609)| ![Wrinkled chick](https://media.discordapp.net/attachments/951208236483244032/952939766486274088/10_Wrinkled_hornbill_-_baby.png?width=608&height=609)
+<table style="table-layout:fixed;">
+  <tr>
+    <th style="width:200px;" colspan="3"> Wreathed </td>
+    <th style="width:200px;" colspan="3"> Wrinkled </td>
+  </tr>
+  <tr align="center">
+    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/952939450646790194/05_Wreathed_hornbill_-_male.png" width="200px"></td>
+    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/952939511401300008/06_Wreathed_hornbill_-_female.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952939573862866994/07_Wreathed_hornbill_-_baby.png" width="200px"></td>
+    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/952939639025586196/08_Wrinkled_hornbill_-_male.png" width="200px"></td>
+    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/952939701042556928/09_Wrinkled_hornbill_-_female.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952939766486274088/10_Wrinkled_hornbill_-_baby.png" width="200px"></td>
+  </tr>
+</table>
 
+<table style="table-layout:fixed;">
+  <tr>
+    <th style="width:200px;" colspan="3"> Jackson's </td>
+  </tr>
+  <tr align="center">
+    <td>Male<img src="https://media.discordapp.net/attachments/951208236483244032/952940203692130384/19_Jacksons_hornbill_-_male.png" width="200px"></td>
+    <td>Female<img src="https://media.discordapp.net/attachments/951208236483244032/952940278476591204/20_Jacksons_hornbill_-_female.png" width="200px"></td>
+    <td>Baby<img src="https://media.discordapp.net/attachments/951208236483244032/952940320352501790/21_Jacksons_hornbill_-_baby.png" width="200px"></td>
+  </tr>
+</table>
 
+*Variant images by discord user Gianluca Zanna#0063*
