@@ -21,3 +21,23 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 
 ## Variants
 Polar bears have three in-game color variants: vanilla, butter pecan, and french vanilla.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="28%">Vanilla</th>
+    <th width="28%">Butter pecan</th>
+    <th width="28%">French vanilla</th>
+    <th width="16%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804778202013796/01_Polar_bear_Vanilla.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804823571800094/02_Polar_bear_Butter_pecan.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804875002363994/03_Polar_Bear_French_vanilla.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804903238410261/04_Polar_bear_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
