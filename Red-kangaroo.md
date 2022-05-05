@@ -24,3 +24,31 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 
 ## Variants
 There are three color variants of red kangaroo: crispy, tan, and sunburnt. These are in-game color variants, not real subspecies.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th></th>
+    <th width="28%">Crispy</th>
+    <th width="28%">Tan</th>
+    <th width="28%">Sunburnt</th>
+    <th width="16%">Baby</th>
+  </tr>
+  <tr>
+    <th scope="row">♂</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804979008520272/01_Red_kangaroo_Crispy_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805062684868638/03_Red_kangaroo_Tan_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805167735414925/05_Red_kangaroo_Sunburnt_-_Male.png"></td>
+    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/971805249289478224/07_Red_kangaroo_-_Baby.png"></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805023795298304/02_Red_kangaroo_Crispy_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805115671539832/04_Red_Kangaroo_Tan_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805215118479410/06_Red_kangaroo_Sunburnt_-_Female.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
