@@ -50,12 +50,12 @@ African wild dogs have 4 natural variants: Picasso, Manet, Rembrandt and Worhol.
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="17%">Picasso</th>
-    <th width="17%">Manet</th>
-    <th width="17%">Rembrant</th>
-    <th width="17%">Worhol</th>
-    <th width="17%">Pollock</th>
-    <th width="15%">Baby</th>
+    <th width="18%">Picasso</th>
+    <th width="18%">Manet</th>
+    <th width="18%">Rembrant</th>
+    <th width="18%">Worhol</th>
+    <th width="18%">Pollock</th>
+    <th width="10%">Baby</th>
   </tr>
   <tr>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694712966455326/01_African_wild_dog_Picasso.png"></td>
