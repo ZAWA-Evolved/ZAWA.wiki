@@ -21,4 +21,31 @@ Giraffes are a [[high|Animal-breeding]] fertility species, and can be bred with 
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-Four species of giraffe are represented: reticulated giraffe, Masai giraffe, southern giraffe, and northern giraffe. 
+Three species of giraffe are represented: reticulated giraffe, Masai giraffe, and northern giraffe. 
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th></th>
+    <th width="33%">Reticulated</th>
+    <th width="33%">Masai</th>
+    <th width="33%">Northern</th>
+  </tr>
+  <tr>
+    <th scope="row">Adult</th>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131532514197504/05_Reticulated_giraffe_-_adult.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131450712707092/03_Masai_giraffe_-_adult.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131370312097862/01_Northern_giraffe_-_adult.png"></td>
+  </tr>
+  <tr align="center">
+    <th scope="row">Baby</th>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131580648034304/06_Reticulated_giraffe_-_baby.png" height="300px"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131487148605450/04_Masai_giraffe_-_baby.png" height="300px"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131413765091328/02_Northern_giraffe_-_baby.png" height="300px"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
