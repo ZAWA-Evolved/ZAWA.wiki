@@ -39,8 +39,29 @@ When landscaping an exhibit with koalas, [[eucalyptus|Plants#eucalyptus-tree]] i
 
 Koalas have three color variants: Sydney, Queensland, and Melbourne. They do not have any special variants.
 
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="27%">Sydney</th>
+    <th width="27%">Queensland</th>
+    <th width="27%">Melbourne</th>
+    <th width="19%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390914955087902/01_Koala_Sydney.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390954067001374/02_Koala_Queensland.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954391002385350726/03_Koala_Melbourne.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954391034522132551/04_Koala_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
+
 ## Trivia
 
 The koala's current model was made for ZAWA 2.0 and is a good example of a model and texture that fits within the new Evolved style: it has clean, soft, bright colors with fur texturing, and accurate anatomy with as few pieces as possible.
 
-The new koalas were modelled and textured by [[Mnesikos|Credits#Mnesikos]].
+The new koalas were modeled and textured by [[Mnesikos|Credits#Mnesikos]].
