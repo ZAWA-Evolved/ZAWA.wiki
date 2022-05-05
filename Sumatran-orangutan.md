@@ -28,11 +28,11 @@ There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, 
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="22%">Orange</th>
-    <th width="22%">Lemon</th>
-    <th width="22%">Grapefruit</th>
-    <th width="22%">Tangerine</th>
-    <th width="12%">Baby</th>
+    <th width="21%">Orange</th>
+    <th width="21%">Lemon</th>
+    <th width="21%">Grapefruit</th>
+    <th width="21%">Tangerine</th>
+    <th width="16%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
