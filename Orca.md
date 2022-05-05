@@ -35,18 +35,18 @@ There are four color variants of orca: Type A, Type B, Type C, and Type D. These
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td rowspan="2"><img src=""></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869358102032415/01_Orca_Type_a_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869470048018472/03_Orca_Type_b_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869624884924447/05_Orca_Type_c_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869751284482068/07_Orca_Type_d_-_Male.png"></td>
+    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/971869848953049188/09_Orca_-_Baby.png"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869414288916500/02_Orca_Type_a_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869552092778587/04_Orca_Type_b_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869684431466506/06_Orca_Type_c_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971869805273567302/08_Orca_Type_d_-_Female.png"></td>
   </tr>
 </table>
 
