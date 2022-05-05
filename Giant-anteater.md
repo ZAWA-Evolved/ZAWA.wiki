@@ -25,11 +25,11 @@ There are 4 color variants of giant anteater: mealworm, termite, bullet ant, and
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="22%">Mealworm</th>
-    <th width="22%">Termite</th>
-    <th width="22%">Bullet ant</th>
-    <th width="22%">Harvester ant</th>
-    <th width="12%">Baby</th>
+    <th width="21%">Mealworm</th>
+    <th width="21%">Termite</th>
+    <th width="21%">Bullet ant</th>
+    <th width="21%">Harvester ant</th>
+    <th width="16%">Baby</th>
   </tr>
   <tr>
     <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131106020597860/01_Giant_anteater_Mealworm.png"></td>
