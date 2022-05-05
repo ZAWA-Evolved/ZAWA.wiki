@@ -55,15 +55,15 @@ There are nine species of macaw represented in ZAWA Evolved: scarlet macaw, gree
   </tr>
   <tr>
     <th scope="row">Adult</th>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079219852378112/11_Blue-and-yellow_macaw_-_adult.png"></td>
     <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079147383169064/09_Military_macaw_-_adult.png"></td>
     <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079087404638228/07_Spix_macaw_-_adult.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079219852378112/11_Blue-and-yellow_macaw_-_adult.png"></td>
   </tr>
   <tr align="center">
     <th scope="row">Baby</th>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079266618847263/12_Blue-and-yellow_macaw_-_baby.png" width="120px"></td>
     <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079177934487613/10_Military_macaw_-_baby.png" width="120px"></td>
     <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079116345315358/08_Spix_macaw_-_baby.png" width="120px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079266618847263/12_Blue-and-yellow_macaw_-_baby.png" width="120px"></td>
   </tr>
 </table>
 
