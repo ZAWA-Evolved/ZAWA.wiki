@@ -22,3 +22,22 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 
 ## Variants
 There are two color variants of emperor penguin in ZAWA Evolved: Napoleon and Julius.
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="40%">Napoleon</th>
+    <th width="40%">Julius</th>
+    <th width="20%">Baby</th>
+  </tr>
+  <tr align="center">
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954130903150518282/01_Emperor_penguin_Napoleon.png" height="400px"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954130959802986547/02_Emperor_penguin_Julius.png" height="400px"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954130997241344081/03_Emperor_penguin_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
