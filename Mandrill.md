@@ -35,16 +35,16 @@ Mandrills have 3 natural variants: army, airforce, and navy. These are in-game c
     <th width="20%">Baby</th>
   </tr>
 
-  <tr align="center">
-    <th scope="row">Male</th>
+  <tr>
+    <th scope="row">♂</th>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741656041173082/01_Mandrill_Army_-_male.png"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742069268189264/03_Mandrill_Airforce_-_male.png"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742306342854686/05_Mandrill_Navy_-_female.png"></td>
     <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/970742424446058606/07_Mandrill_Baby.png"></td>
   </tr>
 
-  <tr align="center">
-    <th scope="row">Female</th>
+  <tr>
+    <th scope="row">♀</th>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741746659123250/02_Mandrill_Army_-_female.png"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742161018617926/04_Mandrill_Airforce_-_male.png"></td>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742380250669136/06_Mandrill_Navy_-_female.png"></td>
