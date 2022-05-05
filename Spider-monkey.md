@@ -20,3 +20,32 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 
 ## Variants
 There are four species of spider monkey represented in ZAWA Evolved: black-headed spider monkey, red-faced spider monkey, brown spider monkey, and white-bellied spider monkey. 
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th></th>
+    <th width="25%">Black-headed</th>
+    <th width="25%">Red-faced</th>
+    <th width="25%">Brown</th>
+    <th width="25%">White-bellied</th>
+  </tr>
+  <tr>
+    <th>Adult</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806129371873351/01_Black-headed_spider_monkey_-_Adult.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806238306357348/03_Red-faced_spider_monkey_-_Adult.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806344292220928/05_Brown_spider_monkey_-_Adult.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806461938249828/07_White-bellied_spider_monkey_-_Adult.png"></td>
+  </tr>
+  <tr>
+    <th>Baby</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806183918813194/02_Black-headed_spider_monkey_-_Baby.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806298721095730/04_Red-faced_spider_monkey_-_Baby.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806403092160573/06_Brown_spider_monkey_-_Baby.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806511275851826/08_White-bellied_spider_monkey_-_Baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
