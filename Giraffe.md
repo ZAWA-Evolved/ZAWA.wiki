@@ -41,9 +41,9 @@ Three species of giraffe are represented: reticulated giraffe, Masai giraffe, an
   </tr>
   <tr align="center">
     <th scope="row">Baby</th>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131580648034304/06_Reticulated_giraffe_-_baby.png" width="242px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131487148605450/04_Masai_giraffe_-_baby.png" width="242px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131413765091328/02_Northern_giraffe_-_baby.png" width="242px"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131580648034304/06_Reticulated_giraffe_-_baby.png" width="250px"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131487148605450/04_Masai_giraffe_-_baby.png" width="250px"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131413765091328/02_Northern_giraffe_-_baby.png" width="250px"></td>
   </tr>
 </table>
 
