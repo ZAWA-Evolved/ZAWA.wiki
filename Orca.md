@@ -21,3 +21,34 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 ## Variants
 There are four color variants of orca: Type A, Type B, Type C, and Type D. These aren't just in-game color variants, but real-world classifications determined by their location and physical attributes! 
 
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th></th>
+    <th width="22%">Type A</th>
+    <th width="22%">Type B</th>
+    <th width="22%">Type C</th>
+    <th width="22%">Type D</th>
+    <th width="12%">Baby</th>
+  </tr>
+  <tr>
+    <th scope="row">♂</th>
+    <td><img src=""></td>
+    <td><img src=""></td>
+    <td><img src=""></td>
+    <td><img src=""></td>
+    <td rowspan="2"><img src=""></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
+    <td><img src=""></td>
+    <td><img src=""></td>
+    <td><img src=""></td>
+    <td><img src=""></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
