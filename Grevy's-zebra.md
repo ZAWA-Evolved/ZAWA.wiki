@@ -39,7 +39,28 @@ Giving zebras lots of tall grass to hide in can improve their confidence. Grass,
 
 ## Variants
 
-Grevy's zebras have three color variants: Chaplan, Hitchcock and Kubrick. They do not have any special variants.
+Grevy's zebras have three color variants: Chaplan, Hitchcock, and Kubrick. They do not have any special variants.
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="28%">Chaplan</th>
+    <th width="28%">Hitchcock</th>
+    <th width="28%">Kubrick</th>
+    <th width="16%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131706976305242/01_Grevys_zebra_Chaplan.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131756573946006/02_Grevys_zebra_Hitchcock.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131797938151465/03_Grevys_zebra_Kubrik.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131869585248287/04_Grevys_zebra_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
 
 ## Trivia
 
