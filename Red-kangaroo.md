@@ -30,10 +30,10 @@ There are three color variants of red kangaroo: crispy, tan, and sunburnt. These
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="28%">Crispy</th>
-    <th width="28%">Tan</th>
-    <th width="28%">Sunburnt</th>
-    <th width="16%">Baby</th>
+    <th width="26%">Crispy</th>
+    <th width="26%">Tan</th>
+    <th width="26%">Sunburnt</th>
+    <th width="22%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
