@@ -22,3 +22,24 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 
 ## Variants
 There are three color variants of kakapo: ripe, unripe, and overripe. 
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="26%">Ripe</th>
+    <th width="26%">Unripe</th>
+    <th width="26%">Overripe</th>
+    <th width="22%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390712030490634/01_Kakapo_ripe.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390753637982298/02_Kakapo_unripe.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390800656134174/03_Kakapo_overripe.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390835061981184/04_Kakapo_-baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
