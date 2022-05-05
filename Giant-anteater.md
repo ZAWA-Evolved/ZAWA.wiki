@@ -18,4 +18,27 @@ Giant anteaters are a [[low|Animal-breeding]] fertility species, and can be bred
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-There are four color variants of giant anteater: mealworm, termite, bullet ant, and harvester ant. These are in-game color variants, not real subspecies. 
+There are 4 color variants of giant anteater: mealworm, termite, bullet ant, and harvester ant. These are in-game color variants, not real subspecies. 
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="22%">Mealworm</th>
+    <th width="22%">Termite</th>
+    <th width="22%">Bullet ant</th>
+    <th width="22%">Harvester ant</th>
+    <th width="12%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131106020597860/01_Giant_anteater_Mealworm.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131143140179988/02_Giant_anteater_Termite.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131186584793108/03_Giant_anteater_Bullet_ant.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131229630935101/04_Giant_anteater_Harvester_ant.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131276112232558/05_Giant_anteater_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
