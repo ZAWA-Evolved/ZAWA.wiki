@@ -38,4 +38,27 @@ Wild bald eagles often congregate around streams and rivers, and tamed eagles an
 Landscaping realistic eagle enclosures involves a lot of stone, [[river stone|Blocks#river-stone]], and planting. Oak, dark oak and mega spruce trees are great exhibit backdrops when paired with realistic rock work. Fallen or [[hollow logs|Blocks#Hollow-log]] make great perches, and so do [[branches|Blocks#branch]]. Bald eagles live in temperate climates with distinct seasons, and can tolerate temperature extremes, but like other animals should always be given the option of an indoor shelter. 
 
 ## Variants
-There are four color variants of bald eagle: Washington DC, New York, Plymouth, and Seattle. These are in-game color variants only, not real subspecies.
+There are 4 color variants of bald eagle: Washington DC, New York, Plymouth, and Seattle. These are in-game color variants only, not real subspecies.
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="23%">Washington DC</th>
+    <th width="23%">New York</th>
+    <th width="23%">Plymouth</th>
+    <th width="23%">Seattle</th>
+    <th width="8%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003110962016286/01_Bald_eagle_Washinton_dc.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003209087766548/02_Bald_eagle_New_York.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003287655464960/03_Bald_eagle_Plymouth.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003378931925022/04_Bald_eagle_Seattle.png"></td>
+    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003872752480306/05_Bald_eagle_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
