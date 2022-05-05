@@ -21,4 +21,35 @@ Sumatran orangutans are a [[high|Animal-breeding]] fertility species, and can be
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, and tangerine. These are in-game color variants, not real subspecies. 
+There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, and tangerine. These are in-game color variants, not real subspecies.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th></th>
+    <th width="22%">Orange</th>
+    <th width="22%">Lemon</th>
+    <th width="22%">Grapefruit</th>
+    <th width="22%">Tangerine</th>
+    <th width="12%">Baby</th>
+  </tr>
+  <tr>
+    <th scope="row">♂</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806624488509501/01_Sumatra_orangutan_Orange_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806760140668948/03_Sumatran_orangutan_Lemon_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806896002596905/05_Sumatran_orangutan_Grapefruit_-_Male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971807089871695872/07_Sumatran_orangutan_Tangerine_-_Male.png"></td>
+    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/971807214991974460/09_Sumatran_orangutan_-_Baby.png"></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806691559624794/02_Sumatran_orangutan_Orange_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806834723782666/04_Sumatran_orangutan_Lemon_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806973123248138/06_Sumatran_orangutan_Grapefruit_-_Female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971807175053807636/08_Sumatran_orangutan_Tangerine_-_Female.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
