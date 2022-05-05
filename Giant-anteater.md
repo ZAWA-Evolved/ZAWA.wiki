@@ -32,11 +32,11 @@ There are 4 color variants of giant anteater: mealworm, termite, bullet ant, and
     <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131106020597860/01_Giant_anteater_Mealworm.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131143140179988/02_Giant_anteater_Termite.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131186584793108/03_Giant_anteater_Bullet_ant.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131229630935101/04_Giant_anteater_Harvester_ant.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954131276112232558/05_Giant_anteater_-_baby.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971870273898954772/01_Giant_anteater_Mealworm.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971870359504711720/02_Giant_anteater_Termite.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971870457731121182/03_Giant_anteater_Bullet_ant.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971870522256273428/04_Giant_anteater_Harvester_ant.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971870576077586472/05_Giant_anteater_-_Baby.png"></td>
   </tr>
 </table>
 
