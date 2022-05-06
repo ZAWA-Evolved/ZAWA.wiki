@@ -1,0 +1,5 @@
+| **Acacia mulch** | **Birch mulch** | **Dark oak mulch** | **Jungle mulch** | **Oak mulch** | **Spruce mulch** |
+| --- | --- | --- | --- | --- | --- |
+| <img src="https://media.discordapp.net/attachments/954857218187075644/955516108415320104/file.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955516108687937546/file_1.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955516108897673347/file_2.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955516109111566386/file_3.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955516109493260298/file_4.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955516109824614440/file_5.png" width="200px"> |
+
+16 mulch can be crafted with **5x Dirt and 4x planks of matching wood type.**
