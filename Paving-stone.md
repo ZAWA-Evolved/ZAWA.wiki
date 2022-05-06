@@ -8,10 +8,10 @@
 
 **Paving stone** comes in two color variants: dark and light. The recipe changes depending on what concrete powder is used.
 
-16 dark paving stone can be crafted with **3x Cobblestone**, **2x Andesite**, and **4x Black Concrete Powder**.
+16 dark paving stone can be crafted with **3x Cobblestone, 2x Andesite, and 4x Black Concrete Powder.**
 
-16 light paving stone can be crafted with **3x Granite**, **2x Sandstone**, and **4x White Concrete Powder**.
+16 light paving stone can be crafted with **3x Granite, 2x Sandstone, and 4x White Concrete Powder.**
 
-6 paving stone slabs can be crafted with **3x Paving Stone** of matching type.
+Six paving stone slabs can be crafted with **3x Paving Stone** of matching type.
 
-4 paving stone stairs can be crafted with **6x Paving Stone** of matching type.
+Four paving stone stairs can be crafted with **6x Paving Stone** of matching type.
