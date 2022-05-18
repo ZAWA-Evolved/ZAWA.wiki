@@ -25,4 +25,4 @@ Cichlids take well to being housed with other semi-aggressive freshwater fish bu
 In other African animal exhibits, cichlids are a great filler. Try building an underwater view of your semi-aquatics' pools, with a massive school of different cichlids. 
 
 ## Variants
-There are 12 species variants of African rift cichlid, although only 8 (electric yellow cichlid, red zebra cichlid, demason cichlid, maingano cichlid, dogtooth cichlid, duboisi cichlid, and flameback cichlid) will spawn in your world. The remaining 4 (red blotch zebra cichlid, yellow peacock cichlid, flameback cichlid, german red peacock cichlid, and blue tiger peacock cichlid) are captive-bred only variants that will not spawn in the wild. 
+There are 12 species variants of African rift cichlid, although only 8 (electric yellow cichlid, red zebra cichlid, demason cichlid, maingano cichlid, dogtooth cichlid, duboisi cichlid, and flameback cichlid) will spawn in your world. The remaining 4 (red blotch zebra cichlid, yellow peacock cichlid, german red peacock cichlid, and blue tiger peacock cichlid) are captive-bred only variants that will not spawn in the wild. 
