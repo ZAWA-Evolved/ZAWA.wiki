@@ -17,7 +17,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Spider monkey]] (white-bellied)
 
 ### Tundra alpine
-  >  **minecraft: snowy mountains, snowy taiga mountains** // byg: alps, bluff peaks // bop:
+  >  **minecraft: mountains, snowy mountains, mountain edge, gravelly mountains, modified gravelly mountains** // byg: alps, bluff peaks // bop:
 * [[Snow leopard]]
 
 
