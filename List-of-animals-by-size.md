@@ -29,10 +29,12 @@ This is a list of animals by their size attribute.
 * [[Bald eagle]]
 
 ### Tiny
+* [[Black footed ferret]]
 
 ### Ambient
 * [[African lake cichlid]]
 * [[Butterfly]]
+* [[Honey bee]]
 * [[Scorpion]]
 * [[Tarantula]]
 * [[Praying mantis]]
