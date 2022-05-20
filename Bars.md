@@ -33,6 +33,7 @@ Bar blocks can be crafted into **bar slabs** with **3x bar block.** Bar slabs ar
 
 Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Black Dye.**
 
+![](https://i.imgur.com/8KY6c3n.png)
 
 ## Steel bars
 | **Steel bars** | **Steel door** | **Steel fence** | **Steel slab** | **Steel trapdoor** |
@@ -43,6 +44,7 @@ Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Bl
 
 Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 
+![](https://i.imgur.com/ZtQTMbW.png)
 
 ## Wire bars
 | **Wire bars** | **Wire door** | **Wire fence** | **Wire slab** | **Wire trapdoor** |
@@ -53,6 +55,7 @@ Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 
 Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an alternating pattern.
 
+![](https://i.imgur.com/BzUDCLO.png)
 
 ## Zoo bars
 | **Zoo bars** | **Zoo door** | **Zoo fence** | **Zoo slab** | **Zoo trapdoor** |
@@ -62,3 +65,4 @@ Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an
 **Zoo bars** have green, powder-coated bars that are perfect for old-fashioned zoos or themed buildings.
 
 Eight zoo bars can be crafted with **8x [Steel Bars](#steel-bars) around 1x Green Dye.**
+
