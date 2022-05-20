@@ -47,7 +47,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Bald eagle]]
 * `REDACTED`
 * `REDACTED`
-* `REDACTED`
+* [[Black footed ferret]]
 * [[Flamingo]] (American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, lesser flamingo)
 * `REDACTED`
 * `REDACTED`
