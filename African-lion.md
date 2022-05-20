@@ -1,5 +1,3 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
 The **African lion** is a [[large|List-of-animals-by-size#large]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[sub-saharan Africa|List-of-animals-by-region#africa]], lions are the only cat species that lives and hunts in large social groups. 
 
 In real life, African lions are one of two extant species: its cousin, the Asiatic lion, has an incredibly limited and threatened population, and another, the barbary lion, is extinct. 
