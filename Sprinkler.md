@@ -5,6 +5,8 @@ The sprinkler has to be manually turned on by a right click, or by redstone. Whe
 
 Three sprinklers can be crafted with **1x Tripwire Hook, 1x Dispenser, 1x Water Bucket, and 4x Iron Ingot.**
 
+![](https://i.imgur.com/04A7ojS.png)
+
 ### Rain/Mist
 This setting provides a playful spray of water for animals. It can be used to simulate rainforest weather and humidity, give dry-climate animals a way to cool off, or simply be used as a decoration on zoo grounds.
 
