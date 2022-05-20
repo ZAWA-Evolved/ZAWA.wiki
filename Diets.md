@@ -105,6 +105,6 @@ As of version 1.0.0, there is 1 animal that eats a shellfish diet.
 Animals that use the small carnivore diet are hypercarnivores, and can only eat raw meat from small prey. Feeding small carnivores is generally easier than [large carnivores](#Large-carnivore) and can easily be achieved by farming [[brown rats|brown-rat]].  
 As of version 1.0.0, there are 4 animals that eat a small carnivore diet.
 * [[Bald eagle]]
-* `REDACTED`
+* [[Black footed ferret]]
 * `REDACTED`
 * `REDACTED`
