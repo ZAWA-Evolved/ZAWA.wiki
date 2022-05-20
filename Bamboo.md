@@ -16,6 +16,8 @@ Both bamboo plants behave identically to vanilla minecraft's bamboo: they can be
 
 Four bamboo blocks can be crafted with **4x [[Bamboo]] of the same variety.**
 
+![](https://i.imgur.com/oZG1P0w.png)
+
 Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trapdoors.**
 
 
@@ -28,8 +30,11 @@ Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trap
 
 One bamboo door can be crafted with **6x [[Bamboo]] of the same variety.**
 
+![](https://i.imgur.com/Xd6FFvh.png)
+
 Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the same variety.**
 
+![](https://i.imgur.com/cKvfW3L.png)
 
 ### Bamboo fence
 | **Bamboo fence** | **Bamboo fence gate** |
@@ -40,4 +45,8 @@ Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the sa
 
 Six bamboo fences can be crafted with **6x [[Bamboo]] of the same variety.**
 
+![](https://i.imgur.com/BqIzH3E.png)
+
 One bamboo fence gate can be crafted with **1x Bamboo Fence and 2x [[Bamboo]] of the same variety.**
+
+![](https://i.imgur.com/s7qlCKa.png)
