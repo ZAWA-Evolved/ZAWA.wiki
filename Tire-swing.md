@@ -1,6 +1,8 @@
 ![](https://i.imgur.com/3sld9cA.jpg)
 (*image by fiskeorn*)
 
+**Tire swings** are enrichment blocks.
+
 The **tire swing** is now larger and more robust compared to its counterpart in ZAWA: Rebuilt, and can be placed in two different configurations.
 
 Tire swing blocks appear different based on how they are placed. When placed on the side of a block, they use their **vertical** configuration. When placed on the top of a block, such as on the ground, they use their **horizontal** configuration.
