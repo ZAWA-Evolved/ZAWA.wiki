@@ -1,4 +1,6 @@
-**Climbing vines** can be placed horizontally or vertically. They connect to nearby vines, and can be used to build complex climbing structures. Small leaves or shoots appear on placed blocks randomly.  
+**Climbing vines** are a decorative block.
+
+Climbing vibes can be placed horizontally or vertically. They connect to nearby vines, and can be used to build complex climbing structures. Small leaves or shoots appear on placed blocks randomly.  
 They can be **climbed** by climbing animals.
 
 Interacting with a climbing vine block yields 2 enrichment points for an animal.  
