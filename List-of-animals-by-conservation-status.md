@@ -21,6 +21,7 @@ It's important to remember that other countries and territories may have differe
 
 ### Endangered
 * [[African wild dog]] (*Lycaon pictus*)
+* [[Black footed ferret]] (*Mustela nigripes*)
 * [[Grevy's zebra]] (*Equus grevyi*)
 * [[Wrinkled hornbill|hornbill]] (*Rhabdotorrhinus corrugatus*)
 * [[Komodo dragon]] (*Varanus komodoensis*)
