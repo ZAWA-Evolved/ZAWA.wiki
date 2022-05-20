@@ -4,7 +4,11 @@
 
 **Thatch** is a building block.
 
+Thatch blocks have a rough, rugged and tropical dried grass texture. They make great accent blocks, roofs and walls in tropical jungle and savanna exhibits. Thatch is crafted with renewable materials, and can be used to very quickly build up zoo buildings and enclosures.
+
 Four thatch blocks can be crafted with **1x String and 4x [[Yellow Bamboo|Plants#bamboo]].**
+
+![](https://i.imgur.com/TH44FsI.png)
 
 Thatch can be crafted into **doors, fences, fence gates, slabs, stairs, and trapdoors.**
 
@@ -18,7 +22,11 @@ Thatch can be crafted into **doors, fences, fence gates, slabs, stairs, and trap
 
 One thatch door can be crafted with **3x [[Yellow Bamboo|Plants#bamboo]] and 3x Thatch.**
 
+![](https://i.imgur.com/trem1iz.png)
+
 Two thatch trapdoors can be crafted with **2x [[Yellow Bamboo|Plants#bamboo]] and 2x Thatch.**
+
+![](https://i.imgur.com/8YzH8p3.png)
 
 ### Thatch fence
 | **Thatch fence** | **Thatch fence gate** |
@@ -29,4 +37,8 @@ Two thatch trapdoors can be crafted with **2x [[Yellow Bamboo|Plants#bamboo]] an
 
 Six thatch fence can be crafted with **3x Thatch and 3x [[Yellow Bamboo|Plants#bamboo]].**
 
+![](https://i.imgur.com/88yVh1a.png)
+
 One thatch fence gate can be crafted with **1x Thatch Fence and 2x [[Yellow Bamboo|Plants#bamboo]].**
+
+![](https://i.imgur.com/U0S7hlV.png)
