@@ -1,5 +1,3 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
 The **giant panda** is a [[medium|List-of-animals-by-size#medium]] [[bear|List-of-animals-by-type#bears]]. Native to [[east Asia|List-of-animals-by-region#asia]].
 
 
