@@ -42,6 +42,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 ### Temperate forest
   > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, guiana clearing, jacaranda clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna, pointed stone forest, guiana springs, crag gardens // bop:
 * [[Butterfly]] (all variants)
+* [[Honey bee]]
 * [[Praying mantis]] (Chinese, European)
 
 ### Wet forest
@@ -68,6 +69,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 ### Dry grassland
   > **minecraft: plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, shrublands, sierra valley, flowering grove, flowering enchanted grove, prairie clearing, wooded grassland plateau, flowering meadow, wooded meadow, rose fields // bop:
 * [[Butterfly]] (all variants)
+* [[Black footed ferret]]
 * [[Giant anteater]]
 * [[Praying mantis]] (African, devil's flower)
 * [[Scorpion]] (Arizona bark, northern)
