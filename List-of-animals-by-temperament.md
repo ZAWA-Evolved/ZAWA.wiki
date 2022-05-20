@@ -13,6 +13,7 @@ This is a list of animals by **temperament.**
 ### Neutral
 * [[Koala]]
 * [[Macaw]]
+* [[Black footed ferret]]
 * [[Spider monkey]]
 * [[Hornbill]]
 * [[Giraffe]]
@@ -28,6 +29,7 @@ This is a list of animals by **temperament.**
 * [[Giant anteater]]
 * [[Giant panda]]
 * [[African wild dog]]
+* [[Honey bee]]
 * [[Praying mantis]]
 * [[Mandrill]]
 * [[Orca]]
