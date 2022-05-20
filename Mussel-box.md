@@ -10,6 +10,10 @@ Mussel boxes are almost entirely necessary to feed [[shellfish|Diets#Shellfish]]
 
 The mussel box has an insect-farming counterpart called the [[bug box]].
 
+One mussel box can be crafted with **3x Gravel, 2x Smooth Stone Slab, 2x Light Blue Concrete and 1x Water Bucket.** They are slightly more costly to craft than the [[bug box,]] but [[shellfish|Diets#Shellfish]]-eating animals are generally considered more valuable.
+
+![](https://i.imgur.com/q8v1qAq.png)
+
 ### Shellfish
 Zookeepers will need to find a starting stock of shellfish to start a mussel box farm. There are three options, which are all found in different locations and fed different items.
 
