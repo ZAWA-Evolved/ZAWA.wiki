@@ -63,6 +63,7 @@ For a list of animals by minecraft biome, please see the [[list of animals by bi
 
 ### North America
 * [[Bald eagle]] (from the Mexican border through the United States and Canada)
+* [[Black footed ferret]] (from the interior regions of North America)
 * [[Arizona bark scorpion|scorpion]] (the Sonoran Desert in the southwestern United States and northwestern Mexico)
 * [[Northern scorpion|scorpion]] (western North America)
 * [[Giant hairy scorpion|scorpion]] (throughout the Sonoran and Mohave deserts)
