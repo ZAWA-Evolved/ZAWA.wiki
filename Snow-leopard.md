@@ -1,5 +1,3 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
 The **snow leopard** is a [[medium|List-of-animals-by-size#medium]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[mountainous regions of east Asia|List-of-animals-by-region#asia]].
 
 
