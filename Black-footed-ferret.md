@@ -34,7 +34,7 @@ Black footed ferrets have 3 natural variants: Corn, Wheat, and Soybean. They do 
 <table style="table-layout:fixed;">
   <tr>
     <th width="27%">Corn</th>
-    <th width="27%">What</th>
+    <th width="27%">Wheat</th>
     <th width="27%">Soybean</th>
     <th width="19%">Baby</th>
   </tr>
