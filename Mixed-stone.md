@@ -1,3 +1,7 @@
+**Mixed stone** is a decorative building block. 
+
+Mixed stone is a manufactured block meant to resemble light, clean modern shale or another layered stone. They are crafted with "garbage" blocks, and are meant to use up undesirable stone blocks in a productive way. Zoo builders can mix it into other stone types, or use it to make modern building features like accent walls or support pillars. 
+
 | **Mixed stone** | **Mixed stone slab** | **Mixed stone stairs** | **Mixed stone wall** |
 | --- | --- | --- | --- |
 | <img src="https://media.discordapp.net/attachments/954857218187075644/972259157807869982/file_9.png" style="height:200px;width:200px;"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972259158223097856/file_11.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972259158017589318/file_10.png" style="height:200px;width:200px;"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972264617957027910/file_16.png" width="200px"> |
@@ -8,10 +12,20 @@
 
 16 mixed stone can be crafted with **6x Granite and 3x Sandstone.**
 
+![](https://i.imgur.com/qlsZdG7.png)
+
 Eight mixed mossy stone can be crafted with **8x Mixed Stone and 1x Vine.**
+
+![](https://i.imgur.com/UFDPv7w.png)
 
 6 mixed stone slabs can be crafted with **3x mixed stone** of the matching type.
 
+![](https://i.imgur.com/v0BRT50.png)
+
 4 mixed stone stairs can be crafted with **6x mixed stone** of the matching type.
 
+![](https://i.imgur.com/7nGjCM2.png)
+
 6 mixed stone walls can be crafted with **6x mixed stone** of the matching type.
+
+![](https://i.imgur.com/eFcsE4j.png)
