@@ -1,4 +1,9 @@
-**Ropes** can be placed horizontally or vertically. They connect to nearby ropes, and can be used to build complex climbing nets. Ropes are connected with metal-braced knots.
+![](https://i.imgur.com/RFeTrO3.png)
+*(image by Arzher)*
+
+**Ropes** are a decorative building block.
+
+Ropes can be placed horizontally or vertically. They connect to nearby ropes, and can be used to build complex climbing nets. Ropes are connected with metal-braced knots.
 
 They can be **climbed** by climbing animals.
 
