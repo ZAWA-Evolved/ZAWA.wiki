@@ -1,4 +1,6 @@
-**Rock hides** are decorative blocks that appear as hollowed out stone with dirt, sand, or another substrate inside.
+**Rock hides** are decorative blocks.
+
+Rock hides are small, decorative structures that spawn in the overworld. They appear as small piles of rough, water-worn stone.
 
 When broken, each block has a 10% chance to yield 1-4 [[feeder shellfish|Mussel-box]] by default, and a fortune enchanted tool increases that chance.
  - Blackstone rock hides drop **mussels.**
@@ -7,4 +9,6 @@ When broken, each block has a 10% chance to yield 1-4 [[feeder shellfish|Mussel-
 
 Rock hides can be placed in animal exhibits to create realistic hiding places, climbing structures, and nests. They can be **waterlogged**. [[Aquatic plants|Plants#Aquatic-plants]] can be placed on them.
 
-Rock hides can be crafted with **2x Stone of their type and 1x Dirt.**
+Four rock hides can be crafted with **2x Stone of their type and 1x Dirt.**
+
+![](https://i.imgur.com/cl4ltOw.png)
