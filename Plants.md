@@ -3,6 +3,8 @@
 # Aquatic Plants
 
 ## Freshwater
+![](https://i.imgur.com/0qiRQYo.png)
+*(image by Arzher)*
 
 ### Amazon sword
 An aquatic plant that spawns in **jungle** biomes.
