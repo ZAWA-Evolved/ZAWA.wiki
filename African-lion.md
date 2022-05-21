@@ -1,3 +1,5 @@
+**<p align="center"> This page is a work in progress! </p>**
+
 The **African lion** is a [[large|List-of-animals-by-size#large]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[sub-saharan Africa|List-of-animals-by-region#africa]], lions are the only cat species that lives and hunts in large social groups. 
 
 In real life, African lions are one of two extant species: its cousin, the Asiatic lion, has an incredibly limited and threatened population, and another, the barbary lion, is extinct. 
@@ -36,4 +38,40 @@ Lions like to rub up against and scratch [[scratching posts|blocks#scratching-po
 When designing shelter buildings and keeper areas, consider building a double gate. Double gates, or "airlocks," prevent animals from escaping out a single door. Remember when building shelters that lions are a social species, and make room for the whole pride to get indoors comfortably.
 
 ## Variants
-Lions have 4 natural variants: Himba, Zulu, Samburu, and Masai. Leucistic, a solid white variant, is breed-only and does not spawn naturally.
+Lions have 4 natural variants: Himba, Zulu, Samburu, and Masai. Leucistic, a solid white variant, is breed-only and does not spawn naturally. These are in-game coloe variants, not real subspecies!
+
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th></th>
+    <th width="16%">Himba</th>
+    <th width="16%">Zulu</th>
+    <th width="16%">Samburu</th>
+    <th width="16%">Masai</th>
+    <th width="10%">Baby</th>
+    <th width="26%" colspan="2">Leucistic</th>
+  </tr>
+  <tr>
+    <th scope="row">♂</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591749067309096/01_African_lion_Himba_-_male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591846337380352/03_African_lion_Zulu_-_male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591934375833650/05_African_lion_Samburu_-_male.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592028340830329/07_African_lion_Masai_-_male.png"></td>
+    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/977592256502566932/09_African_lion_-_baby.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592328724287548/10_African_lion_Leucistic_-_male.png"></td>
+    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/977592447632809984/12_African_lion_Leucistic_-_baby.png"></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591790972600331/02_African_lion_Himba_-_female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591886518837289/04_African_lion_Zulu_-_female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591976880910416/06_African_lion_Samburu_-_female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592075811962950/08_African_lion_Masai_-_female.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592387897536552/11_African_lion_Leucistic_-_female.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
