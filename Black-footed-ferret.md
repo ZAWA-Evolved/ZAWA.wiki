@@ -1,3 +1,5 @@
+**<p align="center"> This page is a work in progress! </p>**
+
 The **black footed ferret** is a [[tiny|List-of-animals-by-size#tiny]] [[mustelid|List-of-animals-by-type#rodents-and-other-small-animals]]. Native to [[interior regions of North America|List-of-animals-by-region#north-america]].
 
 
@@ -26,4 +28,23 @@ __(note: exhibit building sections contain a mix of gameplay information and bui
 
 
 ## Variants
-Black footed ferrets have 3 natural variants: Wheat, Corn, and Soybean.
+Black footed ferrets have 3 natural variants: Corn, Wheat, and Soybean. They do not have any special variants.
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="27%">Corn</th>
+    <th width="27%">What</th>
+    <th width="27%">Soybean</th>
+    <th width="19%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592838273507458/01_Black_footed_ferret_Corn.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592888798105610/02_Black_footed_ferret_Wheat.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592936021753926/03_Black_footed_ferret_Soybean.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592978552029294/04_Black_footed_ferret_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
