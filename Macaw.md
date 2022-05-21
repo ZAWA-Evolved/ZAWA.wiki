@@ -1,5 +1,8 @@
 **<p align="center"> This page is a work in progress! </p>**
 
+![](https://i.imgur.com/QbmheJJ.png)
+*(image by Arzher)*
+
 ## Spawning and taming
 Macaws are [[common|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] (scarlet, green-winged, blue and gold, chestnut-fronted), [[dry rainforest|List-of-animals-by-biome#dry rainforest]] (hyacinth, red-shouldered), [[dry forest|List-of-animals-by-biome#dry forest]] (spix, military, blue-throated) biomes. They always spawn in flocks of 1-4 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
@@ -20,8 +23,9 @@ Macaws are a [[low|Animal-breeding]] fertility species, and can be bred with **m
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-There are nine species of macaw represented in ZAWA Evolved: scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, and red-shouldered macaw. All species variants can be found in the wild.
+There are nine species of macaw represented in ZAWA Evolved: scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, and red-shouldered macaw. 
 
+ll species variants can be found in the wild.
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
