@@ -6,6 +6,8 @@ All plants generate naturally on worldgen if ZAWA:Evolved is installed. If the p
 
 Plants are a great way to decorate zoos, gardens and walkways, as well as making realistic enclosures. Some plants also have additional functionality, such as cactus spiking and even growing fruit.
 
+Most plants can be placed on either dirt/grass/podzol, or sand. Most plants can also be placed on [[mulch]]. Aquatic plants and corals can also be placed on stone, wood, gravel and log blocks.
+
 # Aquatic Plants
 
 ## Freshwater
