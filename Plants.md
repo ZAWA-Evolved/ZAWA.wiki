@@ -1,5 +1,11 @@
 > Jump to: [Aquatic plants](aquatic-plants), [Terrestrial plants](#terrestrial-plants)
 
+**Plants** are decorative blocks added by ZAWA:Evolved. 
+
+All plants generate naturally on worldgen if ZAWA:Evolved is installed. If the player is starting a new world, or is not in a biome where a desired plant spawns, they may be able to obtain one from a botanist.
+
+Plants are a great way to decorate zoos, gardens and walkways, as well as making realistic enclosures. Some plants also have additional functionality, such as cactus spiking and even growing fruit.
+
 # Aquatic Plants
 
 ## Freshwater
