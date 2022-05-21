@@ -1,6 +1,12 @@
-**Mixed stone** is a decorative building block. 
+**Mixed Stone** is a decorative building block. 
 
-Mixed stone is a manufactured block meant to resemble light, clean modern shale or another layered stone. They are crafted with "garbage" blocks, and are meant to use up undesirable stone blocks in a productive way. Zoo builders can mix it into other stone types, or use it to make modern building features like accent walls or support pillars. 
+Mixed stone is a light, modern stone block. They are crafted with "garbage" blocks, and are meant to use up undesirable stone blocks in a productive way. Zoo builders can mix it into other stone types, or use it to make modern building features like accent walls or support pillars. 
+
+Mixed stone can be crafted into every type of building block, as well as **Mossy Mixed Stone** and building variants.
+
+16 mixed stone can be crafted with **6x Granite and 3x Sandstone.**
+
+![](https://i.imgur.com/qlsZdG7.png)
 
 | **Mixed stone** | **Mixed stone slab** | **Mixed stone stairs** | **Mixed stone wall** |
 | --- | --- | --- | --- |
@@ -10,9 +16,7 @@ Mixed stone is a manufactured block meant to resemble light, clean modern shale 
 | --- | --- | --- | --- |
 | <img src="https://media.discordapp.net/attachments/954857218187075644/972259157099020328/file_6.png" style="height:200px;width:200px;"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972259157589782538/file_8.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972259157338120252/file_7.png" style="height:200px;width:200px;"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972264617587904522/file_17.png" width="200px"> |
 
-16 mixed stone can be crafted with **6x Granite and 3x Sandstone.**
 
-![](https://i.imgur.com/qlsZdG7.png)
 
 Eight mixed mossy stone can be crafted with **8x Mixed Stone and 1x Vine.**
 
