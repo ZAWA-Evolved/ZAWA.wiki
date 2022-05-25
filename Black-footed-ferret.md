@@ -29,6 +29,7 @@ __(note: exhibit building sections contain a mix of gameplay information and bui
 
 ## Variants
 Black footed ferrets have 3 natural variants: Corn, Wheat, and Soybean. They do not have any special variants.
+
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
 <table style="table-layout:fixed;">
