@@ -1,3 +1,5 @@
+**<p align="center"> This page is a work in progress! </p>**
+
 The **snow leopard** is a [[medium|List-of-animals-by-size#medium]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[mountainous regions of east Asia|List-of-animals-by-region#asia]].
 
 
@@ -27,3 +29,23 @@ __(note: exhibit building sections contain a mix of gameplay information and bui
 
 ## Variants
 Snow leopards have 3 natural variants: Makalu, Everest, and Lhotse.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="27%">Makalu</th>
+    <th width="27%">Everest</th>
+    <th width="27%">Lhotse</th>
+    <th width="19%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434059439063081/01_Snow_leopard_Makalu.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434160182034452/02_Snow_leopard_Everest.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434223260180480/03_Snow_leopard_Lhotse.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434265077403698/04_Snow_leopard_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
