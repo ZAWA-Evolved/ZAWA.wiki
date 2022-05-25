@@ -1,3 +1,5 @@
+**<p align="center"> This page is a work in progress! </p>**
+
 The **giant panda** is a [[medium|List-of-animals-by-size#medium]] [[bear|List-of-animals-by-type#bears]]. Native to [[east Asia|List-of-animals-by-region#asia]].
 
 
@@ -27,3 +29,25 @@ __(note: exhibit building sections contain a mix of gameplay information and bui
 
 ## Variants
 Giant pandas have 2 natural variants: Shang Dynasty, and Qin Dynasty. Tang Dynasty, a brown variant, is breed-only and does not spawn naturally.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="22%">Shang Dynasty</th>
+    <th width="22%">Qin Dynasty</th>
+    <th width="17%">Baby</th>
+    <th width="22%">Tang Dynasty</th>
+    <th width="17%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431516893925476/01_Giant_panda_Shang_dinasty.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431561248686080/02_Giant_panda_Qin_dinasty.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431600503193612/03_Black_pandas_-_Baby.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431657084321883/04_Giant_panda_Tang_dinasty.png"></td>
+    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431688654872618/05_Brown_panda_-_baby.png"></td>
+  </tr>
+</table>
+
+
+*Variant images by discord user Gianluca Zanna#0063*
