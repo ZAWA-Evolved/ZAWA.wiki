@@ -6,7 +6,7 @@ Animals can be put "in the mood" by hand feeding them their breeding item. They 
 
 Two animals tamed by different players can breed, each must be put "in the mood" by their own zookeeper.
 
-Whether or not a breeding is successful, dependent upon their [fertility](#fertility), there will be a cooldown time until both parent animals are able to breed again. An unsuccessful breeding leaves a default 5 minute cooldown, however a successfully bred pair will not breed again until their last baby or litter is [full grown](#growth-times).
+Whether or not a breeding is successful, dependent upon their [fertility](#fertility), there will be a cooldown time until both parent animals are able to breed again. An unsuccessful breeding leaves a default 5 minute cooldown, however a successfully bred female will not breed again until their baby or litter is [full grown](#growth-times). Males and [[ambient]] animals will always have a 5 minute cooldown.
 
 
 # Fertility
@@ -27,21 +27,22 @@ Individual fertility comes in four stats: **Prolific, good, fair, and poor,** an
 
 
 # Gestation\*
-*(Gestation is not in game yet!)*  
-All animals, excluding [[ambients|Ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
-* **Tiny:** 1 day.
-* **Small:** 1 2/3 days.
-* **Medium:** 2 1/3 days.
-* **Large:** 3 days.
-* **Giant:** 3 2/3 days.
+All animals, excluding [[ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. If an animal is pregnant, there will be an icon indicating this on their [[animal data book]] page.
+
+The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
+* **Tiny:** 1 day *(24000 ticks, 20 minutes)*
+* **Small:** 1 2/3 days *(40000 ticks, ~34 minutes)*
+* **Medium:** 2 1/3 days *(56000 ticks, ~47 minutes)*
+* **Large:** 3 days *(72000 ticks, 60 minutes)*
+* **Giant:** 3 2/3 days *(88000 ticks, ~74 minutes)*
 
 
 # Growth times\*
 Baby growth times are scaled to the species' [[size|Animal-stats#size]], and are in minecraft days.
-* **Tiny:** 3 days
-* **Small:** 5 days
-* **Medium:** 7 days
-* **Large:** 9 days
-* **Giant:** 11 days
+* **Tiny:** 2 days *(48000 ticks, 40 minutes)*
+* **Small:** 3 1/3 days *(80000 ticks, ~67 minutes)*
+* **Medium:** 4 2/3 days *(112000 ticks, ~94 minutes)*
+* **Large:** 6 days *(144000 ticks, 120 minutes)*
+* **Giant:** 7 1/3 days *(176000 ticks, ~147 minutes)*
 
 \**It is important to note that the animal must be loaded for the timers to countdown! If you are off exploring, mining, etc. far enough away that the chunk unloads, it would basically be like hitting a pause button.*
