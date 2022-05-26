@@ -19,6 +19,7 @@
 
 ### [[Blocks]]
 - [Animal feeders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-feeders)
+- [Bars](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#bars)
 - [Bug box](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bug-Box) and [Mussel Box](https://github.com/ZAWA-Evolved/ZAWA/wiki/Mussel-box)
 - [Enrichment blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#enrichment-blocks)
 - [Decorative blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#decorative-blocks)
