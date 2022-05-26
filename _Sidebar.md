@@ -11,7 +11,7 @@
 
 ### [[Plants]]
 - [Aquatic plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#aquatic-plants)
-- [Bamboo here](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
+- [Bamboo](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
 - [Eucalyptus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
 - [Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
 - [Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
