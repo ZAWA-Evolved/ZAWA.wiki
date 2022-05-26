@@ -6,13 +6,23 @@
 - [[Capture|Animal-capture]]
 - [[Care|Animal-care]]
 - [[Stats|Animal-stats]]
-- [[Taming]]
 
 ### **[[NPCs]]**
 
 ### [[Plants]]
+- [Aquatic plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#aquatic-plants)
+- [Bamboo here](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
+- [Eucalyptus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
+- [Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
+- [Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
+- [Terrestrial plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#terrestrial-plants)
 
 ### [[Blocks]]
+- [Animal feeders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-feeders)
+- [Bug box](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bug-Box) and [Mussel Box](https://github.com/ZAWA-Evolved/ZAWA/wiki/Mussel-box)
+- [Enrichment blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#enrichment-blocks)
+- [Decorative blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#decorative-blocks)
+- [Plush](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-plush)
 
 ### [[Items]]
 
