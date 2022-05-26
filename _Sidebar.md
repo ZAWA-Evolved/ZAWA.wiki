@@ -25,6 +25,15 @@
 - [Plush](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-plush)
 
 ### [[Items]]
+- [Animal data book](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
+- [Animal drops](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#animal-drops)
+- [Capture cage](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage)
+- [Capture net](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net)
+- [Food items](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#feeder-items)
+- [Handling glove](https://github.com/ZAWA-Evolved/ZAWA/wiki/Handling-glove)
+- [Net gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#slingshot-net) and slingshot net
+- [Target stick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Target-stick)
+- [Tranquilizer gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and dart
 
 ### [[Advancements]]
 
