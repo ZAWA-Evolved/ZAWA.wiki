@@ -10,31 +10,31 @@
 ### **[[NPCs]]**
 
 ### [[Plants]]
-- [Aquatic plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#aquatic-plants)
-- [Bamboo](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bamboo)
-- [Eucalyptus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Eucalyptus-tree)
-- [Prickly pear cactus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Prickly-pear-cactus)
-- [Saltwater plants and coral](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#saltwater-and-corals)
-- [Terrestrial plants](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#terrestrial-plants)
+- [[Aquatic plants|Plants#aquatic-plants]]
+- [[Bamboo]]
+- [[Eucalyptus|Eucalyptus-tree]]
+- [[Prickly pear cactus]]
+- [[Saltwater plants and coral|Plants#saltwater-and-corals]]
+- [[Terrestrial plants|Plants#terrestrial-plants]]
 
 ### [[Blocks]]
-- [Animal feeders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-feeders)
-- [Bars](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#bars)
-- [Bug box](https://github.com/ZAWA-Evolved/ZAWA/wiki/Bug-Box) and [Mussel Box](https://github.com/ZAWA-Evolved/ZAWA/wiki/Mussel-box)
-- [Enrichment blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#enrichment-blocks)
-- [Decorative blocks](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#decorative-blocks)
-- [Plush](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-plush)
+- [[Animal feeders]]
+- [[Bars]]
+- [[Bug box]] and [[Mussel Box]]
+- [[Enrichment blocks|Blocks#enrichment-blocks]]
+- [[Decorative blocks|Blocks#decorative-blocks]]
+- [[Plush|Animal-plush]]
 
 ### [[Items]]
-- [Animal data book](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-data-book)
-- [Animal drops](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#animal-drops)
-- [Capture cage](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-cage)
-- [Capture net](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#capture-net)
-- [Food items](https://github.com/ZAWA-Evolved/ZAWA/wiki/Items#feeder-items)
-- [Handling glove](https://github.com/ZAWA-Evolved/ZAWA/wiki/Handling-glove)
-- [Net gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#slingshot-net) and slingshot net
-- [Target stick](https://github.com/ZAWA-Evolved/ZAWA/wiki/Target-stick)
-- [Tranquilizer gun](https://github.com/ZAWA-Evolved/ZAWA/wiki/Animal-capture#tranquilizer-gun) and dart
+- [[Animal data book]]
+- [[Animal drops|Items#animal-drops]]
+- [[Capture cage|Animal-capture#capture-cage]]
+- [[Capture net|Animal-capture#capture-net]]
+- [[Food items|Items#feeder-items]]
+- [[Handling glove]]
+- [[Net gun and slingshot net|Animal-capture#slingshot-net]]
+- [[Target stick]]
+- [[Tranquilizer gun and dart|Animal-capture#tranquilizer-gun]]
 
 ### [[Advancements]]
 
