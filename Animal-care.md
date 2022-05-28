@@ -50,7 +50,7 @@ Items can be added to diets, and can generally be changed, through [[data packs|
 ### Diets
 **Diets are defined by animal species, and as of 1.0.0, there are 13 diets.**
 
-* `REDACTED` is a specialist diet consisting of `REDACTED`, including ZAWA's `REDACTED`.
+* [[Bamboo|Diets#Bamboo]] is a specialist diet consisting of bamboo, including ZAWA's black bamboo and yellow bamboo.
 * [[Eucalyptus|Diets#Eucalyptus]] is a specialist diet consisting exclusively of eucalyptus leaves.
 * [[Frugivore|Diets#Frugivore]] is a diet consisting of fruit, seeds and grain.
 * [[Herbivore|Diets#Herbivore]] is a generalist plant diet consisting of diverse fruit, vegetables and roughage.
