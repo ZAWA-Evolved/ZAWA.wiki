@@ -8,19 +8,19 @@ Bars come in four variants: **acrylic, steel, wire, and zoo.** All of these bloc
 * All bars and bar-related blocks can be waterlogged.
 * Like vanilla glass, bars, trapdoors, doors, blocks and slabs all allow unfiltered light through.
 
-Bars can be crafted into **bar doors** with **3x iron nugget and 3x bars.** Despite being crafted out of metal, bar doors all behave like wooden doors and can be opened with a right-click, as well as with redstone.
+All bar fences can be crafted into **bar doors** with **3x iron nugget and 3x fences.** Despite being crafted out of metal, bar doors all behave like wooden doors and can be opened with a right-click, as well as with redstone.
 
 ![](https://i.imgur.com/MgDnY8h.png)
 
-Any bars can be crafted into **trapdoors** with **2x iron nugget and 2x bars.** Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Animal-stats#aggressive]] animals.
+All bar fences can be crafted into **trapdoors** with **2x iron nugget and 2x fences.** Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Animal-stats#aggressive]] animals.
 
 ![](https://i.imgur.com/93mYMJ3.png)
 
-Any bars can be crafted into **two full blocks** with **4x bars**.
+All bar fences can be crafted into **two full blocks** with **4x fences**.
 
 ![](https://i.imgur.com/zqoQeBr.png)
 
-Bar blocks can be crafted into **bar slabs** with **3x bar block.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates.
+Bars can be crafted into **bar slabs** with **3x bars.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates.
 
 ![](https://i.imgur.com/qYrCTUF.png)
 
