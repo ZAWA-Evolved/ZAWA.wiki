@@ -4,13 +4,13 @@ Salmon are [[uncommon|Animal-stats#rarity]] spawns in [[fast fresh water|List-of
 
 As ambient, [[neutral|Animal-stats#temperament]] animals, they can be [[picked up|Animal-capture#bare-hand-capture]] without issue. They can also be picked up in a bucket.
 
-Cod cannot be tamed, but are still perfect for your exhibits anyways! As [[fast|Animal-stats#speed]] speed animals, it may take you a couple of tries. 
+Salmon cannot be tamed, but are still perfect for your exhibits anyways! As [[fast|Animal-stats#speed]] speed animals, it may take you a couple of tries. 
 ## Care
-Cod have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop [[salmon|Items#salmon]] upon death.
+Salmon have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop [[salmon|Items#salmon]] upon death.
 
 As ambient animals, they do not need specialized care. 
 
-Cod can be bred with [[termites|Items#termites]]. 
+Salmon can be bred with [[termites|Items#termites]]. 
  
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
