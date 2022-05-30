@@ -58,6 +58,9 @@ A floating, aquatic plant that spawns in **jungle and dark forest** biomes.
 
 # Terrestrial Plants
 
+![](https://i.imgur.com/U28yFM4.png)
+*(image by FrogMan)*
+
 ### Agavoid
 An arid plant that spawns in **desert and badlands** biomes.
 
