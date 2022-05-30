@@ -6,4 +6,4 @@ They can be **climbed** by climbing animals.
 Interacting with a climbing vine block yields 2 enrichment points for an animal.  
 As an exhibit building block, climbing vines are both a great landscaping option, and a good way to make naturalistic arboreal enrichment. Hanging them off of trees, logs, or exhibit ceilings helps work enrichment into an exhibit without giving up a wild look.
 
-Sixteen climbing vines can be crafted with **4x Jungle Leaves, 4x Vines and 1x Iron Nugget.**
+Sixteen climbing vines can be crafted with **4x Jungle Leaves, 5x Vines and 1x Iron Nugget.**
