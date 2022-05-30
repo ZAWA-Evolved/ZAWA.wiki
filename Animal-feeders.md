@@ -9,56 +9,122 @@ All animal feeders can be used by all animal species, but some work better than 
 
 With some exceptions, most feeders can be used for both food and water.
 
-### Food bowl
+
+
+## Food bowl
+
+| Food bowl |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980911620916150362/unknown.png" width="200px"> |
+
 **Food bowls** are small, metal "dog bowl" style feeders that are meant to be placed on the ground.
 
 Two food bowls can be crafted with **1x Bowl, 2x Iron Ingot, and 3x Black Concrete.**
 
-![](https://i.imgur.com/G4nNvTr.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Bowl + <br>Iron Ingot + <br>Black Concrete | ![](https://i.imgur.com/G4nNvTr.png) |
 
-### Metal trough
+
+
+## Metal trough
+
+| Metal trough |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863136968794/unknown.png" width="200px"> |
+
 **Metal troughs** are large, livestock-feed style blocks. They connect when placed next to each other. Connected troughs share one inventory.
 
-Four metal troughs can be crafted with **1x Bowl, 3x Iron Nugget, and 5x Iron Nugget.**
+Four metal troughs can be crafted with **1x Bowl, 3x Iron Ingot, and 5x Iron Nugget.**
 
-![](https://i.imgur.com/Ev8QHt8.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Bowl + <br>Iron Ingot + <br>Iron Nugget | ![](https://i.imgur.com/Ev8QHt8.png) |
 
-### Pedestal feeder
+
+
+## Pedestal feeder
+
+| Pedestal feeder |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863342493756/unknown.png" width="200px"> |
+
 **Pedestal feeders** are stone "bird bath" type blocks. When **fruit** is placed in them, they show a special model.
 
 One pedestal feeder can be crafted with **1x Stone, 3x Stone Pressure Plate, and 3x Stone Slab.**
 
-![](https://i.imgur.com/Ev8QHt8.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Stone + <br>Stone Pressure Plate + <br>Stone Slab | ![]() |
 
-### Stone bowl
+
+
+## Stone bowl
+
+| Stone bowl |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863594160128/unknown.png" width="200px"> |
+
 **Stone bowls** are small stone crocks that are meant to be placed on the ground.
 
 Two stone bowls can be crafted with **5x Stone and 1x Bowl.**
 
-![](https://i.imgur.com/yOpQvGD.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Stone + <br>Bowl | ![](https://i.imgur.com/yOpQvGD.png) |
 
-### Stone trough
+
+
+## Stone trough
+
+| Stone trough |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863816429608/unknown.png" width="200px"> |
+
 **Stone troughs** are rustic, brick tiled fixtures. They connect when placed next to each other. Connected troughs share one inventory.
 
 Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab and 5x Stone.**
 
-![](https://i.imgur.com/XLwY4op.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Bowl + <br>Smooth Stone Slab + <br>Stone | ![](https://i.imgur.com/XLwY4op.png) |
 
-### Wall bowl
+
+
+## Wall bowl
+
+| Wall bowl |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918864126812200/unknown.png" width="200px"> |
+
 **Wall bowls** are a sturdy, wall-mounted fixture with an attached wood perch.
 
 One wall bowl can be crafted with **1x Food Bowl, 1x Iron Ingot, 1x Log and 2x Iron Nugget.**
 
-![](https://i.imgur.com/Owtbj4z.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Food Bowl + <br>Iron Ingot + <br>Any Log + <br>Iron Nugget | ![](https://i.imgur.com/Owtbj4z.png) |
 
-### Wall forage
+
+
+## Wall forage
+
+| Wall forage |
+| --- |
+| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980928669004468294/ezgif-3-af04e1fece.gif" width="200px"> |
+
 **Wall forages** are wooden boxes with a wire fenced front. They are used to provide roughage for [[herbivores|Diets#herbivore]]. As such, they only display "grain" and "leaves" textures. Wall forages cannot be filled with water.
 
 One wall forage can be crafted with **2x [[Wire Bars|Bars#wire-bars]], 3x Wooden Slab, and 4x Stripped Log.** Because wall forages have wood variants, all of the wood used needs to be the same type.
 
-![](https://i.imgur.com/vHoDQfx.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Wire Bars + <br>Matching Wooden Slab + <br>Matching Stripped Log | ![](https://i.imgur.com/vHoDQfx.png) |
 
-### Wooden trough\*
+
+
+## Wooden trough\*
+
 **Wooden troughs** are hollowed out sideways logs. They are good for keeping a rustic, wilderness look in exhibits.
 
 \**Wooden troughs are only available in the [Essentials](https://github.com/ZAWA-Evolved/ZAWA/wiki/ZAWA%3A-Essentials-addon) addon.*
