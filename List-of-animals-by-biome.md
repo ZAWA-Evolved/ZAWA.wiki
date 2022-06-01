@@ -2,7 +2,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Alpine
 ### Dry alpine
-  > **minecraft: savanna plateau, wooded badlands plateau, badlands plateau, shattered savanna plateau, modified wooded badlands plateau, modified badlands plateau** // byg: stone forest, pointed stone forest, canyons // bop: 
+  > **minecraft: savanna plateau, wooded badlands plateau, badlands plateau, shattered savanna plateau, modified wooded badlands plateau, modified badlands plateau** // byg: stone forest, pointed stone forest, canyons
 * 
 
 ### Temperate alpine
@@ -53,7 +53,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Fresh water
 ### Fast fresh water
-  > **minecraft: river, frozen river** // byg: // bop:
+  > **minecraft: river, frozen river**
 * [[Salmon]]
 
 ### Slow fresh water
@@ -78,16 +78,16 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 # Ocean
 ### Pelagic ocean
-  > **minecraft: ocean, deep ocean, lukewarm ocean, deep lukewarm ocean** // byg: dead sea // bop:
+  > **minecraft: ocean, deep ocean, lukewarm ocean, deep lukewarm ocean** // byg: dead sea
 * [[Cod]]
 * [[Orca]]
 
 ### Polar ocean
-  > **minecraft: frozen ocean, cold ocean, deep cold ocean, deep frozen ocean** // bop:
+  > **minecraft: frozen ocean, cold ocean, deep cold ocean, deep frozen ocean**
 * 
 
 ### Tropical ocean
-  > **minecraft: warm ocean, deep warm ocean** // bop:
+  > **minecraft: warm ocean, deep warm ocean**
 * [[Marine angelfish]] (all variants)
 * [[Clownfish]]
 * [[Gramma]] (all variants)
