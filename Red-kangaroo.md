@@ -17,7 +17,7 @@ Red kangaroos are [[medium|Animal-stats#size]] animals with moderate food needs.
 
 Red kangaroos can use the [[scented ball|Items#scented ball]], [[scratching post|Items#scratching post]], [[hanging browse|Items#hanging browse]], [[sprinkler|Items#sprinkler, [[salt lick|Items#salt lick]], and [[apple ice treat|Items#apple ice treat]] enrichment items.
 
-Red kangaroos are a [[high|Animal-breeding]] fertility species, and can be bred with a **hay bale**. As medium-sized animals they have a gestation time of (unimplemented) ticks, and give birth to 1 joey that will take 7 minecraft days to reach adulthood. 
+Red kangaroos are a [[high|Animal-breeding]] fertility species, and can be bred with a **hay bale**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1 joey that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
