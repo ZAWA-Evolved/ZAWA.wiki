@@ -15,7 +15,7 @@ Kakapos are [[small|Animal-stats#size]] animals with modest food needs. They eat
 
 Kakapos can use the [[scented ball|Items#scented ball]], [[hanging browse|Items#hanging browse]], and [[apple ice treat|Items#apple ice treat]] enrichment items. 
 
-Kakapos are a [[low|Animal-breeding]] fertility species, and can be bred with **sweet berries**. As small-sized animals, they have a gestation time of (unimplemented) ticks, and produce 1-2 chicks that will take 5 minecraft days to reach adulthood.
+Kakapos are a [[low|Animal-breeding]] fertility species, and can be bred with **sweet berries**. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and lay 1-2 eggs. Their chicks will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
