@@ -19,7 +19,7 @@ Giant pandas are [[medium|animal-stats#Size]] animals with moderate food needs. 
 
 Giant pandas can use [[boomer ball|Items#Boomer-ball]], [[scented ball|Items#Scented-ball]], [[scratching post|Blocks#Scratching-post]], [[puzzle feeder|Blocks#puzzle-feeder]] and [[apple ice treat|Items#ice-treat]] enrichment items.
 
-Giant pandas are a [[low|Animal-breeding]] fertility species, and can be bred with **yellow bamboo**. As medium animals they have a gestation time of 56000 ticks, and give birth to 1-2 cubs that will take 4 2/3 minecraft days to reach adulthood.
+Giant pandas are a [[low|Animal-breeding]] fertility species, and can be bred with **yellow bamboo**. As medium animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1-2 cubs that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
 __(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)__
