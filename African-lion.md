@@ -20,7 +20,7 @@ Lions are [[large|animal-stats#Size]] animals with high food needs. They eat a [
 
 African lions can use [[boomer ball|Items#Boomer-ball]], [[scented ball|Items#Scented-ball]], [[scratching post|Blocks#Scratching-post]], [[heat rock|Blocks#Heat-rock]] and [[beef ice treat|Items#ice-treat]] enrichment items.
 
-Lions are a [[high|Animal-breeding]] fertility species, and can be bred with **large meat**. As large animals they have a gestation time of x ticks, and give birth to 2-4 cubs.
+Lions are a [[high|Animal-breeding]] fertility species, and can be bred with **large meat**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and give birth to 2-4 cubs that will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
