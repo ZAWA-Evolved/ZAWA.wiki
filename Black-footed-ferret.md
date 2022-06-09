@@ -20,7 +20,7 @@ Black footed ferrets are [[tiny|animal-stats#Size]] animals with pint-sized food
 
 Black footed ferrets can use [[scented ball|Items#Scented-ball]], [[puzzle feeder|Blocks#puzzle-feeder]], and [[beef ice treat|Items#ice-treat]] enrichment items.
 
-Black footed ferrets are a [[medium|Animal-breeding]] fertility species, and can be bred with **raw rabbit**. As tiny animals they have a gestation time of x ticks, and give birth to 1-3 cubs.
+Black footed ferrets are a [[medium|Animal-breeding]] fertility species, and can be bred with **raw rabbit**. As tiny-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 24000 ticks, and give birth to 1-3 cubs that will take 2 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Exhibit building
