@@ -15,7 +15,7 @@ Giraffes are [[giant|Animal-stats#size]] animals with massive food needs. They e
 
 Giraffes can use the [[scratching post|Items#scratching post]], [[hanging browse|Items#hanging browse]], [[sprinkler|Items#sprinkler]], [[salt lick|Items#salt lick]], and [[apple ice treat|Items#apple ice treat]] enrichment items. 
 
-Giraffes are a [[high|Animal-breeding]] fertility species, and can be bred with **acacia leaves**. As giant animals they have a gestation time of (unimplemented) ticks, and birth 1 calf that will take 11 minecraft days to reach adulthood.
+Giraffes are a [[high|Animal-breeding]] fertility species, and can be bred with **acacia leaves**. As giant-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 88000 ticks, and give birth to 1 calf that will take 7 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
