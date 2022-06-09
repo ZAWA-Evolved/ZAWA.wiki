@@ -20,7 +20,7 @@ Snow leopards are [[medium|animal-stats#Size]] animals with moderate food needs.
 
 Snow leopards can use [[boomer ball|Items#Boomer-ball]], [[scented ball|Items#Scented-ball]], [[scratching post|Blocks#Scratching-post]], [[sprinkler|Blocks#sprinkler]] and [[beef ice treat|Items#ice-treat]] enrichment items.
 
-Snow leopards are a [[low|Animal-breeding]] fertility species, and can be bred with **raw mutton**. As medium animals they have a gestation time of x ticks, and give birth to 2-4 cubs.
+Snow leopards are a [[low|Animal-breeding]] fertility species, and can be bred with **raw mutton**. As medium-sized animals have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 2-4 cubs that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Exhibit building
