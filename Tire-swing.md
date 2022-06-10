@@ -11,4 +11,6 @@ Tire swings are great additions to play structures, climbing structures, or semi
 
 One tire swing can be crafted with **1x [[Rope]] and 4x Black Concrete.**
 
-![](https://i.imgur.com/oFRF6UU.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Rope +<br>Black Concrete | ![](https://i.imgur.com/oFRF6UU.png) |
