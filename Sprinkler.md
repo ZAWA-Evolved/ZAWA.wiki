@@ -3,9 +3,11 @@ The **sprinkler** is a block with a few different spray settings! These settings
 Sprinklers can either be placed on the ground, or upside down on a ceiling block.  
 The sprinkler has to be manually turned on by a right click, or by redstone. When powered on, it sprays **rain or snow particles** or **adds a light fog** within a 10-block radius. While turned on, it provides eligible animals with 2 enrichment points for every 500 ticks they are in its radius.
 
-Three sprinklers can be crafted with **1x Tripwire Hook, 1x Dispenser, 1x Water Bucket, and 4x Iron Ingot.**
+Four sprinklers can be crafted with **1x Water Bucket, and 3x Iron Nuggets.**
 
-![](https://i.imgur.com/04A7ojS.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Water Bucket +<br>Iron Nugget | ![](https://i.imgur.com/04A7ojS.png) |
 
 ### Rain/Mist
 This setting provides a playful spray of water for animals. It can be used to simulate rainforest weather and humidity, give dry-climate animals a way to cool off, or simply be used as a decoration on zoo grounds.
