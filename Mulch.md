@@ -10,4 +10,6 @@ Since mulch does not grow grass, it's a solid alternative to dirt for building e
 
 16 mulch can be crafted with **5x Dirt and 4x planks of matching wood type.**
 
-![](https://i.imgur.com/pzFPcv0.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Dirt +<br>Matching Wood Planks | ![](https://i.imgur.com/pzFPcv0.png) |
