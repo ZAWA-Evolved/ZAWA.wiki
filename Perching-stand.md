@@ -4,4 +4,6 @@
 
 One perching stand can be crafted with **1x [[Rope]], 1x Fence, 2x Wooden Slab, and 3x Wood Planks.** Any wood type can be used.
 
-![](https://i.imgur.com/8ANpLFj.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Rope +<br>Any Wood Fence +<br>Any Wood Slab +<br>Any Wood Planks | ![](https://i.imgur.com/8ANpLFj.png) |
