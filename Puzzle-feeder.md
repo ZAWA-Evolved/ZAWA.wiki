@@ -4,4 +4,6 @@ Puzzle feeders work well with [[rope]] and chain, to be mounted from ceilings or
 
 A puzzle feeder can be crafted with **5x Logs, 2x Spruce Slab, 1x [[Rope]], and 1x Dispenser.**
 
-![](https://i.imgur.com/UTZSWh8.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Any Log +<br>Spruce Slab +<br>Rope +<br>Dispenser | ![](https://i.imgur.com/UTZSWh8.png) |
