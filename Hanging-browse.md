@@ -6,8 +6,12 @@ Hanging browses work well with [[rope]] and chain, to be mounted from ceilings o
 
 A **hay hanging browse** can be crafted with **4x [[Yellow bamboo|Plants#bamboo]], 1x [[Rope]], and 1x Hay Bale.**
 
-![](https://i.imgur.com/jyjWli9.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Yellow Bamboo +<br>Rope +<br>Hay Bale | ![](https://i.imgur.com/jyjWli9.png) |
 
 A **leaf hanging browse** can be crafted with **4x [[Yellow bamboo|Plants#bamboo]], 1x [[Rope]], and 1x Jungle Leaves.**
 
-![](https://i.imgur.com/Lpd7kXM.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Yellow Bamboo +<br>Rope +<br>Jungle Leaves | ![](https://i.imgur.com/Lpd7kXM.png) |
