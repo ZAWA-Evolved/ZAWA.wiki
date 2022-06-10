@@ -4,7 +4,9 @@ With wood paneling on each side, waste bins can be crafted in all possible wood 
 
 Two waste bins can be crafted with **1x Iron Nugget, 1x Wood Planks, 3x Wood Slab and 4x Concrete.**
 
-![](https://i.imgur.com/rSleLoV.png) 
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Iron Nugget +<br>Matching Wood Planks +<br>Matching Wood Slab +<br>Matching Concrete | ![](https://i.imgur.com/rSleLoV.png)  |
 
 Different wood types use different concrete. Birch and Warped wood use **white concrete,** Oak and Jungle wood use **light gray concrete,** and Acacia, Crimson and Dark Oak wood use **gray concrete.**
 
