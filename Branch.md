@@ -10,4 +10,6 @@ As an exhibit building block, branches are extremely versatile. [[Birds|List-of-
 
 Sixteen branches can be crafted with **4x Stripped Oak Log and 1x Iron Ingot.**
 
-![](https://i.imgur.com/FrwAyaE.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Stripped Oak Log +<br>Iron Ingot | ![](https://i.imgur.com/FrwAyaE.png) |
