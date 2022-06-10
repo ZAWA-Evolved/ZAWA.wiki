@@ -6,4 +6,6 @@ Salt licks, once placed, are a destructible block similar to vanilla cake, with 
 
 Two salt licks can be crafted with **2x White Concrete Powder and 1x Stick.**
 
-![](https://i.imgur.com/xLHZwQb.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| White Concrete Powder +<br>Stick | ![](https://i.imgur.com/xLHZwQb.png) |
