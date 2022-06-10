@@ -15,7 +15,9 @@ When placed vertically, rope can be used to mount enrichment blocks such as the 
 
 Sixteen ropes can be crafted with **8x String and 1x Iron Nugget.**
 
-![](https://i.imgur.com/cDY1IVz.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| String +<br>Iron Nugget | ![](https://i.imgur.com/cDY1IVz.png) |
 
 Rope is a required crafting ingredient for several other items, such as the [[tire swing]], [[hanging browse]], and [[puzzle feeder]].
 
