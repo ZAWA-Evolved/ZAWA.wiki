@@ -14,6 +14,8 @@ Rotting logs can be placed in animal exhibits to create realistic hiding places,
 
 Rotting logs can be crafted with **2x Logs of their type and 1x Dirt.**
 
-![](https://i.imgur.com/HovYGNk.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Matching Log +<br>Dirt | ![](https://i.imgur.com/HovYGNk.png) |
 
 *\*Natural generation is not implemented in current versions, you must craft them to obtain them.*
