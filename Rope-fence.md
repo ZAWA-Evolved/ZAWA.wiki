@@ -4,8 +4,12 @@ Rope fences are made of a cargo rope mesh strung between wooden posts. They are 
 
 Six rope fences can be crafted with **3x [[Rope]] and 3x Stick.**
 
-![](https://i.imgur.com/ATvADeE.png)
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Fence | Rope +<br>Stick | ![](https://i.imgur.com/ATvADeE.png) |
 
 One rope fence gate can be crafted with **1x [[Rope]] and 2x Stick.**
 
-![](https://i.imgur.com/xPdtRKs.png)
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Gate | Rope +<br>Stick | ![](https://i.imgur.com/xPdtRKs.png) |
