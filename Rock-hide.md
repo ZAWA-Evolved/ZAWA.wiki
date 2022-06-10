@@ -11,4 +11,6 @@ Rock hides can be placed in animal exhibits to create realistic hiding places, c
 
 Four rock hides can be crafted with **2x Stone of their type and 1x Dirt.**
 
-![](https://i.imgur.com/cl4ltOw.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Matching Stone +<br>Dirt | ![](https://i.imgur.com/cl4ltOw.png) |
