@@ -6,4 +6,6 @@ They can be stacked up to make parts of climbable structures, paired with fences
 
 Scratching posts are crafted with **3x Wood and 6x String.** This recipe yields **8 scratching post blocks.**
 
-![](https://i.imgur.com/gPb7iCT.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Any Log +<br>String | ![](https://i.imgur.com/gPb7iCT.png) |
