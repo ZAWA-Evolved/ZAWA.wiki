@@ -12,7 +12,9 @@ The bug box has a shellfish-farming counterpart called the [[mussel box]].
 
 Bug boxes can be crafted with **6x Spruce Planks, 1x Carrot, 1x Iron Nugget and 1x [[Mulch|Mulch]] Any type of mulch can be used, but the planks have to be spruce.
 
-![](https://i.imgur.com/aTFrMHb.png)
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Spruce Planks +<br>Carrot +<br>Iron Nugget +<br>Any Mulch | ![](https://i.imgur.com/aTFrMHb.png) |
 
 ### Insects
 Zookeepers will need to find a starting stock of insects to start a bug box farm. There are three options, which are all found in different locations and fed different items.
