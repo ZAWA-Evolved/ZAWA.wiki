@@ -1,3 +1,5 @@
+**<p align="center">While this block has been revealed and is in-game, it doesn't have any functionality yet (though does still work as enrichment). Hang tight, it's coming!<p align="center">**
+
 The **sprinkler** is a block with a few different spray settings! These settings can be cycled through by sneak right clicking a placed sprinkler.
 
 Sprinklers can either be placed on the ground, or upside down on a ceiling block.  
