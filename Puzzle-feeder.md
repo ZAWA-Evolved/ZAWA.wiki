@@ -1,3 +1,5 @@
+**<p align="center">While this block has been revealed and is in-game, it doesn't have an inventory yet. Hang tight, it's coming!<p align="center">**
+
 The **puzzle feeder** has a GUI with 9 inventory slots. [[Food items|Diets]] can be placed inside. When the feeder has edible items in it, animals will interact with it and attempt to dislodge them. When used by an animal, the puzzle feeder has a random chance to drop one item from any of the slots, and yield 5 enrichment points to the animal. Animals can then eat the item off of the ground for its [[food points|Animal-care#hunger]].
 
 Puzzle feeders work well with [[rope]] and chain, to be mounted from ceilings or ceiling beams of enclosures.
