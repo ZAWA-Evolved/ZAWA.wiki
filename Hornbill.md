@@ -27,9 +27,9 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
 
 <table style="table-layout:fixed;">
   <tr>
-    <th colspan="2" width="25%">Coat</th>
-    <th colspan="2" width="50%%">Carried coats</th>
-    <th colspan="2" width="25%">Notes</th>
+    <th colspan="2" width="33%">Indian hornbill</th>
+    <th colspan="2" width="33%%">Yellow-billed hornbill</th>
+    <th colspan="2" width="33%">Red-billed hornbill</th>
   </tr>
   <tr>
     <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939171025125456/01_Great_indian_hornbill_-_adult.png"></td>
