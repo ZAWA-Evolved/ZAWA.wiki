@@ -3,4 +3,4 @@ If you want to create an addon for ZAWA, you have come to the right place! Creat
 
 ## List of Addons
 - [[Essentials|ZAWA:-Essentials-addon]] by fisk
-- [[Lil' Critters|Lil-Critters-addon]] by Mnesikos
+- [Lil' Critters],(https://github.com/Mnesikos/LilCritters/wiki) by [[Mnesikos|Credits#Mnesikos]], focuses on adding [[small animal|List-of-animals-by-type#rodents-and-other-small-animals]] species that fit ZAWA: Evolved's style.
