@@ -2,7 +2,7 @@ This is a list of animals by general, non-scientific type. This list may be usef
 
 Some animals may appear on multiple lists. 
 
-Animals from officially supported ZAWA addons are listed. Animals from Lil' Critters are marked with a cross (†), and animals from ZAWA: Essentials (unreleased) are marked with an asterisk (*). While both of these addons are currently not available in 1.16.5, their creators hope to port them from 1.12.2 to 1.16.5 sometime soon!
+Animals from officially supported ZAWA addons are also listed. Animals from Lil' Critters are marked with a cross (†), and animals from ZAWA: Essentials will be marked with an asterisk (*) once released.
 
 ### Bears
 Short-tailed, big pawed caniform carnivores.
@@ -12,6 +12,8 @@ Short-tailed, big pawed caniform carnivores.
 ### Birds
 Feathered bipeds.
 * [[Bald eagle]]
+* [Banded penguin](https://github.com/Mnesikos/LilCritters/wiki/Banded-penguin)†
+* [[Emperor penguin]]
 * [[Flamingo]]
 * [[Hornbill]]
 * [[Kakapo]]
@@ -31,11 +33,12 @@ Big, fat, hairless hippos that live in the ocean.
 
 ### Deer and cervid animals
 Large herbivores with branching horns.
-* [[Tufted deer†|Lil-Critters-addon#Tufted-deer]]
+* [Tufted deer](https://github.com/Mnesikos/LilCritters/wiki/Tufted-deer)†
 
 ### Feline and catlike animals
 Cat and cat-adjacent critters.
 * [[African lion]]
+* [Rusty spotted cat](https://github.com/Mnesikos/LilCritters/wiki/Rusty-spotted-cat)†
 * [[Snow leopard]]
 
 ### Fish
@@ -53,6 +56,8 @@ Friends with fins.
 Cute or creepy? It depends on who you ask!
 * [[Butterfly]]
 * [[Honey bee]]
+* [Land snail](https://github.com/Mnesikos/LilCritters/wiki/Land-snail)†
+* [Mystery snail](https://github.com/Mnesikos/LilCritters/wiki/Mystery-snail)†
 * [[Praying mantis]]
 * [[Scorpion]] 
 * [[Tarantula]]
@@ -60,7 +65,7 @@ Cute or creepy? It depends on who you ask!
 ### Marsupials
 Pals with pouches.
 * [[Koala]]
-* [[Opossum†|Lil-Critters-addon#Opossum]]
+* [Opossum](https://github.com/Mnesikos/LilCritters/wiki/Opossum)†
 * [[Red kangaroo]]
 
 ### Megafauna
@@ -85,23 +90,33 @@ Things with thumbs.
 
 ### Reptiles
 Stuff with scales.
+* [Box turtle](https://github.com/Mnesikos/LilCritters/wiki/Box-turtle)†
+* [Dwarf crocodile](https://github.com/Mnesikos/LilCritters/wiki/Dwarf-crocodile)†
 * [[Indian gharial]]
+* [Tree monitor](https://github.com/Mnesikos/LilCritters/wiki/Tree-monitor)†
 
-### Rodents and other small animals
+### Rodents and other small mammals
 Is it small, furry, and smaller than a bread box?
-* [[Asian small clawed otter†|Lil-Critters-addon#]]
 * [[Black footed ferret]]
 * [[Brown rat]]
-* [[Opossum†|Lil-Critters-addon#Opossum]]
-* [[Raccoon†|Lil-Critters-addon#Raccoon]]
-* [[Skunk†|Lil-Critters-addon#Skunk]]
-* [[Squirrel†|Lil-Critters-addon#Squirrel]]
+* [Capybara](https://github.com/Mnesikos/LilCritters/wiki/Capybara)†
+* [Chipmunk](https://github.com/Mnesikos/LilCritters/wiki/Chipmunk)†
+* [Guinea pig](https://github.com/Mnesikos/LilCritters/wiki/Guinea-pig)†
+* [Opossum](https://github.com/Mnesikos/LilCritters/wiki/Opossum)†
+* [Raccoon](https://github.com/Mnesikos/LilCritters/wiki/Raccoon)†
+* [Rusty spotted cat](https://github.com/Mnesikos/LilCritters/wiki/Rusty-spotted-cat)†
+* [Skunk](https://github.com/Mnesikos/LilCritters/wiki/Skunk)†
+* [Small clawed otter](https://github.com/Mnesikos/LilCritters/wiki/Small-clawed-otter)†
+* [Tree squirrel](https://github.com/Mnesikos/LilCritters/wiki/Tree-squirrel)†
 
 ### Ungulates and hoofstock
 Homies with hooves.
 * [[Grevy's zebra]]
 * [[Giraffe]]
+* [Tufted deer](https://github.com/Mnesikos/LilCritters/wiki/Tufted-deer)†
 
 ### Waterbirds
 Birds, but wetter.
+* [Banded penguin](https://github.com/Mnesikos/LilCritters/wiki/Banded-penguin)†
+* [[Emperor penguin]]
 * [[Flamingo]]
