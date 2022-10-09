@@ -8,7 +8,7 @@ As ambient, [[timid|Animal-stats#temperament]] animals, they can be [[picked up|
 
 Corydoras cannot be tamed, but are still perfect for your exhibits anyways! As [[medium|Animal-stats#speed]] speed animals, it may take you a couple of tries. 
 ## Care
-Corydoras have 1 hearts (2 points) of health, can deal 0 hearts of damage, and drop [[raw corydoras|Items#raw corydoras]] upon death.
+Corydoras have 1 hearts (2 points) of health, can deal 0 hearts of damage, and drop [[raw corydoras|Items#corydoras]] upon death.
 
 As ambient animals, they do not need specialized care. 
 
