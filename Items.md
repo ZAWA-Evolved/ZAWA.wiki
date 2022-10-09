@@ -17,8 +17,10 @@
 ### [[Zoo cart]]
 
 ## Animal drops
-### Brown rat
-### Butterfly
+### [[African lake cichlid]]
+### [[Brown rat]]
+### [[Betta]]
+### [[Butterfly]]
 - Monarch butterfly
 - Green hairstreak butterfly
 - Red admiral butterfly
@@ -30,16 +32,22 @@
 - Zebra swallowtail butterfly
 - Tawny emperor butterfly
 - White checkered butterfly
+### [[Clownfish]]
+### [[Corydoras]]
+### [[Dottyback]]
+### [[Gramma]]
+### [[Honey bee]]
 ### Large meat
+### [[Marine angelfish]]
 ### Medium meat
-### Praying mantis
+### [[Praying mantis]]
 - African praying mantis
 - Chinese praying mantis
 - Devils flower praying mantis
 - European praying mantis
 - Ghost praying mantis
 - Orchid praying mantis
-### Scorpion
+### [[Scorpion]]
 - Arizona bark scorpion
 - Asian forest scorpion
 - Emperor scorpion
@@ -48,7 +56,7 @@
 - Giant hairy desert scorpion
 - Red claw scorpion
 ### Small meat
-### Tarantula
+### [[Tarantula]]
 - Antilles pinktoe tarantula
 - Brazilian black tarantula
 - Chilean rosehair tarantula
