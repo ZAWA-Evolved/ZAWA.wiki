@@ -1,6 +1,6 @@
-### **[Home](Home)**
+### **[[Home]]**
 
-# **[Animals](Animals-listed-by-attributes)**
+# **[[Animals|Animals-listed-by-attributes]]**
 - [[Behavior]]
 - [[Breeding|Animal-breeding]]
 - [[Capture|Animal-capture]]
