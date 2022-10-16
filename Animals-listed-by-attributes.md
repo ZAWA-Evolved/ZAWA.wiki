@@ -6,10 +6,10 @@ This wiki has several pages listing all available entities in the mod.
 
 More specific lists of animals **by attribute** are linked below.
 
-* [[List of animals by biome|List-of-animals-by-biome]]
-* [[List of animals by conservation status|List-of-animals-by-conservation-status]]
+* [[List of animals by biome]]
+* [[List of animals by conservation status]]
 * [[List of animals by diet|diets]]
-* [[List of animals by region|List-of-animals-by-region]]
-* [[List of animals by size|List-of-animals-by-size]]
-* [[List of animals by temperament|List-of-animals-by-temperament]]
-* [[List of animals by type|List-of-animals-by-type]]
+* [[List of animals by region]]
+* [[List of animals by size]]
+* [[List of animals by temperament]]
+* [[List of animals by type]]
