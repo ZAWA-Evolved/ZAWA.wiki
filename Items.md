@@ -69,10 +69,9 @@
 
 ## Enrichment entities
 See: [[Enrichment|Animal-care#Enrichment]]
+### Apple [[ice treat]]
+### Beef [[ice treat]]
 ### [[Boomer ball]]
-### [[Ice treat]]
-- Apple ice treat
-- Beef ice treat
 ### [[Scented ball]]
 
 ## Feeder items
