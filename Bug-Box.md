@@ -10,7 +10,7 @@ Bug boxes are almost entirely necessary to feed [[insectivore|Diets#Insectivore]
 
 The bug box has a shellfish-farming counterpart called the [[mussel box]].
 
-Bug boxes can be crafted with **6x Spruce Planks, 1x Carrot, 1x Iron Nugget and 1x [[Mulch|Mulch]] Any type of mulch can be used, but the planks have to be spruce.
+Bug boxes can be crafted with 6x Spruce Planks, 1x Carrot, 1x Iron Nugget and 1x [[Mulch|Mulch]]. Any type of mulch can be used, but the planks have to be spruce.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
@@ -22,6 +22,7 @@ Zookeepers will need to find a starting stock of insects to start a bug box farm
 - **Earthworms** can be found by breaking birch, spruce, and dark oak [[rotting logs|Rotting-log]]. They can be fed most organic items, such as **apples, carrots, potatoes, beetroot, wheat, and wheat seeds.**  
 - **Mealworms** can be found by breaking oak and dark oak [[rotting logs|Rotting-log]]. They need to be fed **carrots or potatoes.**  
 - **Termites** can be found by breaking acacia and jungle [[rotting logs|Rotting-log]]. They need to be fed **sticks.**
+- **Leafcutter ants** can be found by breaking birch [[rotting logs|Rotting-log]]. They need to be fed **leaves** of any kind.
 
 ### Farming
 Once a starting insect is found, the player can place insects in the first slot and their appropriate feed items in the second slot of the bug box. One insect item is enough for up to eight "breeding attempts," as long as eight feed items are provided.
