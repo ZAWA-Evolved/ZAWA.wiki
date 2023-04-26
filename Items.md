@@ -78,6 +78,7 @@ See: [[Enrichment|Animal-care#Enrichment]]
 *See: [[Rotting log]], [[Rock hide]], [[Bug box]], and [[Mussel box]]*
 ### Clam
 ### Earthworm
+### Leafcutter ant
 ### Mealworms
 ### Mussels
 ### Shrimp
