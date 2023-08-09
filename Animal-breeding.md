@@ -27,7 +27,7 @@ Individual fertility comes in four stats: **Prolific, good, fair, and poor,** an
 
 
 # Gestation\*
-All animals, excluding [[ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. If an animal is pregnant, there will be an icon indicating this on their [[animal data book]] page.
+All live-bearing animals, excluding [[ambient]] which breed instantly, have a waiting period between a successful breeding and a birth called gestation. If an animal is pregnant, there will be an icon indicating this on their [[animal data book]] page.
 
 The length of an animal's gestation time is defined by its [[size|Animal-stats#size]].
 * **Tiny:** 1 day *(24000 ticks, 20 minutes)*
@@ -35,6 +35,10 @@ The length of an animal's gestation time is defined by its [[size|Animal-stats#s
 * **Medium:** 2 1/3 days *(56000 ticks, ~47 minutes)*
 * **Large:** 3 days *(72000 ticks, 60 minutes)*
 * **Giant:** 3 2/3 days *(88000 ticks, ~74 minutes)*
+
+
+# Egg laying
+All oviparous animals, excluding [[ambient]], will drop [[fertilized egg|incubator]] items a few seconds after a successful breeding. These animals have the same breeding cooldown as their live-bearing counterparts.
 
 
 # Growth times\*
