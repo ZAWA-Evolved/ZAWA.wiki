@@ -22,8 +22,9 @@
 - [[Bars]]
 - [[Bug box]] and [[Mussel Box]]
 - [[Capture cage|Animal-capture#capture-cage]]
-- [[Enrichment blocks|Blocks#enrichment-blocks]]
 - [[Decorative blocks|Blocks#decorative-blocks]]
+- [[Enrichment blocks|Blocks#enrichment-blocks]]
+- [[Incubator]]
 - [[Plush|Animal-plush]]
 
 ### [[Items]]
