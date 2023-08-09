@@ -54,6 +54,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Fresh water
 ### Fast fresh water
   > **minecraft: river, frozen river**
+* [[Indian gharial]]
 * [[Salmon]]
 
 ### Slow fresh water
@@ -100,20 +101,27 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Hornbill]] (Palawan, rhinoceros)
 * [[Praying mantis]] (orchid)
 * [[Scorpion]] (Asian forest, emperor, red claw)
+* [[Sloth]] (brown-throated, Linnaeus two-toed)
 * [[Spider monkey]] (black-headed, red-faced)
 * [[Sumatran orangutan]]
+* [[Tree frog]] (all variants)
 
 ### Dry rainforest
   > **minecraft: plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, flowering grove, flowering enchanted grove, wooded grassland plateau, flowering meadow, wooded meadow, rose fields, crag gardens, guiana clearing, jacaranda clearing, guiana springs // bop: golden prairie,  grassland clover patch,  lavender field,  shrubland hills,  tropic beach,  fungal field,  fungal jungle,  rainforest floodplain,  tropics
+* [[Asian elephant]]
 * [[Macaw]] (hyacinth, red-shouldered)
 * [[Praying mantis]] (ghost)
 * [[Tarantula]] (Antilles pinktoe, Mexican red knee)
 
 ### Wet rainforest
   > **minecraft: jungle, jungle hills, modified jungle, swamp, swamp hills** // byg: guiana shield, tropical fungal forest, tropical rainforest, fungal patch, jacaranda forest hills, tropical fungal rainforest hills, tropical rainforest hills, bayou, cold swamplands, cypress swamplands, glowshroom bayou, mangrove marshes, vibrant swamplands, coral mangroves, bog, marshlands // bop: rainforest,  rainforest cliffs, bayou mangrove,  bayou,  deep bayou,  dense marsh,  highland moor,  marsh,  rainforest floodplain,  shroomy wetland,  wetland,  wetland forest
+* [[Betta]] (all variants)
 * [[Corydoras]] (all variants)
 * [[Hornbill]] (wreathed, wrinkled)
+* [[Leafcutter ant]]
 * [[Macaw]] (blue and gold, chestnut fronted, green-winged, scarlet)
+* [[Plecostomus]] (all variants)
+* [[Sloth]] (Hoffman's two-toed, pygmy three-toed, pale-throated)
 * [[Spider monkey]] (brown)
 * [[Tarantula]] (cobalt blue, goliath birdeater)
 
