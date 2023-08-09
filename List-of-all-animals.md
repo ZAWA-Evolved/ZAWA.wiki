@@ -34,7 +34,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Red kangaroo]]
 * [[Kakapo]]
 * [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-shouldered macaw)
-* [[Tree frog]] (red=eyed tree frog, Panamanian golden tree frog, Cuban tree frog, clown tree frog, Gray's tree frog, White's tree frog, Vietnamese mossy tree frog, splendid leaf tree frog, glass tree frog, magnificent tree frog, pacific tree frog, rufous foam nest tree frog, Amazon milk tree frog)
+* [[Tree frog]] (red-eyed tree frog, Panamanian golden tree frog, Cuban tree frog, clown tree frog, Gray's tree frog, White's tree frog, Vietnamese mossy tree frog, splendid leaf tree frog, glass tree frog, magnificent tree frog, pacific tree frog, rufous foam nest tree frog, Amazon milk tree frog)
 * [[Sloth]] (pygmy three-toed sloth, brown-throated sloth, maned three-toed sloth, pale-throated sloth, Hoffman's two-toed sloth, Linnaeus two-toed sloth)
 * `REDACTED`
 * `REDACTED`
