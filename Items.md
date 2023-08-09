@@ -15,6 +15,7 @@
 ### [[Toxin sac]]
 ### [[Venom bottle]]
 ### [[Zoo cart]]
+### [[Zookeeper uniform]]
 
 ## Animal drops
 ### [[African lake cichlid]]
