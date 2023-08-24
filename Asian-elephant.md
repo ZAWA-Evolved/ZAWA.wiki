@@ -20,7 +20,7 @@ Asian elephants have 50 hearts (100 points) of health, can deal 7 hearts (14 poi
 
 Elephants are [[giant|animal-stats#Size]] animals with massive food needs. They eat a [[herbivore|Diets#herbivore]] diet, consisting of fibrous plant roughage.
 
-Elephants can use the [[boomer ball|Items#boomer-ball]], [[scented ball|Items#scented-ball], [[hanging browse|Items#hanging-browse)], [[sprinkler|Items#sprinkler)], [[puzzle feeder|Items#puzzle-feeder)], [[salt lick|Items#salt-lick)], and [[apple ice treat|Items#apple-ice-treat)] enrichment items.
+Elephants can use the [[boomer ball|Items#boomer-ball]], [[scented ball|Items#scented-ball]], [[hanging browse|Blocks#hanging-browse]], [[sprinkler|Blocks#sprinkler]], [[puzzle feeder|Blocks#puzzle-feeder]], [[salt lick|Blocks#salt-lick]], and [[apple ice treat|Items#apple-ice-treat]] enrichment items.
 
 Asian elephants are a [[low|Animal-breeding]] fertility species, and can be bred with **jungle leaves**. As giant-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 88000 ticks, and give birth to 1 calf that will take 7 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
