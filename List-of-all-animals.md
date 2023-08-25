@@ -4,19 +4,19 @@ Species variants of animals are listed, but not captive-bred colors.
 
 ## ZAWA: Evolved 1.0.2
 * [[Giant panda]]
-* [[Asian elephant]]
+* `REDACTED`
 * [[Indian gharial]]
 * [[Red panda]]
 * [[Komodo dragon]]
 * [[Sumatran orangutan]]
 * `REDACTED`
 * `REDACTED`
-* `REDACTED`
+* [[Asian elephant]]
 * [[Hornbill]] (great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, yellow-billed hornbill)
 * `REDACTED`
 * [[Snow leopard]]
 * `REDACTED`
-* `REDACTED`
+* [[African lion]]
 * `REDACTED`
 * [[Giraffe]] (northern, Masai, reticulated, southern)
 * `REDACTED`
@@ -25,7 +25,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * `REDACTED`
 * `REDACTED`
 * `REDACTED`
-* [[African lion]]
+* `REDACTED`
 * [[Grevy's zebra]]
 * [[African wild dog]]
 * `REDACTED`
@@ -34,20 +34,20 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Red kangaroo]]
 * [[Kakapo]]
 * [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-shouldered macaw)
-* [[Tree frog]] (red-eyed tree frog, Panamanian golden tree frog, Cuban tree frog, clown tree frog, Gray's tree frog, White's tree frog, Vietnamese mossy tree frog, splendid leaf tree frog, glass tree frog, magnificent tree frog, pacific tree frog, rufous foam nest tree frog, Amazon milk tree frog)
+* `REDACTED`
+* `REDACTED`
 * [[Sloth]] (pygmy three-toed sloth, brown-throated sloth, maned three-toed sloth, pale-throated sloth, Hoffman's two-toed sloth, Linnaeus two-toed sloth)
 * `REDACTED`
-* `REDACTED`
 * [[Spider monkey]] (black-headed spider monkey, red-faced spider monkey, brown spider monkey, white-bellied spider monkey)
-* `REDACTED`
+* [[Tree frog]] (red-eyed tree frog, Panamanian golden tree frog, Cuban tree frog, clown tree frog, Gray's tree frog, White's tree frog, Vietnamese mossy tree frog, splendid leaf tree frog, glass tree frog, magnificent tree frog, pacific tree frog, rufous foam nest tree frog, Amazon milk tree frog)
 * `REDACTED`
 * [[Giant anteater]]
 * `REDACTED`
 * [[Polar bear]]
 * [[Bald eagle]]
 * `REDACTED`
-* `REDACTED`
 * [[Black footed ferret]]
+* `REDACTED`
 * [[Flamingo]] (American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, lesser flamingo)
 * `REDACTED`
 * `REDACTED`
