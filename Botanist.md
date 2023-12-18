@@ -12,32 +12,36 @@ Botanists are a good way to obtain [[plants]] and landscaping items, especially 
 Botanists require a [[seed bank]] to refresh their trades.
 
 **Novice level trades**
-* Coarse dirt x4 - 4 emeralds
-* Podzol x4 - 4 emeralds
-* Grass block x4 - 16 emeralds
+* Coarse dirt x4 - 2 emeralds
+* Podzol x4 - 2 emeralds
+* Grass block x4 - 4 emeralds
 
 **Apprentice level trades**
-* Birch sapling x1 - 2 emeralds
-* Oak sapling x1 - 2 emeralds
-* Spruce sapling x1 - 2 emeralds
-* [[Black bamboo|bamboo]] x1 - 5 emeralds
-* [[Yellow bamboo|bamboo]] x1 - 5 emeralds
+* 1 emerald - Birch sapling x8
+* 1 emerald - Oak sapling x8
+* 1 emerald - Spruce sapling x8
+* [[Black bamboo|bamboo]] x1 - 2 emeralds
+* [[Yellow bamboo|bamboo]] x1 - 2 emeralds
 
 **Journeyman level trades**
-* Acacia sapling x1 - 4 emeralds
-* Dark oak sapling x1 - 4 emeralds
-* Jungle sapling x1 - 4 emeralds
+* Acacia sapling x1 - 3 emeralds
+* Dark oak sapling x1 - 3 emeralds
+* Jungle sapling x1 - 3 emeralds
 
 **Expert level trades**
-* [[Eucalyptus tree]] x1 -
-* [[Prickly pear cactus]] x1 - 
-* Coarse dirt x32 -
-* Podzol x32 -
-* [[Dark paving stone|Paving-stone]] x16
-* [[River stone]] x16 -
+* [[Eucalyptus tree]] x1 - 3 emeralds
+* [[Prickly pear cactus]] x1 -  3 emeralds
+* [[Dark paving stone|Paving-stone]] x16 - 4 emeralds
+* [[River stone]] x16 - 4 emeralds
 
 **Master level trades**
-* 
+* [[Plants#arctic-poppy]] x1 - 2 emeralds
+* [[Plants#Red bromeliad]] x1 - 2 emeralds
+* [[Plants#Yellow bromeliad]] x1 - 2 emeralds
+* [[Plants#Peach flower]] x1 - 2 emeralds
+* [[Plants#Violet]] x1 - 2 emeralds
+* [[Plants#Water hyacinth]] x1 - 2 emeralds
+* [[Plants#Water hawthorne]] x1 - 2 emeralds
 
 ## Hiring
 Hiring a botanist costs 20 emeralds up front, or automatically by getting them to Master level, but is permanent. They need money to buy butter cookies and hard candies for your zoo guests, of course!
