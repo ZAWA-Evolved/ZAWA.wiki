@@ -35,13 +35,13 @@ Botanists require a [[seed bank]] to refresh their trades.
 * [[River stone]] x16 - 4 emeralds
 
 **Master level trades**
-* [[Plants#arctic-poppy]] x1 - 2 emeralds
-* [[Plants#Red bromeliad]] x1 - 2 emeralds
-* [[Plants#Yellow bromeliad]] x1 - 2 emeralds
-* [[Plants#Peach flower]] x1 - 2 emeralds
-* [[Plants#Violet]] x1 - 2 emeralds
-* [[Plants#Water hyacinth]] x1 - 2 emeralds
-* [[Plants#Water hawthorne]] x1 - 2 emeralds
+* [[Arctic poppy|Plants#Arctic-poppy]] x1 - 2 emeralds
+* [[Red bromeliad|Plants#Red bromeliad]] x1 - 2 emeralds
+* [[Yellow bromeliad|Plants#Yellow bromeliad]] x1 - 2 emeralds
+* [[Peach flower|Plants#Peach flower]] x1 - 2 emeralds
+* [[Violet|Plants#Violet]] x1 - 2 emeralds
+* [[Water hyacinth|Plants#Water hyacinth]] x1 - 2 emeralds
+* [[Water hawthorne|Plants#Water hawthorne]] x1 - 2 emeralds
 
 ## Hiring
 Hiring a botanist costs 20 emeralds up front, or automatically by getting them to Master level, but is permanent. They need money to buy butter cookies and hard candies for your zoo guests, of course!
