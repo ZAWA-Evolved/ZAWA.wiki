@@ -15,7 +15,11 @@ Zookeepers will never be attacked by animals, even wild or unhappy tamed animals
 ## Trading
 Zookeepers are a reliable method of obtaining [[animal care|Animal-care]] items. Unless a player has large sums of emeralds, repeated trading is the most practical way to hire them.
 
-Unlike villagers, zookeepers do not buy items in exchange for emeralds – they only sell items, using emeralds as a currency. Zookeepers' will refresh their trades each day.
+Zookeepers do not have the novice-master trading system like villagers. Instead, the player can buy anything from a zookeeper without the need of unlocking the previous trades.
+
+Zookeepers do not increase or decrease the prices of its items being sold if attacked by the player, or if the player has the Hero of the Village effect.
+
+Unlike villagers, zookeepers only sell items, they do not buy items. Zookeepers do not have an experience bar and do not modify their offers or prices based on changing demand. Zookeepers' will refresh their trades each day.
 
 The zookeeper offers seven trades in total: two random kibble trades, a bug box or mussel box trade, and four guaranteed trades all zookeepers will offer. The two random kibble trades are chosen from the list below. 
 
