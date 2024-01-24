@@ -13,11 +13,12 @@ Like villager NPCs, zookeepers can open and close doors. They cannot, however, u
 Zookeepers will never be attacked by animals, even wild or unhappy tamed animals. Their secret is, presumably, their [[keeper uniforms|zookeeper-uniform]].
 
 ## Trading
-Zookeepers are a reliable method of obtaining [[zoo decor|Blocks#decorative-blocks]] and [[animal care|Animal-care]] items. Unless a player has large sums of emeralds, repeated trading is the most practical way to hire them.
+Zookeepers are a reliable method of obtaining [[animal care|Animal-care]] items. Unless a player has large sums of emeralds, repeated trading is the most practical way to hire them.
 
-Zookeepers' job site block is the [[animal care kit]], which they need to refresh trades.
+Unlike villagers, zookeepers do not buy items in exchange for emeralds – they only sell items, using emeralds as a currency. Zookeepers' will refresh their trades each day.
 
-**Novice level trades**
+The zookeeper offers seven trades in total: two random kibble trades, a bug box or mussel box trade, and four guaranteed trades all zookeepers will offer. The two random kibble trades are chosen from the list below. 
+
 * [[Carnivore kibble|Items#carnivore-kibble]] x 3 - 4 emeralds
 * [[Herbivore kibble|Items#herbivore-kibble]] x 3 - 4 emeralds
 * [[Insectivore kibble|Items#insectivore-kibble]] x 3 - 4 emeralds
@@ -25,31 +26,21 @@ Zookeepers' job site block is the [[animal care kit]], which they need to refres
 * [[Piscivore kibble|Items#piscivore-kibble]] x 3 - 4 emeralds
 * [[Shellfish kibble|Items#shellfish-kibble]] x 3 - 4 emeralds
 
-**Apprentice level trades**
+The bug box or mussel box trade is chosen from the list below. It is always offered after the kibbles.
+
 * [[Bug box]] x1 - 8 emeralds
-* [[Capture net|Animal-capture#capture-net]] x 2 - 10 emeralds
-* [[Target stick]] x1 - 4 emeralds
 * [[Mussel box]] x1 - 8 emeralds
 
-**Journeyman level trades**
-* [[Acrylic fence|Bars#acrylic-bars]] x 32 - 25 emeralds
-* [[Zoo fence|Bars#zoo-bars]] x32 - 25 emeralds
-* [[Steel bars|Bars#steel-bars]] x32 - 25 emeralds
-* [[Wire fence|Bars#wire-bars]] x32 - 25 emeralds
+The four guaranteed trades are listed below. They are always the zookeeper's final four trade offers.
 
-**Expert level trades**
-* [[Net launcher|Animal-capture#slingshot-net]] x1 - 30 emeralds
+* [[Capture net|Animal-capture#capture-net]] x1 - 4 emeralds
 * [[Capture cage|Animal-capture#capture-cage]] x1 - 30 emeralds
-
-**Master level trades**
-* [[Zookeeper hat|zookeeper-unform#hat]] x1 - 20 emeralds
-* [[Zookeeper uniform]] x1 - 60 emeralds
 * [[Zoo cart]] x1 - 64 emeralds
-* Spawn zookeeper x1 - 64 emeralds
+* Zookeeper Spawn Egg x1 - 64 emeralds
 
 
 ## Hiring
-Hiring a zookeeper costs 20 emeralds up front, or automatically by getting htem to Master level, but is permanent. They've got to pay off their student loans somehow.
+Hiring a zookeeper costs 20 emeralds up front, or automatically by getting 250 trade experience (equivalent to Master level), but is permanent. They've got to pay off their student loans somehow.
 
 Hired zookeepers' GUI can be opened by shift-right clicking them. Right clicking them is used for some tasks, and cannot open their job GUI.
 
