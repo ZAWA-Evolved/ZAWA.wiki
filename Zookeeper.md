@@ -44,48 +44,49 @@ The four guaranteed trades are listed below. They are always the zookeeper's fin
 
 
 ## Hiring
-Hiring a zookeeper costs 20 emeralds up front, or automatically by getting 250 trade experience (equivalent to Master level), but is permanent. They've got to pay off their student loans somehow.
+Hiring a zookeeper costs 20 emeralds up front, or automatically by getting 250 trade experience (equivalent to Master level), this is permanent. They've got to pay off their student loans somehow.
 
-Hired zookeepers' GUI can be opened by shift-right clicking them. Right clicking them is used for some tasks, and cannot open their job GUI.
+Hired zookeepers' job GUI can be opened by shift-right clicking them.
 
-Once a zookeeper is hired, they can be given different tasks by the player. Zookeepers can seek out and perform tasks within a 20 block radius of their position. Zookeepers have a 24-item inventory, as well as several other options in their GUI once hired.
+Once a zookeeper is hired, they can be given different tasks by the player, now known as the Senior Keeper. Zookeepers have an 8-item inventory, as well as several other options in their GUI once hired.
 
-### Check doors
-If ordered to **check doors,** a zookeeper will search for door blocks that are in an open state. They will attempt to reach them and close them. This can be used to make sure building perimeters are secure, and to ensure animals cannot escape.
+### Animal Care
+When set to the **Animal Care** position, zookeepers take on several passive tasks to do within a 40-block radius of their initial position.
 
-### Enrich animals
-Unlike players, zookeepers spent 4 years in college and seem to have an innate ability to make animals happy. If ordered to **enrich animals,** zookeepers will seek out animals that are below 10 enrichment and interact with them. They can instantly grant an animal 5 enrichment points, with a 12000 tick cooldown.
-
-### Feed animals
-If ordered to **feed animals**, zookeepers will seek out animals below half of their hunger bar. If they have items the animal can eat, they will feed them until they are no longer hungry. 
+#### Check doors
+A zookeeper will search for door blocks that are in an open state. They will attempt to reach them and close them. This can be used to make sure building perimeters are secure, and to ensure animals cannot escape.
+#### Enrich animals
+Unlike players, zookeepers spent 4 years in college and seem to have an innate ability to make animals happy. They will seek out animals that are below 10 enrichment and interact with them. They can instantly grant an animal 5 enrichment points, with a 12000 tick cooldown.
+#### Feed and water animals
+Zookeepers will seek out animals below half of their hunger or thirst bar. If they have items the animal can eat, they will hand-feed the animal until the food items run out or the animal is no longer hungry. Zookeepers always have water on-hand, and will top off the animal's water needs as well.
 
 Unlike when hand-fed by players, animals do not attempt to breed if hand-fed by zookeepers. This makes them a good option for animals like the [[koala]] with very limited diets.
 
 Zookeepers need appropriate items in their inventory to perform this task. Players should provide keepers with the exact types of food needed for animals in their area.
-
-### Give
-If ordered to **give,** zookeepers will give an item from their inventory when right-clicked. Zookeepers need appropriate items in their inventory to perform this task.
-
-This is useful for creating interactive zoo staff in maps and multiplayer servers.
-
-### Follow
-If ordered to **follow,** zookeepers will follow the player as closely as possible.
-
-### Refill feeders
-If ordered to **refill feeders,** zookeepers will look for feeders with under full stacks of items and top them off.
+#### Refill feeders
+Zookeepers will look for feeders with under full stacks of items and top them off.
 
 Zookeepers need appropriate items in their inventory to perform this task. Players should provide keepers with the exact types of food needed for animals in their area. 
 
 Keepers will always keep one of each item in their inventory, and can **open chests** to refill their inventory with the same items. They can transport items to feeders with much smaller inventory sizes and "top off" existing stacks. Players should be mindful and always keep at least one item of each type they would like in a feeder if using zookeeper NPCs.
 
-### Stay
-If ordered to **stay**, zookeepers will stand at their current position and not move until given further instructions.
+### Guest Interaction
+When set to the **Guest Interaction** position, zookeepers can be assigned to do a specific sub-task for the guests of your zoo. This disables their trading GUI.
 
-### Talk
-If ordered to **talk**, the player will be asked to input several lines of chat dialogue. When the keeper is right-clicked by a player, they will show the text in the world chat. This is useful for creating interactive zoo staff in maps and multiplayer servers.
+This is useful for creating interactive zoo staff in maps and multiplayer servers.
+#### Give Items
+When ordered to **give items**, zookeepers will give an item from their inventory when right-clicked. Zookeepers need appropriate items in their inventory to perform this task.
+#### Talk
+When ordered to **talk**, the player will be asked to input several lines of chat dialogue. When the keeper is right-clicked by a player, they will show the text in the world chat.
 
-### Trade
-If ordered to **trade,** zookeepers will offer their trades from before they were hired.
+### Movement
+
+#### Wander
+When ordered to **wander**, zookeepers will keep to a 40-block radius of their position, and perform the tasks available to them.
+#### Follow
+When ordered to **follow**, zookeepers will follow their Senior Keeper as closely as possible and will not perform any tasks.
+#### Stay
+When ordered to **stay**, zookeepers will stand at their current position and not move until given further instructions. Certain tasks are still able to be performed, such as talking to zoo guests.
 
 
 ## Customization
