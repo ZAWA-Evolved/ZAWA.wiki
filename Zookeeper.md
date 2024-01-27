@@ -38,8 +38,8 @@ The bug box or mussel box trade is chosen from the list below. It is always offe
 The four guaranteed trades are listed below. They are always the zookeeper's final four trade offers.
 
 * [[Capture net|Animal-capture#capture-net]] x1 - 4 emeralds
-* [[Capture cage|Animal-capture#capture-cage]] x1 - 30 emeralds
-* [[Zoo cart]] x1 - 64 emeralds
+* [[Capture cage|Animal-capture#capture-cage]] x1 - 32 emeralds
+* [[Zoo cart]] x1 - 32 emeralds
 * Zookeeper Spawn Egg x1 - 64 emeralds
 
 
