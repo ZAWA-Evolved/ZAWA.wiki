@@ -1,4 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
 Flamingos are smart, social, and long-lived shellfish specialists, who use unique toothed beaks to filter feed. These gentle, gregarous birds are a wonderful addition to any zoo or park!
 
 ## Spawning and taming
@@ -16,9 +15,6 @@ Flamingos are a [[small|Animal-stats#Size]] animals with modest food needs. They
 Flamingos can use the [[sprinkler|Items#sprinkler]] enrichment item.
 
 Flamingos are a [[high|Animal-breeding]] fertility species, and can bred with [[mussels|Items#mussels]]. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and lay 1 egg. Their chicks will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
-
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 There are six species of flamingo represented in ZAWA Evolved: American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, and lesser flamingo.
