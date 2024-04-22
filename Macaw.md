@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 ![](https://i.imgur.com/QbmheJJ.png)
 *(image by Arzher)*
 
@@ -19,9 +17,6 @@ Macaws can use the [[perching blocks|Items#perching blocks]], [[scented ball|Ite
 
 Macaws are a [[low|Animal-breeding]] fertility species, and can be bred with **melon seeds**. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and lay 1-3 eggs. Their chicks will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
 ## Variants
 There are nine species of macaw represented in ZAWA Evolved: scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, and red-shouldered macaw. 
 
@@ -38,15 +33,15 @@ All species variants can be found in the wild.
   </tr>
   <tr>
     <th scope="row">Adult</th>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959078881250377778/01_Scarlet_macaw_-_adult.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959078946027237486/03_Green-winged_macaw_-_adult.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079025567993906/05_Hyacinth_macaw_-_adult.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b15833a6-523c-4a3e-ac6f-b72cc25da96d"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8db682d8-d3c7-423e-8991-5e2e1e593da4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/73a3dd90-1fe9-4673-bbc5-23418dc56ee3"></td>
   </tr>
   <tr align="center">
     <th scope="row">Baby</th>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959078913840119848/02_Scarlet_macaw_-_baby.png" width="120px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959078990256169031/04_Green-winged_macaw_-_baby.png" width="120px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079061664186388/06_Hyacinth_macaw_-_baby.png" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9689b3b0-716f-4bda-aa1c-058c8e2d18c5" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4c5e22e0-b31b-4479-a954-53ec45ba365e" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7b94d767-efff-400d-94ff-c5cebdabf298" width="120px"></td>
   </tr>
 </table>
 
@@ -59,15 +54,15 @@ All species variants can be found in the wild.
   </tr>
   <tr>
     <th scope="row">Adult</th>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079219852378112/11_Blue-and-yellow_macaw_-_adult.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079147383169064/09_Military_macaw_-_adult.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079087404638228/07_Spix_macaw_-_adult.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4e591c8a-5227-4ad1-a12e-f5ca52c67375"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/0ce6550f-0253-4b4f-8417-046a6ae31d06"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/5d545aa3-3e0b-484d-9630-1ab26ceb35f2"></td>
   </tr>
   <tr align="center">
     <th scope="row">Baby</th>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079266618847263/12_Blue-and-yellow_macaw_-_baby.png" width="120px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079177934487613/10_Military_macaw_-_baby.png" width="120px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079116345315358/08_Spix_macaw_-_baby.png" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bdc6199c-077f-4fb5-bab0-071999d3c0a4" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/815cb389-684d-4e03-af7f-227ad4ea61e5" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6c09f379-c5f3-4351-bae9-4bc246790c18" width="120px"></td>
   </tr>
 </table>
 
@@ -80,15 +75,15 @@ All species variants can be found in the wild.
   </tr>
   <tr>
     <th scope="row">Adult</th>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079307618164736/13_Chestnut-fronted_macaw_-_adult.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079386332680273/15_Blue-thorated_macaw_-_adult.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079507191562240/17_Red-shouldered_macaw_-_adult.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bcb6fec1-d6c9-4c0c-b20f-a2d38dc244f0"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/503ffa2f-62f1-4d42-92ed-88c04ba8d69e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c2ff617a-8341-4325-a6d3-9f2156258dff"></td>
   </tr>
   <tr align="center">
     <th scope="row">Baby</th>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079344712613948/14_Chestnut-fronted_macaw_-_baby.png" width="120px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079433728311366/16_Blue-throated_macaw_-_baby.png" width="120px"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/959079546982903848/18_Red-shouldered_macaw_-_baby.png" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9d32d131-4d0b-4fb4-a369-4a035843e317" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/db112aba-5a91-43aa-84c9-966ad801ecee" width="120px"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c22d3c47-c24b-4994-8fa2-dc4ce5754e60" width="120px"></td>
   </tr>
 </table>
 
