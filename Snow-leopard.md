@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 The **snow leopard** is a [[medium|List-of-animals-by-size#medium]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[mountainous regions of east Asia|List-of-animals-by-region#asia]].
 
 
@@ -40,10 +38,10 @@ Snow leopards have 3 natural variants: Makalu, Everest, and Lhotse.
     <th width="19%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434059439063081/01_Snow_leopard_Makalu.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434160182034452/02_Snow_leopard_Everest.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434223260180480/03_Snow_leopard_Lhotse.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978434265077403698/04_Snow_leopard_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3cee9f8b-1014-42eb-a166-3d08360f9d87"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/50ffffe1-a640-4eca-9aee-8f7e838087d7"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/439c4865-b28f-469e-b8f8-ce34de4be2b6"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9015a72f-965f-4db4-8ed1-4d6a46965758"></td>
   </tr>
 </table>
 
