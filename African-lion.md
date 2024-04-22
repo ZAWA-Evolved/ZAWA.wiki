@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 The **African lion** is a [[large|List-of-animals-by-size#large]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[sub-saharan Africa|List-of-animals-by-region#africa]], lions are the only cat species that lives and hunts in large social groups. 
 
 In real life, African lions are one of two extant species: its cousin, the Asiatic lion, has an incredibly limited and threatened population, and another, the barbary lion, is extinct. 
@@ -51,25 +49,26 @@ Lions have 4 natural variants: Himba, Zulu, Samburu, and Masai. Leucistic, a sol
     <th width="16%">Samburu</th>
     <th width="16%">Masai</th>
     <th width="10%">Baby</th>
-    <th width="26%" colspan="2">Leucistic</th>
+    <th width="16%">Leucistic</th>
+    <th width="10%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591749067309096/01_African_lion_Himba_-_male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591846337380352/03_African_lion_Zulu_-_male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591934375833650/05_African_lion_Samburu_-_male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592028340830329/07_African_lion_Masai_-_male.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/977592256502566932/09_African_lion_-_baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592328724287548/10_African_lion_Leucistic_-_male.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/977592447632809984/12_African_lion_Leucistic_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a6ad401e-cdcf-40d5-804b-d85ccf700cee"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3e48d49b-5140-490c-9e09-e11af58de8a1"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e311da78-2e9c-4490-bdc2-c6e0a0f2aa59"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/fd139988-0ad9-40ea-8ace-3cd65c31be74"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bb6d6f7e-9c81-494d-888f-8497b558caa3"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2445d580-1c75-4eb1-92c9-a0ab4430396f"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/47be3bdc-205a-4d69-8807-9c053a221933"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591790972600331/02_African_lion_Himba_-_female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591886518837289/04_African_lion_Zulu_-_female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977591976880910416/06_African_lion_Samburu_-_female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592075811962950/08_African_lion_Masai_-_female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592387897536552/11_African_lion_Leucistic_-_female.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ecbe29e3-81fa-495b-9ae6-bfaf74038c2c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d37510df-9c0a-4fac-807d-a02aa35aac20"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9d5996de-6693-4552-9590-eec6ecde5c73"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9669b353-f7f3-4f20-bb31-6ec8dc45c168"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/671b08b0-87ac-4c2b-95ec-28cfdcf593dd"></td>
   </tr>
 </table>
 
