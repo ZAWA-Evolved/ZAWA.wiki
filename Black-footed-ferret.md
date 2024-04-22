@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 The **black footed ferret** is a [[tiny|List-of-animals-by-size#tiny]] [[mustelid|List-of-animals-by-type#rodents-and-other-small-animals]]. Native to [[interior regions of North America|List-of-animals-by-region#north-america]].
 
 
@@ -23,10 +21,6 @@ Black footed ferrets can use [[scented ball|Items#Scented-ball]], [[puzzle feede
 Black footed ferrets are a [[medium|Animal-breeding]] fertility species, and can be bred with **raw rabbit**. As tiny-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 24000 ticks, and give birth to 1-3 cubs that will take 2 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
-## Exhibit building
-__(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)__
-
-
 ## Variants
 Black footed ferrets have 3 natural variants: Corn, Wheat, and Soybean. They do not have any special variants.
 
@@ -40,10 +34,10 @@ Black footed ferrets have 3 natural variants: Corn, Wheat, and Soybean. They do 
     <th width="19%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592838273507458/01_Black_footed_ferret_Corn.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592888798105610/02_Black_footed_ferret_Wheat.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592936021753926/03_Black_footed_ferret_Soybean.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/977592978552029294/04_Black_footed_ferret_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/aa3e7356-ba63-42ef-8f17-7fe0e0c11544"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/81a907f7-c195-493e-8103-8b11a430113c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a1fea2c3-dfea-4f56-89bf-2eeb28bf3944"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/5009d839-6753-44b5-ab74-bb7d083ecb09"></td>
   </tr>
 </table>
 
