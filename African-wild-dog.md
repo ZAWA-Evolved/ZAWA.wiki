@@ -58,12 +58,12 @@ African wild dogs have 4 natural variants: Picasso, Manet, Rembrandt and Worhol.
     <th width="10%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694712966455326/01_African_wild_dog_Picasso.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694789327945788/02_African_wild_dog_Manet.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694879551631390/03_African_wild_dog_Rembrandt.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694939156901918/04_African_wild_dog_Warhol.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952694991313051708/05_African_wild_dog_Pollock.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/952695065594175549/06_African_wild_dog_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8fbbaa86-cdad-4a61-a53b-dba37cbb8d8e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/03a363d1-5013-413a-a565-6bec5dcd5d1c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/871bfa25-d874-4a07-abc4-2e9f8fd7b5bf"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/647b57fc-3685-4414-acd3-150961d36147"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/f92685c3-720c-49ca-a5f7-0374d82c93ce"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c6d186a7-3d3d-4ab4-a065-e9999d65c73b"></td>
   </tr>
 </table>
 
