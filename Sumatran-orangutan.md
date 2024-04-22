@@ -1,4 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
 Sumatran orangutans are one of three species of orangutan, and orangutans as a whole are the only great ape that lives in Asia. These massive apes can weigh hundreds of pounds, but are peaceful, sensitive and intelligent. Baby orangutans stay with their mothers for years, and mothers teach them over a hundred varieties of plants that are safe for them to eat. All species of orangutan are sexually dimorphic, with males being much, much larger. The palm oil industry is the biggest threat to orangutans, and less than 14,000 remain in the wild. 
 
 ## Spawning and taming
@@ -17,9 +16,6 @@ Sumatran orangutans can use the [[scented ball|Items#scented ball]], [[rope|Item
 
 Sumatran orangutans are a [[high|Animal-breeding]] fertility species, and can be bred with a **melon block**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1 infant that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
 ## Variants
 There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, and tangerine. These are in-game color variants, not real subspecies.
 
@@ -36,18 +32,18 @@ There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, 
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806624488509501/01_Sumatra_orangutan_Orange_-_Male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806760140668948/03_Sumatran_orangutan_Lemon_-_Male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806896002596905/05_Sumatran_orangutan_Grapefruit_-_Male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971807089871695872/07_Sumatran_orangutan_Tangerine_-_Male.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/971807214991974460/09_Sumatran_orangutan_-_Baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9f37ef30-c7d5-44bd-a524-f5807a123627"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/803c0f9f-7c81-4705-8324-bbf438ebb8f7"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/72ae3b96-b721-49c5-87a2-fefeac3ed903"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3de48fa8-9913-4aea-ac8b-a8052e15aa86"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a3e232a8-8860-48a5-ab72-76d209184d67"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806691559624794/02_Sumatran_orangutan_Orange_-_Female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806834723782666/04_Sumatran_orangutan_Lemon_-_Female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971806973123248138/06_Sumatran_orangutan_Grapefruit_-_Female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971807175053807636/08_Sumatran_orangutan_Tangerine_-_Female.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bc9726cf-eda8-4207-8c95-0ceabd94a40f"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d9137751-b702-4267-9c02-5196d5763978"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ad9b0203-c29e-4a0c-815e-e029ee81707b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bf31740c-53a5-4802-bd0d-9d6919d6cd9e"></td>
   </tr>
 </table>
 
