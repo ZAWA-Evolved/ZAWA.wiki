@@ -23,24 +23,35 @@ There are four color variants of orca: Type A, Type B, Type C, and Type D. These
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="22%">Type A</th>
-    <th width="22%">Type B</th>
-    <th width="22%">Type C</th>
-    <th width="22%">Type D</th>
-    <th width="12%">Baby</th>
+    <th width="33%">Type A</th>
+    <th width="33%">Type B</th>
+    <th width="30%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/df2bb208-e563-4383-b529-d57301164379"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1787a934-98fc-4bed-ac74-a34eb7edf4fd"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e0e097cb-083a-4110-b511-f1e63dfadb2e"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/fe973d4a-f444-4ffb-91de-72c92b0499f5"></td>
-    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c87ba8e0-3426-4c79-8a40-4f74648b37b0"></td>
+    <td rowspan="5"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c87ba8e0-3426-4c79-8a40-4f74648b37b0"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/901e8c53-ef97-42d6-bf56-fbdf6533ffda"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/05adb583-e33b-4c83-a5e4-af5c47ec6e96"></td>
+  </tr>
+
+
+  <tr>
+    <th></th>
+    <th>Type C</th>
+    <th>Type D</th>
+  </tr>
+  <tr>
+    <th scope="row">♂</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e0e097cb-083a-4110-b511-f1e63dfadb2e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/fe973d4a-f444-4ffb-91de-72c92b0499f5"></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/440dfc3a-b44f-4b00-967f-abe12fad71fc"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c52d2da5-139b-46a5-b50b-fe466ac2d845"></td>
   </tr>
