@@ -52,11 +52,11 @@ There are 4 color variants of bald eagle: Washington DC, New York, Plymouth, and
     <th width="8%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003110962016286/01_Bald_eagle_Washinton_dc.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003209087766548/02_Bald_eagle_New_York.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003287655464960/03_Bald_eagle_Plymouth.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003378931925022/04_Bald_eagle_Seattle.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954003872752480306/05_Bald_eagle_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9fbd1694-5e55-4896-aebc-7533a9efaed4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6b2d59c5-43e1-43bb-a3b4-1ba998ca69f4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7f86a2be-bb95-454b-b6bf-fcc789ec724e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/f8eeea38-0273-4634-b917-35e68fb722e9"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8bba3ceb-6508-49f3-8bff-b3c658170a8d"></td>
   </tr>
 </table>
 
