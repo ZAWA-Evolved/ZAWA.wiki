@@ -1,3 +1,7 @@
+![2022-02-18_16 18 30](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/0a19b54a-4c8c-4287-988d-2cf413a8afed)
+_(image by BenlikesSharks)_
+
+
 Penguins are highly specialized waterbirds that are threatened by the lack of regulation on international waters. Overfishing and nuisance killing hurt penguins as well as other pescatarian predators. Supporting the conservation legislation that protects penguins doesn't only help them; it protects all of the fish, invertebrates, and marine mammals in the ocean. 
 
 ## Spawning and taming
