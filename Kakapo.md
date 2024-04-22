@@ -1,4 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
 These frisky, fat feathered friends are native to New Zealand, and due to their docile nature, they are very vulnerable to invasive predators. There are less than 250 kakapos left alive today, and they are all heavily monitored by scientists and conservationists.
 
 ## Spawning and taming
@@ -17,9 +16,6 @@ Kakapos can use the [[scented ball|Items#scented ball]], [[hanging browse|Items#
 
 Kakapos are a [[low|Animal-breeding]] fertility species, and can be bred with **sweet berries**. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and lay 1-2 eggs. Their chicks will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
 ## Variants
 There are three color variants of kakapo: ripe, unripe, and overripe. 
 
@@ -34,10 +30,10 @@ There are three color variants of kakapo: ripe, unripe, and overripe.
     <th width="22%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390712030490634/01_Kakapo_ripe.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390753637982298/02_Kakapo_unripe.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390800656134174/03_Kakapo_overripe.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390835061981184/04_Kakapo_-baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9e41f6aa-29ea-4a49-a91b-726bc99a7b7e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20f02659-88c2-4442-85b1-1e85292a52a6"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/354cce4e-3a00-4d79-b475-27ff06e4466b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/031d9114-ad8d-4e71-a296-d581b2a52fc6"></td>
   </tr>
 </table>
 
