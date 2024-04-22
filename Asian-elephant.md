@@ -59,17 +59,17 @@ Asian elephants have 4 natural variants: Jaipur, Delhi, Bangalore, and Mumbai. T
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d7bc10e1-a60d-4703-b3f3-8e49dad9d603"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d83bfbd8-abc4-4257-9d0a-4261f4fa595b"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/0ec96d90-0504-4169-8522-da69df5c6afc"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/88c27171-2b6b-43ba-8e42-bee1c6e24525"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c5151176-7341-41a5-8973-71ada98e64fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/442e4ebf-1cab-4c14-bbc6-51d39d807462"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/53a1a5dc-43f0-41f9-9d71-e36ffb183928"></td>
     <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7a76c1a6-f8de-416a-9e2a-e6305be0f497"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e76b8743-e1d2-4d75-a313-b97bd2efd003"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/47af2a1d-ac42-4954-b4a5-7085bd4f5357"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e05a78bd-1115-4a1b-b48d-e5ed7d5530e0"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4059f596-0386-4a7b-8fcb-4d9e529c7018"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ec037479-9e75-4bf7-8a0a-972cd2883fe8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e89bcb2e-aaff-4cd0-b2ec-753c1958045b"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/db85fd47-3011-4c23-9869-2f1e2767c774"></td>
   </tr>
 </table>
