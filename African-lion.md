@@ -44,31 +44,42 @@ Lions have 4 natural variants: Himba, Zulu, Samburu, and Masai. Leucistic, a sol
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="16%">Himba</th>
-    <th width="16%">Zulu</th>
-    <th width="16%">Samburu</th>
-    <th width="16%">Masai</th>
-    <th width="10%">Baby</th>
-    <th width="16%">Leucistic</th>
-    <th width="10%">Baby</th>
+    <th width="25%">Himba</th>
+    <th width="25%">Zulu</th>
+    <th width="25%">Samburu</th>
+    <th width="25%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a6ad401e-cdcf-40d5-804b-d85ccf700cee"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3e48d49b-5140-490c-9e09-e11af58de8a1"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e311da78-2e9c-4490-bdc2-c6e0a0f2aa59"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/fd139988-0ad9-40ea-8ace-3cd65c31be74"></td>
-    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bb6d6f7e-9c81-494d-888f-8497b558caa3"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2445d580-1c75-4eb1-92c9-a0ab4430396f"></td>
-    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/47be3bdc-205a-4d69-8807-9c053a221933"></td>
+    <td rowspan="5"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bb6d6f7e-9c81-494d-888f-8497b558caa3"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ecbe29e3-81fa-495b-9ae6-bfaf74038c2c"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d37510df-9c0a-4fac-807d-a02aa35aac20"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9d5996de-6693-4552-9590-eec6ecde5c73"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9669b353-f7f3-4f20-bb31-6ec8dc45c168"></td>
+  </tr>
+
+
+  <tr>
+    <th></th>
+    <th width="25%">Leucistic</th>
+    <th width="25%">Baby</th>
+    <th width="25%">Masai</th>
+  </tr>
+  <tr>
+    <th scope="row">♂</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2445d580-1c75-4eb1-92c9-a0ab4430396f"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/47be3bdc-205a-4d69-8807-9c053a221933"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/fd139988-0ad9-40ea-8ace-3cd65c31be74"></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/671b08b0-87ac-4c2b-95ec-28cfdcf593dd"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9669b353-f7f3-4f20-bb31-6ec8dc45c168"></td>
   </tr>
 </table>
 
