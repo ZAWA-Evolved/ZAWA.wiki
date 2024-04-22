@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 The **giant panda** is a [[medium|List-of-animals-by-size#medium]] [[bear|List-of-animals-by-type#bears]]. Native to [[east Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
@@ -21,6 +19,7 @@ Giant pandas can use [[boomer ball|Items#Boomer-ball]], [[scented ball|Items#Sce
 
 Giant pandas are a [[low|Animal-breeding]] fertility species, and can be bred with **yellow bamboo**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1-2 cubs that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
+
 ## Exhibit building
 __(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)__
 
@@ -36,6 +35,7 @@ While known for eating exclusively bamboo, pandas cannot eat through or destroy 
 
 Pandas generally do not try to escape enclosures and do not pose any immediate danger to guests or zookeepers as long as they are well-cared for. However, as defensive animals, they can attack and kill keepers if they are neglected. Players should prepare for worst-case scenarios by building safe feeding doors and airlock doors.
 
+
 ## Variants
 Giant pandas have 2 natural variants: Shang Dynasty, and Qin Dynasty. Tang Dynasty, a brown variant, is breed-only and does not spawn naturally.
 
@@ -50,11 +50,11 @@ Giant pandas have 2 natural variants: Shang Dynasty, and Qin Dynasty. Tang Dynas
     <th width="17%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431516893925476/01_Giant_panda_Shang_dinasty.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431561248686080/02_Giant_panda_Qin_dinasty.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431600503193612/03_Black_pandas_-_Baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431657084321883/04_Giant_panda_Tang_dinasty.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/978431688654872618/05_Brown_panda_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9752d98e-f409-4a80-97ac-d9457d042798"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/15132dd8-d8a3-49cd-8dd0-a15bf3a786c8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6e78aebe-9330-477d-adf8-bfaa1774f829"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/85313243-2a16-4364-a823-3d457a02306e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6f7c1b2d-422b-4d65-a2a5-3d5603ce84a3"></td>
   </tr>
 </table>
 
