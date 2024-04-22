@@ -1,4 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
 The **red kangaroo** is a [[medium-sized|List-of-animals-by-size#medium]] [[marsupial|List-of-animals-by-type#marsupials]]. Native to [[Australia|List-of-animals-by-region#australia]], the kangaroo is a common symbol of the country and its unique fauna.
 
 In real life, red kangroos are herd-dwelling herbivores that occupy a similar ecological niche to [[deer|List-of-animals-by-type#deer-and-cervid-animals]]. This massive macropod is the largest mammal native to Australia. Red kangaroos roam and graze in large herds. Male kangaroos are a lot bigger than the gray-brown females.
@@ -19,9 +18,6 @@ Red kangaroos can use the [[scented ball|Items#scented ball]], [[scratching post
 
 Red kangaroos are a [[high|Animal-breeding]] fertility species, and can be bred with a **hay bale**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1 joey that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
 ## Variants
 There are three color variants of red kangaroo: crispy, tan, and sunburnt. These are in-game color variants, not real subspecies.
 
@@ -37,16 +33,16 @@ There are three color variants of red kangaroo: crispy, tan, and sunburnt. These
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804979008520272/01_Red_kangaroo_Crispy_-_Male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805062684868638/03_Red_kangaroo_Tan_-_Male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805167735414925/05_Red_kangaroo_Sunburnt_-_Male.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/971805249289478224/07_Red_kangaroo_-_Baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1f275844-0a45-47e8-970f-39b96545578d"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/aa9dde3f-a17b-4519-9aeb-2701f2faa4e6"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b96f2d80-5e30-4ecc-b66c-2a53214f2fe0"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bfdebc6b-99cb-4663-bebc-f29291b8dc39"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805023795298304/02_Red_kangaroo_Crispy_-_Female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805115671539832/04_Red_Kangaroo_Tan_-_Female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971805215118479410/06_Red_kangaroo_Sunburnt_-_Female.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9dc0e7e7-9626-43d2-9390-409b6a115702"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9a443c95-d606-4091-b0b8-337393ba2844"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/aa3c6cd7-00ef-403c-a93a-0f7d2b3faf39"></td>
   </tr>
 </table>
 
