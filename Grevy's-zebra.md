@@ -52,7 +52,7 @@ Grevy's zebras have three color variants: Chaplan, Hitchcock, and Kubrick. They 
     <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/300e2323-e9a3-47cf-8539-e2d0d5e4a3ac"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9031953e-5e8c-483e-9710-39fdbac6a1c9"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/cc0f3fdf-85e0-4e59-a17d-2085066c673f"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/637a02d8-a852-4680-b81c-f386908226c7"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/da16f0ca-61d4-4e12-9a9d-cfa0039f6496"></td>
