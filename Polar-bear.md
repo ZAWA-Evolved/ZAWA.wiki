@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 ## Spawning and taming
 Polar bears are [[super rare|Animal-stats#rarity]] spawns in [[coastal tundra|List-of-animals-by-biome]] biomes. They always spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
@@ -16,9 +14,6 @@ Polar bears can use the [[boomer ball|Items#boomer ball]], [[scented ball|Items#
 
 Polar bears are a [[low|Animal-breeding]] fertility species, and can be bred with **salmon**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and give birth to 1-2 cubs that will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
 ## Variants
 Polar bears have three in-game color variants: vanilla, butter pecan, and french vanilla.
 
@@ -32,10 +27,10 @@ Polar bears have three in-game color variants: vanilla, butter pecan, and french
     <th width="22%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804778202013796/01_Polar_bear_Vanilla.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804823571800094/02_Polar_bear_Butter_pecan.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804875002363994/03_Polar_Bear_French_vanilla.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/971804903238410261/04_Polar_bear_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b7fb613c-2abf-4327-857c-9a93576a3468"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b166ab95-fd81-4812-a330-d5e18af77493"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/437d958a-54a1-46a2-853b-544b9a85d85d"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/beeac380-8bc5-47d5-b926-5d3c1196f5c5"></td>
   </tr>
 </table>
 
