@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 The **Asian elephant** is a [[giant|List-of-animals-by-size#giant]] [[megafauna|List-of-animals-by-type#megafauna]] animal. Native to [[India and Southeast Asia|List-of-animals-by-region#asia]], they are closely related to the African bush elephant and have similar care needs.
 
 In real life, Asian elephants are the smaller, but no less intelligent, major species of elephant. Elephants have been a novelty in zoos, collections, circuses and even as war animals for millennia, but modern animal research shows that they are much more complex animals than once thought.
@@ -50,16 +48,28 @@ Asian elephants have 4 natural variants: Jaipur, Delhi, Bangalore, and Mumbai. T
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
-<!-- <table style="table-layout:fixed;">
+<table style="table-layout:fixed;">
   <tr>
-    <th width=""></th>
-    <th width="">Baby</th>
+    <th></th>
+    <th width="21%">Jaipur</th>
+    <th width="21%">Delhi</th>
+    <th width="21%">Bangalore</th>
+    <th width="21%">Mumbai</th>
+    <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <th scope="row">♂</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d7bc10e1-a60d-4703-b3f3-8e49dad9d603"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d83bfbd8-abc4-4257-9d0a-4261f4fa595b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/0ec96d90-0504-4169-8522-da69df5c6afc"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/53a1a5dc-43f0-41f9-9d71-e36ffb183928"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7a76c1a6-f8de-416a-9e2a-e6305be0f497"></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e76b8743-e1d2-4d75-a313-b97bd2efd003"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/47af2a1d-ac42-4954-b4a5-7085bd4f5357"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e05a78bd-1115-4a1b-b48d-e5ed7d5530e0"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/db85fd47-3011-4c23-9869-2f1e2767c774"></td>
   </tr>
 </table>
-
-
-*Variant images by discord user djan0106* -->
