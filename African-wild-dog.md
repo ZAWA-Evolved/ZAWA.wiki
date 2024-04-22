@@ -1,3 +1,6 @@
+![2022-03-03_00 08 31__01](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/09ce0cd6-163d-4d49-8ee7-e694eff0445f)
+_(image by 25.4646)_
+
 The **African wild dog** *(Lycaon pictus)* is a [[medium-sized|List-of-animals-by-size#medium]] [[canine|List-of-animals-by-type#canine-and-doglike-animals]]. Also known as painted wolves, these curious canines are native to [[sub-saharan Africa|List-of-animals-by-region#africa]].
 
 Even though they're smaller and lighter than grey wolves, African wild dogs have a number of adaptations that make them extremely effective hunters in the challenging habitat they live in. Wild dogs prop up their underdog pack members first, live in multi-family groups, and get along well enough that they "vote" on pack actions by sneezing! Each dog may only weigh 40 pounds, but in large packs up to 30, they have a numbers advantage.
