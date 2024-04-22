@@ -50,10 +50,10 @@ Koalas have three color variants: Sydney, Queensland, and Melbourne. They do not
     <th width="19%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390914955087902/01_Koala_Sydney.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954390954067001374/02_Koala_Queensland.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954391002385350726/03_Koala_Melbourne.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/954391034522132551/04_Koala_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/5c4b8a8d-97a1-42fa-aeda-95149d88fc8c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4d743a1a-ac91-49b2-8ebe-4584c07e2eeb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/799f942f-3358-4554-b353-03c8d56375c6"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/f1a12b85-0d37-4c88-876c-4b78158ad2e4"></td>
   </tr>
 </table>
 
