@@ -1,5 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
-
 ![](https://i.imgur.com/td1xDFP.png)
 *(image by Arzher)*
 
@@ -21,9 +19,6 @@ Mandrills can use the [[scented ball|Items#scented ball]], [[rope|Items#rope]], 
 
 Mandrills are a [[high|Animal-breeding]] fertility species, and can be bred with a **melon block**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1 infant that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
 ## Variants
 Mandrills have 3 natural variants: army, airforce, and navy. These are in-game color variants, not real subspecies. Adult mandrills are sexually dimorphic, meaning males and females of the same variant will look different.
 
@@ -41,17 +36,17 @@ Mandrills have 3 natural variants: army, airforce, and navy. These are in-game c
 
   <tr>
     <th scope="row">♂</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741656041173082/01_Mandrill_Army_-_male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742069268189264/03_Mandrill_Airforce_-_male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742306342854686/05_Mandrill_Navy_-_female.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/970742424446058606/07_Mandrill_Baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/f33127ac-55c9-48ae-ba7a-25289b35d228"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b586df77-5afe-4b84-96a1-ff575c46e61e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/833fcc39-f8e8-4638-8180-69a178ad2d59"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2c87f852-7dea-464c-8bf2-7d3a63fc4313)"></td>
   </tr>
 
   <tr>
     <th scope="row">♀</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970741746659123250/02_Mandrill_Army_-_female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742161018617926/04_Mandrill_Airforce_-_male.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/970742380250669136/06_Mandrill_Navy_-_female.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/17faf10d-e20f-4b76-8601-b97fb44c09b1)"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ec6e4817-1912-49b8-86cf-502b9e5115ff)"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/02b9041d-3360-4995-b5ca-d842200de99b)"></td>
   </tr>
 
 </table>
