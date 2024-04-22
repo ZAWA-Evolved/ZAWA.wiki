@@ -1,4 +1,3 @@
-**<p align="center"> This page is a work in progress! </p>**
 Hornbills are large, omnivorous birds, with several species across Africa and Asia. They fit a very similar ecological niche to South American toucans, with large beaks that can grab far-hanging fruit and forage. Just like many other exotic birds, hornbills are frequent victims of the exotic animal trade, and are also endangered by palm oil deforestation. Evolved will have five species of Asian hornbill, two of which are sexually dimorphic.
 
 ## Spawning and taming
@@ -16,9 +15,6 @@ Hornbills are [[small|Animal-stats#size]] animals with modest food needs. They e
 Hornbills can use the [[perching blocks|Items#perching blocks]], [[scented ball|Items#scented ball]], [[tire swing|Items#tire swing]], [[hanging browse|Items#hanging browse]], [[sprinkler|Items#sprinkler]], [[puzzle feeder|Items#puzzle feeder]], and [[apple ice treat|Items#apple ice treat]] enrichment items. 
 
 Hornbills are a [[low|Animal-breeding]] fertility species, and can be bred with an **apple**. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and lay 1 egg. Their chick will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
-
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, and the yellow-billed hornbill. All species variants can be found in the wild. 
