@@ -32,12 +32,12 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
     <th colspan="2" width="33%">Red-billed hornbill</th>
   </tr>
   <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939171025125456/01_Great_indian_hornbill_-_adult.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939225815318568/02_Great_indian_hornbill_-_baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940090538221588/17_Yellow-billed_hornbill_-_adult.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940140525944832/18_Yellow-billed_hornbill_-_baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939990957047838/15_Red-billed_hornbill_-_adult.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940043914330142/16_Red-billed_hornbill_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/16a8e0c5-f3dd-43ce-ba9f-0e8078969c85"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b1c178a8-ebf0-429a-9c03-5114a4189a16"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/59457fe0-cff9-4ae6-b90b-8b8e364fac00"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/facffeda-c3bc-4065-8a56-f75406be120c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/dd8be94d-829b-494d-a7e3-31245d56343e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2c7f23ac-7dce-4012-beac-c14163b0e42a"></td>
   </tr>
 </table>
 
@@ -48,12 +48,12 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
     <th colspan="2" width="33%">Rhinoceros</th>
   </tr>
   <tr>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939904541810738/13_Trumpeter_hornbill_-_adult.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939942802231387/14_Trumpeter_hornbill_-_baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939812007063603/11_Palawan_hornbill_-_adult.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939855351013486/12_Palawan_hornbill_-_baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939293704331264/03_Rhinoceros_hornbill_-_adult.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939344623206400/04_Rhinoceros_hornbill_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/028a614d-7961-40d0-833f-7a545c83232c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/65cda5c7-fea7-4ad6-ab85-8a2e577de8ea"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2be2932c-4dcd-4039-bf00-03e09d5c4320"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ad903ef5-cf94-4d15-ab15-925cfe73e9e6"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/91034431-8a3a-4192-88fb-d7841cccabd5"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/5a11a30a-9ba9-4749-aa25-9da71b908456"></td>
   </tr>
 </table>
 
@@ -66,18 +66,18 @@ There are 9 hornbill species represented in ZAWA: Evolved: great Indian hornbill
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939450646790194/05_Wreathed_hornbill_-_male.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/952939573862866994/07_Wreathed_hornbill_-_baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939639025586196/08_Wrinkled_hornbill_-_male.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/952939766486274088/10_Wrinkled_hornbill_-_baby.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940203692130384/19_Jacksons_hornbill_-_male.png"></td>
-    <td rowspan="2"><img src="https://media.discordapp.net/attachments/951208236483244032/952940320352501790/21_Jacksons_hornbill_-_baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/470db5de-3d0e-4adf-be3a-27a8978cf3ef"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/fb876e05-874d-4603-bb17-06d3d503668f"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/83174cf4-dbfa-4432-91c8-3398efd8a904"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/12f7527d-b775-4910-b719-8bdf539c1969"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/09c92d87-de73-4477-ad82-7c83932f38c6"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/90238bc7-279b-4121-b753-ebeb8cc06e25"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939511401300008/06_Wreathed_hornbill_-_female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952939701042556928/09_Wrinkled_hornbill_-_female.png"></td>
-    <td><img src="https://media.discordapp.net/attachments/951208236483244032/952940278476591204/20_Jacksons_hornbill_-_female.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/35922a28-5bec-4618-b72b-765cb5ed80af"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2f732d32-5033-4155-9330-dda43ebb81c9"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1f95836a-ec65-4290-a2a6-882408964fc0"></td>
   </tr>
 </table>
 
