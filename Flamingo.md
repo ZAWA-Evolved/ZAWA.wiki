@@ -34,10 +34,10 @@ There are six species of flamingo represented in ZAWA Evolved: American flamingo
     <th width="19%">Baby</th>
   </tr>
   <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/951226537481474078/01_Flamingo_American.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/951226859817951232/06_Flamingo_Andean.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/951226764934393866/05_Flamingo_Chilean.png"></td>
-    <td rowspan="3"><img src="https://cdn.discordapp.com/attachments/951208236483244032/951226927165898772/07_Flamingo_Baby.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/adbc3a50-bcd3-47ad-9155-54f36ad697fb"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/26178d55-a306-4a72-97a5-b9e7198a1325"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b2e13e05-3486-414a-ab3c-3f73c75118c8"></td>
+    <td rowspan="3"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a3f80136-80b7-4b18-a570-dd0bc79d638d"></td>
   </tr>
   <tr>
     <th>James'</th>
@@ -45,9 +45,9 @@ There are six species of flamingo represented in ZAWA Evolved: American flamingo
     <th>Lesser</th>
   </tr>
   <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/951226706377728091/04_Flamingo_Jamess.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/951226610881798164/02_Flamingo_Greater.png"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/951208236483244032/951226660357820446/03_Flamingo_Lesser.png"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/431f9237-98a2-492c-890c-ab14d093da5d"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8640dcda-cc7a-4df8-9561-53bf0c4707a1"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/49e33500-e27c-4ac7-a16e-f942857a9d56"></td>
   </tr>
 </table>
 
