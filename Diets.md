@@ -8,6 +8,7 @@ As of version 1.0.0, there are 2 animals that eat a bamboo diet:
 # Eucalyptus
 **Eucalyptus** is an extreme specialist diet, used solely by the [[koala]].  
 To feed eucalyptus specialists, the player will have to find and farm [[eucalyptus plants|Plants#Eucalyptus-tree]]. Eucalyptus is easily grown on dirt, grass, or podzol, and the leaves can be harvested with shears. Growing eucalyptus inside an enclosure with animals is easy, and provides a convenient, instant food source.
+* [[Koala]]
 
 # Frugivore
 **Frugivore** combines the Parrot and Frugivore diets from ZAWA: Rebuilt.  
@@ -17,54 +18,23 @@ As of version 1.0.0, there are 6 animals that eat a frugivore diet:
 * [[Coquerel's sifaka]]
 * [[Hornbill]]
 * [[Kakapo]]
-* `REDACTED`
+* [[Macaw]]
 * [[Spider monkey]]
-* `REDACTED`
 
 # Herbivore
 **Herbivore** is for generalist plant eaters: herbivorous animals can eat leaves, fruit, tubers, saplings, and most other plants and plant products. They are fairly easy to feed, and are the least picky of the herbivore diets.  
 As of version 1.0.0, there are 12 animals that eat a herbivore diet:
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
+* [[Asian elephant]]
 * [[Giraffe]]
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
+* [[Sloth]]
 * [[Sumatran orangutan]]
-* `REDACTED`
-
-# Nectivore
-**Nectivore** is for specialists that subsist exclusively on flower nectar and similar products.  
-Nectivore currently goes unused by ZAWA native animals, but is an option that exists in code for addon creators.
-
-# Ruminant
-**Ruminant** is replaces the Grazer diet in ZAWA: Rebuilt.  
-Ruminant animals eat low-value, high fiber plant material. They can also graze on grass blocks, like vanilla sheep.  
-While they may seem difficult to feed on the surface, almost all of ruminants' food needs can be met by proper enclosure building. Zookeepers can plan enclosures with large ungulate animals to be landscaped with grass blocks for grazing, and supplement it with other items.  
-As of version 1.0.0, there are 5 animals that eat a ruminant diet:
-* `REDACTED`
-* `REDACTED`
-* [[Grevy's zebra]]
-* `REDACTED`
-* [[Red kangaroo]]
-
-# Omnivore
-**Omnivore** is for omnivorous animals, which are the most general eaters in the game; and with some exceptions, can eat almost every food item in the game. Omnivores can be fed most animal products, fish, shellfish, insects, eggs, fruit, vegetables and grain. They can also eat some prepared foods, such as cooked meat.  
-Omnivores can eat nearly every food item in the game, but do not get as much food value out of them as more specialized animals do. For example, while [large carnivore](#Large-carnivore) animals get 3.5 shanks (7 points) from raw beef, omnivores only get 2 shanks (4 points).  
-As of version 1.0.0, there are 3 animals that eat an omnivore diet.
-* `REDACTED`
-* `REDACTED`
-* [[Mandrill]]
+* [[Western lowland gorilla]
 
 # Insectivore
 **Insectiviore** is for animals that eat arthropods. Insectivores can eat the item forms of [[ambient]] insects, but the most efficient way to feed them is to farm insects using a set of multiple [[bug boxes|Blocks#Bug-box]].  
 As of version 1.0.0, there are 2 animals that eat an insectivore diet. 
 * [[Giant anteater]]
-* `REDACTED`
+* [[Tree frog]]
 
 # Large carnivore
 **Large carnivore** is primarily by [[big cats|List-of-animals-by-type#feline-and-catlike-animals]] and pack hunters like [[African wild dogs|African-wild-dog]].  
@@ -72,23 +42,38 @@ Animals that use the large carnivore diet are hypercarnivores, and can only eat 
 As of version 1.0.0, there are 8 animals that eat a large carnivore diet.
 * [[African lion]]
 * [[African wild dog]]
-* `REDACTED`
+* [[Cheetah]]
+* [[Komodo dragon]]
 * [[Polar bear]]
 * [[Snow leopard]]
-* `REDACTED`
-* `REDACTED`
-* [[Komodo dragon]]
-* `REDACTED`
+
+# Nectivore
+**Nectivore** is for specialists that subsist exclusively on flower nectar and similar products.  
+Nectivore currently goes unused by ZAWA native animals, but is an option that exists in code for addon creators.
+
+# Omnivore
+**Omnivore** is for omnivorous animals, which are the most general eaters in the game; and with some exceptions, can eat almost every food item in the game. Omnivores can be fed most animal products, fish, shellfish, insects, eggs, fruit, vegetables and grain. They can also eat some prepared foods, such as cooked meat.  
+Omnivores can eat nearly every food item in the game, but do not get as much food value out of them as more specialized animals do. For example, while [large carnivore](#Large-carnivore) animals get 3.5 shanks (7 points) from raw beef, omnivores only get 2 shanks (4 points).  
+As of version 1.0.0, there are 3 animals that eat an omnivore diet.
+* [[Common chimpanzee]]
+* [[Mandrill]]
 
 # Piscivore
 **Piscivore** is used by all toothed cetaceans, such as the `REDACTED` and `REDACTED`, as well as large full-roster fish.  
 Piscivore animals are fish-eating carnivores. With a farm of [[salmon]] or [[cod]], raising enough fish to feed these animals is a mid-game task for most zookeepers.  
 As of version 1.0.0, there are 5 animals that eat a piscivore diet.
-* `REDACTED`
 * [[Emperor penguin]]
 * [[Indian gharial]]
 * [[Orca]]
 * [[Sea lion]]
+
+# Ruminant
+**Ruminant** is replaces the Grazer diet in ZAWA: Rebuilt.  
+Ruminant animals eat low-value, high fiber plant material. They can also graze on grass blocks, like vanilla sheep.  
+While they may seem difficult to feed on the surface, almost all of ruminants' food needs can be met by proper enclosure building. Zookeepers can plan enclosures with large ungulate animals to be landscaped with grass blocks for grazing, and supplement it with other items.  
+As of version 1.0.0, there are 5 animals that eat a ruminant diet:
+* [[Grevy's zebra]]
+* [[Red kangaroo]]
 
 # Scavenger
 **Scavenger** is an extreme generalist carnivore diet. Scavenging animals can eat everything that [large](#Large-carnivore) and [small carnivores](#Small-carnivore) can eat, as well as [fish](#Piscivore), [shellfish](#Shellfish) and [insect](#Insectivore) protein. Unlike these animals, scavengers can also eat waste products such as bones, leather, rabbit feet, and rotten flesh.  
@@ -106,5 +91,3 @@ Animals that use the small carnivore diet are hypercarnivores, and can only eat 
 As of version 1.0.0, there are 4 animals that eat a small carnivore diet.
 * [[Bald eagle]]
 * [[Black footed ferret]]
-* `REDACTED`
-* `REDACTED`
