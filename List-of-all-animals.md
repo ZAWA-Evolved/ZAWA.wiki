@@ -2,13 +2,11 @@
 | --- | --- |
 | <img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/14616e09-465b-49b6-9aa1-3d0fcf5e90a8" width="400px"> | There are several pages listing all available animals in the mod, sorted **by attribute**:<br><br>* [[List of animals by biome]]<br>* [[List of animals by conservation status]]<br>* [[List of animals by region]]<br>* [[List of animals by size]]<br>* [[List of animals by temperament]]<br>* [[List of animals by type]]<br><br>You can also view a list of animals sorted by [[diets]]! |
 
-# List of all animals
+## ZAWA: Evolved full first-release roster
 
 Species variants of animals are listed, but not captive-bred colors.
 
 > Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
-
-## ZAWA: Evolved full first-release roster
 
 * [[Giant panda]]
 * `REDACTED`
