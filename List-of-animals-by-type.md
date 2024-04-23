@@ -4,6 +4,10 @@ Some animals may appear on multiple lists.
 
 Animals from officially supported ZAWA addons are also listed. Animals from Lil' Critters are marked with a cross (†), and animals from ZAWA: Essentials will be marked with an asterisk (*) once released.
 
+### Amphibians
+Soft-skinned, sensitive reptile looking things.
+* [[Tree frog]]
+
 ### Bears
 Short-tailed, big pawed caniform carnivores.
 * [[Giant panda]]
@@ -38,6 +42,7 @@ Large herbivores with branching horns.
 ### Feline and catlike animals
 Cat and cat-adjacent critters.
 * [[African lion]]
+* [[Cheetah]]
 * [Rusty spotted cat](https://github.com/Mnesikos/LilCritters/wiki/Rusty-spotted-cat)†
 * [[Snow leopard]]
 
@@ -50,6 +55,7 @@ Friends with fins.
 * [[Dottyback]]
 * [[Gramma]]
 * [[Marine angelfish]]
+* [[Plecostomus]]
 * [[Salmon]]
 
 ### Invertebrates
@@ -70,6 +76,7 @@ Pals with pouches.
 
 ### Megafauna
 Very big.
+* [[Asian elephant]]
 * [[Giraffe]]
 
 ### Parrots
@@ -83,10 +90,12 @@ Water bears.
 
 ### Primates
 Things with thumbs.
+* [[Common chimpanzee]]
 * [[Coquerel's sifaka]]
 * [[Mandrill]]
 * [[Spider monkey]]
 * [[Sumatran orangutan]]
+* [[Western lowland gorilla]]
 
 ### Reptiles
 Stuff with scales.
@@ -111,8 +120,9 @@ Is it small, furry, and smaller than a bread box?
 
 ### Ungulates and hoofstock
 Homies with hooves.
-* [[Grevy's zebra]]
+* [[Asian elephant]]
 * [[Giraffe]]
+* [[Grevy's zebra]]
 * [Tufted deer](https://github.com/Mnesikos/LilCritters/wiki/Tufted-deer)†
 
 ### Waterbirds
