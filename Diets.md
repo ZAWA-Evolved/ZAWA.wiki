@@ -1,7 +1,6 @@
 # Bamboo
 **Bamboo** is an extreme specialist diet.  
-To feed bamboo specialist animals, the player can grow any of the three types: vanilla minecraft's green bamboo, or ZAWA's yellow or black [[bamboo]].  
-As of version 1.0.0, there are 2 animals that eat a bamboo diet:
+To feed bamboo specialist animals, the player can grow any of the three types: vanilla minecraft's green bamboo, or ZAWA's yellow or black [[bamboo]].
 * [[Giant panda]]
 * [[Red panda]]
 
@@ -13,8 +12,7 @@ To feed eucalyptus specialists, the player will have to find and farm [[eucalypt
 # Frugivore
 **Frugivore** combines the Parrot and Frugivore diets from ZAWA: Rebuilt.  
 Frugivore animals eat fruit, seeds, and grain products. With most early or mid-game farms, zookeepers can feed them using crop seed byproducts. Most animals that use the diet are small birds and primates that have minimal care needs, and can be a good start for new builders.  
-Zookeepers can also grow [[prickly pear|Plants#Prickly-pear-cactus]], which, when harvested with shears, yields edible fruit for animals and players.  
-As of version 1.0.0, there are 6 animals that eat a frugivore diet:
+Zookeepers can also grow [[prickly pear|Plants#Prickly-pear-cactus]], which, when harvested with shears, yields edible fruit for animals and players.
 * [[Coquerel's sifaka]]
 * [[Hornbill]]
 * [[Kakapo]]
@@ -22,8 +20,7 @@ As of version 1.0.0, there are 6 animals that eat a frugivore diet:
 * [[Spider monkey]]
 
 # Herbivore
-**Herbivore** is for generalist plant eaters: herbivorous animals can eat leaves, fruit, tubers, saplings, and most other plants and plant products. They are fairly easy to feed, and are the least picky of the herbivore diets.  
-As of version 1.0.0, there are 12 animals that eat a herbivore diet:
+**Herbivore** is for generalist plant eaters: herbivorous animals can eat leaves, fruit, tubers, saplings, and most other plants and plant products. They are fairly easy to feed, and are the least picky of the herbivore diets.
 * [[Asian elephant]]
 * [[Giraffe]]
 * [[Sloth]]
@@ -31,15 +28,13 @@ As of version 1.0.0, there are 12 animals that eat a herbivore diet:
 * [[Western lowland gorilla]
 
 # Insectivore
-**Insectiviore** is for animals that eat arthropods. Insectivores can eat the item forms of [[ambient]] insects, but the most efficient way to feed them is to farm insects using a set of multiple [[bug boxes|Blocks#Bug-box]].  
-As of version 1.0.0, there are 2 animals that eat an insectivore diet. 
+**Insectiviore** is for animals that eat arthropods. Insectivores can eat the item forms of [[ambient]] insects, but the most efficient way to feed them is to farm insects using a set of multiple [[bug boxes|Blocks#Bug-box]].
 * [[Giant anteater]]
 * [[Tree frog]]
 
 # Large carnivore
 **Large carnivore** is primarily by [[big cats|List-of-animals-by-type#feline-and-catlike-animals]] and pack hunters like [[African wild dogs|African-wild-dog]].  
-Animals that use the large carnivore diet are hypercarnivores, and can only eat raw meat from large prey animals. Feeding many large carnivore animals without a large farm can be difficult.  
-As of version 1.0.0, there are 8 animals that eat a large carnivore diet.
+Animals that use the large carnivore diet are hypercarnivores, and can only eat raw meat from large prey animals. Feeding many large carnivore animals without a large farm can be difficult.
 * [[African lion]]
 * [[African wild dog]]
 * [[Cheetah]]
@@ -53,25 +48,22 @@ Nectivore currently goes unused by ZAWA native animals, but is an option that ex
 
 # Omnivore
 **Omnivore** is for omnivorous animals, which are the most general eaters in the game; and with some exceptions, can eat almost every food item in the game. Omnivores can be fed most animal products, fish, shellfish, insects, eggs, fruit, vegetables and grain. They can also eat some prepared foods, such as cooked meat.  
-Omnivores can eat nearly every food item in the game, but do not get as much food value out of them as more specialized animals do. For example, while [large carnivore](#Large-carnivore) animals get 3.5 shanks (7 points) from raw beef, omnivores only get 2 shanks (4 points).  
-As of version 1.0.0, there are 3 animals that eat an omnivore diet.
+Omnivores can eat nearly every food item in the game, but do not get as much food value out of them as more specialized animals do. For example, while [large carnivore](#Large-carnivore) animals get 3.5 shanks (7 points) from raw beef, omnivores only get 2 shanks (4 points).
 * [[Common chimpanzee]]
 * [[Mandrill]]
 
 # Piscivore
-**Piscivore** is used by all toothed cetaceans, such as the `REDACTED` and `REDACTED`, as well as large full-roster fish.  
-Piscivore animals are fish-eating carnivores. With a farm of [[salmon]] or [[cod]], raising enough fish to feed these animals is a mid-game task for most zookeepers.  
-As of version 1.0.0, there are 5 animals that eat a piscivore diet.
+**Piscivore** is used by all toothed cetaceans, such as the [[orca]], as well as large full-roster fish.  
+Piscivore animals are fish-eating carnivores. With a farm of [[salmon]] or [[cod]], raising enough fish to feed these animals is a mid-game task for most zookeepers.
 * [[Emperor penguin]]
 * [[Indian gharial]]
 * [[Orca]]
 * [[Sea lion]]
 
 # Ruminant
-**Ruminant** is replaces the Grazer diet in ZAWA: Rebuilt.  
+**Ruminant** replaces the grazer diet in ZAWA: Rebuilt.  
 Ruminant animals eat low-value, high fiber plant material. They can also graze on grass blocks, like vanilla sheep.  
-While they may seem difficult to feed on the surface, almost all of ruminants' food needs can be met by proper enclosure building. Zookeepers can plan enclosures with large ungulate animals to be landscaped with grass blocks for grazing, and supplement it with other items.  
-As of version 1.0.0, there are 5 animals that eat a ruminant diet:
+While they may seem difficult to feed on the surface, almost all of ruminants' food needs can be met by proper enclosure building. Zookeepers can plan enclosures with large ungulate animals to be landscaped with grass blocks for grazing, and supplement it with other items.
 * [[Grevy's zebra]]
 * [[Red kangaroo]]
 
@@ -81,13 +73,11 @@ As a trade-off for being extreme generalists, scavenger animals receive less foo
 Scavenger currently goes unused by ZAWA native animals, but is an option that exists in code for addon creators.
 
 # Shellfish
-**Shellfish** is a semi-specialized [piscivores](#Piscivore) diet. Many shellfish eating animals are filter-feeders, but they also eat small crustaceans and aquatic arthropods. With an investment into [[mussel boxes|Blocks#Mussel-box]], maintaining them on a large scale is fairly easy.  
-As of version 1.0.0, there is 1 animal that eats a shellfish diet.
+**Shellfish** is a semi-specialized [piscivores](#Piscivore) diet. Many shellfish eating animals are filter-feeders, but they also eat small crustaceans and aquatic arthropods. With an investment into [[mussel boxes|Blocks#Mussel-box]], maintaining them on a large scale is fairly easy.
 * [[Flamingo]]
 
 # Small carnivore
-**Small carnivore** is used by [[birds of prey|List-of-animals-by-type#birds-of-prey]], many [[reptiles|List-of-animals-by-type#reptiles]] and small mammals like the `REDACTED`.  
-Animals that use the small carnivore diet are hypercarnivores, and can only eat raw meat from small prey. Feeding small carnivores is generally easier than [large carnivores](#Large-carnivore) and can easily be achieved by farming [[brown rats|brown-rat]].  
-As of version 1.0.0, there are 4 animals that eat a small carnivore diet.
+**Small carnivore** is used by [[birds of prey|List-of-animals-by-type#birds-of-prey]], many [[reptiles|List-of-animals-by-type#reptiles]] and small mammals like the [[black footed ferret]].  
+Animals that use the small carnivore diet are hypercarnivores, and can only eat raw meat from small prey. Feeding small carnivores is generally easier than [large carnivores](#Large-carnivore) and can easily be achieved by farming [[brown rats|brown-rat]].
 * [[Bald eagle]]
 * [[Black footed ferret]]
