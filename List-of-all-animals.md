@@ -1,8 +1,24 @@
+The first full release of ZAWA: Evolved will have over **60 entities, and nearly 200 individual animal species** to collect. It's understandable that players may not know where to start with collecting animals for their zoo.
+
+There are several pages listing all available animals in the mod, sorted **by attribute**:
+* [[List of animals by biome]]
+* [[List of animals by conservation status]]
+* [[List of animals by diet|diets]]
+* [[List of animals by region]]
+* [[List of animals by size]]
+* [[List of animals by temperament]]
+* [[List of animals by type]]
+
+# List of all animals
+
 Species variants of animals are listed, but not captive-bred colors.
 
 > Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
 
-## ZAWA: Evolved 1.0.2
+<img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/14616e09-465b-49b6-9aa1-3d0fcf5e90a8" height="600px">
+
+## ZAWA: Evolved full first-release roster
+
 * [[Giant panda]]
 * `REDACTED`
 * [[Indian gharial]]
