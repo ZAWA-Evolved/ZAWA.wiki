@@ -22,14 +22,16 @@ Species variants of animals are listed, but not captive-bred colors.
 * `REDACTED`
 * [[Coquerel's sifaka]]
 * [[Mandrill]]
-* `REDACTED`
-* `REDACTED`
-* `REDACTED`
+* [[Cheetah]]
+* [[Western lowland gorilla]]
+* [[Common chimpanzee]]
 * `REDACTED`
 * [[Grevy's zebra]]
 * [[African wild dog]]
 * `REDACTED`
 * `REDACTED`
+* [[Coquerel's sifaka]]
+* [[Ring-tailed lemur]]
 * [[Koala]]
 * [[Red kangaroo]]
 * [[Kakapo]]
