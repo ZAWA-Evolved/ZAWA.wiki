@@ -1,6 +1,6 @@
-| ZAWA: Evolved Roster ||
+| ZAWA: Evolved Roster | With over **60 entities, and nearly 200 individual animal species** to collect! |
 | --- | --- |
-| <img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/14616e09-465b-49b6-9aa1-3d0fcf5e90a8" width="800px"> | The first full release of ZAWA: Evolved will have over **60 entities, and nearly 200 individual animal species** to collect. It's understandable that players may not know where to start with collecting animals for their zoo. <br><br> There are several pages listing all available animals in the mod, sorted **by attribute**:<br>* [[List of animals by biome]]<br>* [[List of animals by conservation status]]<br>* [[List of animals by region]]<br>* [[List of animals by size]]<br>* [[List of animals by temperament]]<br>* [[List of animals by type]]<br><br>You can also view a list of animals sorted by [[diets]]! |
+| <img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/14616e09-465b-49b6-9aa1-3d0fcf5e90a8" width="400px"> | There are several pages listing all available animals in the mod, sorted **by attribute**:<br><br>* [[List of animals by biome]]<br>* [[List of animals by conservation status]]<br>* [[List of animals by region]]<br>* [[List of animals by size]]<br>* [[List of animals by temperament]]<br>* [[List of animals by type]]<br><br>You can also view a list of animals sorted by [[diets]]! |
 
 # List of all animals
 
