@@ -30,12 +30,18 @@ Ring-tailed lemurs have 4 natural variants: Creek, Turkey, Forester, and Woodinv
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="18%">VARIANT</th>
-    <th width="10%">Baby</th>
+    <th width="20%">Creek</th>
+    <th width="20%">Turkey</th>
+    <th width="20%">Forester</th>
+    <th width="20%">Woodinville</th>
+    <th width="20%">Baby</th>
   </tr>
   <tr>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ad16ef46-2a2d-4de7-acce-daf2446fbc2f"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d50d86d3-28b3-4617-a7cd-e66b58e1747f"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2c351991-2464-47f4-954d-dd515a7f935a"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a3bb4971-255e-4be1-ae88-19a39f913fe0"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d8c0a1cc-8020-4ecc-957b-6ba3d09a1517"></td>
   </tr>
 </table>
 
