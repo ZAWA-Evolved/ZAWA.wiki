@@ -69,6 +69,11 @@ Very big.
 * [[Asian elephant]]
 * [[Giraffe]]
 
+### Musteloids
+Small, carnivorous mammals with similar skulls and teeth.
+* [[Black footed ferret]
+* [[Red panda]]
+
 ### Parrots
 Birds with hooked beaks and weird feet.
 * [[Kakapo]]
@@ -93,7 +98,6 @@ Stuff with scales.
 
 ### Rodents and other small mammals
 Is it small, furry, and smaller than a bread box?
-* [[Black footed ferret]]
 * [[Brown rat]]
 
 ### Ungulates and hoofstock
