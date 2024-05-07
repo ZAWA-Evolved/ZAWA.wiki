@@ -10,7 +10,7 @@ The western lowland gorilla is a [[medium speed|Animal-stats#speed]], [[defensiv
 
 Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and enough darts to subdue an entire group if trying to capture a gorilla. Gorillas can only be caught in [[capture cages|Animal-capture#capture-cage]].
 
-Western lowland gorillas can be tamed with [[omnivore kibble|Animal-stats#kibble]]. 
+Western lowland gorillas can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
 
 ## Care
