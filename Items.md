@@ -39,8 +39,10 @@
 ### [[Gramma]]
 ### [[Honey bee]]
 ### Large meat
+### [[Leafcutter ant]]
 ### [[Marine angelfish]]
 ### Medium meat
+### [[Plecostomus]]
 ### [[Praying mantis]]
 - African praying mantis
 - Chinese praying mantis
