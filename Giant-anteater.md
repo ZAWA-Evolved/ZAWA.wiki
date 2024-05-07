@@ -22,18 +22,22 @@ There are 4 color variants of giant anteater: mealworm, termite, bullet ant, and
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="21%">Mealworm</th>
-    <th width="21%">Termite</th>
-    <th width="21%">Bullet ant</th>
-    <th width="21%">Harvester ant</th>
-    <th width="16%">Baby</th>
+    <th width="40%">Mealworm</th>
+    <th width="40%">Termite</th>
+    <th width="20%">Baby</th>
   </tr>
   <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3768da7b-9636-44fe-b7dc-ce336c3be8a2"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6df15790-d408-42b5-8137-dd717d046dbf"></td>
+    <td rowspan="3"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/cd2af4b0-925d-49b8-8979-1e0a1f129d77"></td>
+  </tr>
+  <tr>
+    <th>Bullet ant</th>
+    <th>Harvester ant</th>
+  </tr>
+  <tr>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a87e8e6c-4461-48bd-9cc3-408e6a79e497"></td>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/aaa95ada-fff6-4ceb-91d5-f090f0590999"></td>
-    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/cd2af4b0-925d-49b8-8979-1e0a1f129d77"></td>
   </tr>
 </table>
 
