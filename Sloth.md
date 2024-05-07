@@ -12,13 +12,13 @@ Sloths can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
 
 ## Care
-Sloths have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts (DAMAGE points) of damage, and drop [[DROP|Items#DROP]] upon death.
+Sloths have 4 hearts (8 points) of health, can deal 0.5 hearts (1 point) of damage, and drop [[small meat|Items#small meat]] and 2 vines upon death.
 
-Sloths are [[SIZE|Animal-stats#size]] animals with <<pint-sized|modest|moderate|high|massive >> food needs. They eat a [[DIET|Diets#DIET]] diet.
+Sloths are [[tiny|Animal-stats#size]] animals with pint-sized food needs. They eat a [[herbivore|Diets#herbivore]] diet.
 
-Sloths can use the [[ENRICHMENTITEM|Items#ENRICHMENTITEM]], and [[ENRICHMENTBLOCK|Blocks#ENRICHMENTBLOCK]] enrichment items.
+Sloths can use the [[rope]], [[climbing vine]], [[tire swing]], [[hanging browse]], and [[scratching post]] enrichment items.
 
-Sloths are a [[FERTILITY fertility|Animal-breeding]] species, and can be bred with **BREEDINGITEM**. As SIZE-sized animals they have a [[gestation time|Animal-breeding#gestation]] of GESTATION ticks, and give birth to LITTERSIZE babies that will take GROWTHTIME minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+Sloths are a [[low fertility|Animal-breeding]] species, and can be bred with **jungle leaves**. As tiny-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 24000 ticks, and give birth to 1 baby that will take 2 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Variants
