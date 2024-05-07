@@ -4,23 +4,23 @@ The **ring-tailed lemur** *(Lemur catta)* is a [[small|List-of-animals-by-size#s
 
 
 ## Spawning and taming
-ANIMALs are a [[RARITY|Animal-stats#rarity]] spawn in [[HABITAT|List-of-animals-by-biome#HABITAT]] biomes. <<They spawn in groups of 4-6.|They spawn alone.>> <<Male and females are equally likely to spawn, and are not sexually dimorphic.|Male ANIMALs are rare, and represent only PERCENT% of wild spawns. Male ANIMALs can be easily identified by DIMORPHISM.>>
+Ring-tailed lemurs are a [[rare|Animal-stats#rarity]] spawn in [[dry forest|List-of-animals-by-biome#dry forest]] biomes. They spawn in groups of 4-6. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The ANIMAL is a [[SPEED|Animal-stats#speed]], [[BEHAVIOR|Animal-stats#BEHAVIOR]] animal. <<ANIMALs display protective behavior, and if one is threatened, all in the area will come to its defense.>> <<They will sprint towards players or threats to attack them and can move very quickly.>>
+The ring-tailed lemur is a [[fast|Animal-stats#speed]], [[timid|Animal-stats#timid]] animal.
 
-<<Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and <<enough darts to subdue an entire group>> if trying to capture a ANIMAL.>> <<ANIMALs are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.|ANIMALs can be caught in [[capture nets|Animal-capture#capture-net]].>>
+Ring-tailed lemurs are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
-ANIMALs can be tamed with [[KIBBLE kibble|Animal-stats#kibble]]. 
+Ring-tailed lemurs can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
 
 ## Care
-ANIMALs have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts (DAMAGE points) of damage, and drop [[DROP|Items#DROP]] upon death.
+Ring-tailed lemurs have 4 hearts (8 points) of health, can deal 0.5 hearts (1 points) of damage, and drop [[small meat|Items#small meat]] upon death.
 
-ANIMALs are [[SIZE|Animal-stats#size]] animals with <<pint-sized|modest|moderate|high|massive >> food needs. They eat a [[DIET|Diets#DIET]] diet.
+Ring-tailed lemurs are [[small|Animal-stats#size]] animals with modest food needs. They eat a [[frugivore|Diets#frugivore]] diet.
 
-ANIMALs can use the [[ENRICHMENTITEM]], [[ENRICHMENTITEM]], and [[ENRICHMENTITEM]] enrichment items.
+Ring-tailed lemurs can use the [[scented ball]], [[tire swing]], [[hanging browse]], [[puzzle feeder]], [[apple ice treat|ice treat]], and [[scratching post]] enrichment items.
 
-ANIMALs are a [[FERTILITY fertility|Animal-breeding]] species, and can be bred with **BREEDINGITEM**. As SIZE-sized animals they have a [[gestation time|Animal-breeding#gestation]] of GESTATION ticks, and <<give birth to LITTERSIZE babies that will take|lay LITTERSIZE egg. Once hatched, baby ANIMALs will take>> GROWTHTIME minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+Ring-tailed lemurs are a [[medium fertility|Animal-breeding]] species, and can be bred with **apples**. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and give birth to 1 baby that will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Variants
