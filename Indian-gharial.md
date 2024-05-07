@@ -1,26 +1,26 @@
-The **Indian gharial** *(SCIENTIFIC)* is a [[SIZE|List-of-animals-by-size#SIZE]] [[TYPE|List-of-animals-by-type#TYPE]]. Native to [[REGION|List-of-animals-by-region#REGION]].
+The **Indian gharial** *(SCIENTIFIC)* is a [[large|List-of-animals-by-size#large]] [[reptile|List-of-animals-by-type#reptiles]]. Native to [[Southern Asia|List-of-animals-by-region#asia]].
 
 With its long, spindly snout and beady eyes, this unique crocodilian is sure to make a splash in any zoo. Grotesque as it may be, the Indian gharial is a relatively docile croc that uses its special long snout to snatch up small fish as it lounges on riverbanks. Threatened by poaching, habitat destruction and overfishing, this peculiar pescatarian needs as much human help as it can get. 
 
 
 ## Spawning and taming
-Indian gharials are a [[RARITY|Animal-stats#rarity]] spawn in [[HABITAT|List-of-animals-by-biome#HABITAT]]. <<They spawn in groups of 4-6 animals.|They spawn alone.>> Male gharials are rare, and represent only PERCENT% of wild spawns. Male gharials can be easily identified by their large size in comparison to females, and a larger bump on the tip of their nose.
+Indian gharials are a [[super rare|Animal-stats#rarity]] spawn in [[fast fresh water|List-of-animals-by-biome#fast-fresh-water]]. They spawn alone. Male and females are equally likely to spawn. Male gharials can be easily identified by their large size in comparison to females, and a larger nose.
 
-The Indian gharial is a [[SPEED|Animal-stats#speed]], [[BEHAVIOR|Animal-stats#defensive]] animal.
+The Indian gharial is a [[slow|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal.
 
-Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts if trying to capture a gharial. Indian gharials can be caught in [[capture nets|Animal-capture#capture-net]]. 
+Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and darts if trying to capture a gharial. Indian gharials can only be caught in [[seine nets|Animal-capture#seine-net]] and  [[capture cages|Animal-capture#capture-cage]]. 
 
-Indian gharials can be tamed with [[KIBBLE kibble|Animal-stats#kibble]]. 
+Indian gharials can be tamed with [[piscivore kibble|Animal-stats#kibble]]. 
 
 
 ## Care
-Indian gharials have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts (DAMAGE points) of damage, and drop [[DROP|Items#DROP]] upon death.
+Indian gharials have 21 hearts (42 points) of health, can deal 2 hearts (4 points) of damage, and drop 2 [[large meat|Items#large-meat]] and 6 leather upon death.
 
-Indian gharials are [[SIZE|Animal-stats#size]] animals with moderate food needs. They eat a [[DIET|Diets#DIET]] diet.
+Indian gharials are [[large|Animal-stats#size]] animals with high food needs. They eat a [[piscivore|Diets#piscivore]] diet.
 
-Indian gharials can use the [[ENRICHMENTITEM|Items#ENRICHMENTITEM]], and [[ENRICHMENTBLOCK|Blocks#ENRICHMENTBLOCK]] enrichment items.
+Indian gharials can use the [[beef ice treat|ice-treat]], [[heat lamp]], [[heat rock]], and [[sprinkler]] enrichment items.
 
-Indian gharials are a [[FERTILITY|Animal-breeding]] fertility species, and can be bred with **BREEDINGITEM**. As SIZE-sized animals they have a [[gestation time|Animal-breeding#gestation]] of GESTATION ticks, and give birth to LITTERSIZE babies that will take GROWTHTIME minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+Indian gharials are a [[low fertility|Animal-breeding]] species, and can be bred with **tropical fish**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and give birth to 4-5 babies that will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Variants
