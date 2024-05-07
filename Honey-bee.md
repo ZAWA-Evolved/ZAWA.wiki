@@ -22,3 +22,18 @@ _(note: exhibit building sections contain a mix of gameplay information and buil
 
 ## Variants
 There are 2 color variants of the honey bee: sugar and spice.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="50%">Sugar</th>
+    <th width="50%">Spice</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8725c4a6-2063-4727-8d9e-8b9af9f52a5c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/dad2c83c-b05f-4ff3-bfb2-ba54f0d7c8f2"></td>
+  </tr>
+</table>
+
+<!-- *Variant images by discord user Gianluca Zanna#0063* -->
