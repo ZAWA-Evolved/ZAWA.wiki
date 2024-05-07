@@ -26,7 +26,7 @@ Zookeepers can also grow [[prickly pear|Plants#Prickly-pear-cactus]], which, whe
 * [[Giraffe]]
 * [[Sloth]]
 * [[Sumatran orangutan]]
-* [[Western lowland gorilla]
+* [[Western lowland gorilla]]
 
 # Insectivore
 **Insectiviore** is for animals that eat arthropods. Insectivores can eat the item forms of [[ambient]] insects, but the most efficient way to feed them is to farm insects using a set of multiple [[bug boxes|Blocks#Bug-box]].
