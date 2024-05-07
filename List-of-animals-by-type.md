@@ -105,3 +105,8 @@ Homies with hooves.
 Birds, but wetter.
 * [[Emperor penguin]]
 * [[Flamingo]]
+
+### Xenarthran
+Placental mammals native to the Americas.
+* [[Giant anteater]]
+* [[Sloth]]
