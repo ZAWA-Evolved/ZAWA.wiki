@@ -17,4 +17,27 @@ Clownfish can be bred with [[shrimp|Items#shrimp]].
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-While the ocellaris, maroon, black saddleback, and tomato color variants can all be found in wild clownfish, only in captive-bred clownfish can you find the domino and black storm color variants! 
+There are 6 variants of clownfish: ocellaris, maroon, black saddleback, tomato, domino, and black storm. Domino and black storm are captive-bred variants.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="16%">Ocellaris</th>
+    <th width="16%">Maroon</th>
+    <th width="16%">Black saddleback</th>
+    <th width="16%">Tomato</th>
+    <th width="16%">Domino</th>
+    <th width="16%">Black storm</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c3cc77c6-d8b7-48eb-a349-e5e4ecf1e257"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ab2f0f04-aa91-4ec1-a460-cda30a79deb1"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e1d0ef1d-f93d-477c-985f-247b19eef405"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2ac5088a-7c1d-489e-b00a-4432d3c69ca8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a47ecf5a-acc8-41e4-ad96-5826e9a09ec9"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3c98d8a8-8e17-45e4-8e9a-52bc3b9119ed"></td>
+  </tr>
+</table>
+
+*Variant images by discord user Gianluca Zanna#0063*
