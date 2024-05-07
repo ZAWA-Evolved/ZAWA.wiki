@@ -54,6 +54,7 @@ Friends with fins.
 Cute or creepy? It depends on who you ask!
 * [[Butterfly]]
 * [[Honey bee]]
+* [[Leafcutter ant]]
 * [[Praying mantis]]
 * [[Scorpion]] 
 * [[Tarantula]]
