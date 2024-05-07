@@ -63,6 +63,8 @@ Western lowland gorillas have 3 natural variants: sterling, britannia, and tarni
   <tr>
     <th scope="row">♀</th>
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/34f301dc-6227-422b-ada0-81a041621b98"></td>
+    <td> </td>
+    <td> </td>
   </tr>
 </table>
 
