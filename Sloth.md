@@ -28,12 +28,31 @@ Sloths are a [[low fertility|Animal-breeding]] species, and can be bred with **j
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="18%">VARIANT</th>
-    <th width="10%">Baby</th>
+    <th colspan="2" width="33%">Pygmy three-toed</th>
+    <th colspan="2" width="33%">Brown-throated</th>
+    <th colspan="2" width="33%">Maned three-toed</th>
   </tr>
   <tr>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/dbddf553-ad0f-4048-ae26-68e44ae61428"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ba8a2dd0-1a3b-4f88-bfd5-c5551c6daaf9"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1d8e2fe1-8ad4-43ee-8263-0170fb59553d"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2625bbf2-dd9e-40ef-aef2-303bc13e82f6"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/970dd18c-4a24-486e-9bf0-aab371771f50"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/64ac6dc8-9159-4c66-9412-7d092a16e869"></td>
+  </tr>
+
+  <tr>
+    <th colspan="2" width="33%">Pale-throated</th>
+    <th colspan="2" width="33%">Hoffman's two-toed</th>
+    <th colspan="2" width="33%">Linnaeus's two-toed</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b0bf7fe2-8fba-4645-ab8e-8fff34d0cf41"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e6d6b4f8-5ef7-4dcf-9af1-50907a54cb7b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a1c3b3fe-1076-4a2d-9400-1d17d71531af"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/41288c82-08d9-4737-aca2-716f57dce999"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/90a0fb6b-e5b5-4113-afd1-444b4ad5175f"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/713b1f33-2778-4c21-94d6-6fc995c2e009"></td>
   </tr>
 </table>
 
