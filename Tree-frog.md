@@ -1,24 +1,24 @@
-The **tree frog** *(SCIENTIFIC)* is a [[SIZE|List-of-animals-by-size#SIZE]] [[TYPE|List-of-animals-by-type#TYPE]]. Native to [[REGION|List-of-animals-by-region#REGION]].
+The **tree frog** is a [[tiny|List-of-animals-by-size#tiny]] [[amphibian|List-of-animals-by-type#Amphibians]]. Native [[worldwide|List-of-animals-by-region#widespread-over-several-continents]].
 
 
 ## Spawning and taming
-Tree frogs are a [[RARITY|Animal-stats#rarity]] spawn in [[HABITAT|List-of-animals-by-biome#HABITAT]]. <<They spawn in groups of 4-6 animals.|They spawn alone.>> <<Male and females are equally likely to spawn, and are not sexually dimorphic.|Male ANIMALs are rare, and represent only PERCENT% of wild spawns. Male ANIMALs can be easily identified by DIMORPHISM.>>
+Tree frogs are a [[common|Animal-stats#rarity]] spawn in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] biomes. They spawn in groups of 3-4. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The tree frog is a [[SPEED|Animal-stats#speed]], [[BEHAVIOR|Animal-stats#BEHAVIOR]] animal.
+The tree frog is a [[medium speed|Animal-stats#speed]], [[neutral|Animal-stats#neutral]] animal.
 
-Tree frogs can be caught in [[capture nets|Animal-capture#capture-net]]. 
+Tree frogs are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
-Tree frogs can be tamed with [[KIBBLE kibble|Animal-stats#kibble]]. 
+Tree frogs can be tamed with [[insectivorekibble|Animal-stats#kibble]]. 
 
 
 ## Care
-Tree frogs have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts (DAMAGE points) of damage, and drop [[DROP|Items#DROP]] upon death.
+Tree frogs have 2 hearts (4 points) of health, can deal 0.5 hearts (1 points) of damage, and drop 1 slimeball upon death.
 
-Tree frogs are [[SIZE|Animal-stats#size]] animals with moderate food needs. They eat a [[DIET|Diets#DIET]] diet.
+Tree frogs are [[tiny|Animal-stats#size]] animals with pint-sized food needs. They eat an [[insectivore|Diets#insectivore]] diet.
 
-Tree frogs can use the [[ENRICHMENTITEM|Items#ENRICHMENTITEM]], and [[ENRICHMENTBLOCK|Blocks#ENRICHMENTBLOCK]] enrichment items.
+Tree frogs can use the [[heat lamp]], [[climbing vine]], and [[sprinkler]] enrichment items.
 
-Tree frogs are a [[FERTILITY|Animal-breeding]] fertility species, and can be bred with **BREEDINGITEM**. As SIZE-sized animals they have a [[gestation time|Animal-breeding#gestation]] of GESTATION ticks, and <<give birth to LITTERSIZE babies that will take|lay LITTERSIZE egg. Once hatched, baby ANIMALs will take>> GROWTHTIME minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+Tree frogs are a [[medium fertility|Animal-breeding]] species, and can be bred with **leafcutter ants**. As tiny-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 24000 ticks, and lay 4-5 eggs. Once hatched, baby tree frogs will take 2 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Variants
