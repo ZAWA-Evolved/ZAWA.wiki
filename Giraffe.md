@@ -49,6 +49,3 @@ Three species of giraffe are represented: reticulated giraffe, Masai giraffe, no
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7114e8ba-cf44-4f4f-9711-10fb8ec31c3f" width="150px"></td>
   </tr>
 </table>
-
-
-*Variant images by discord user Gianluca Zanna#0063*
