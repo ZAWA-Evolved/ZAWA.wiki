@@ -36,6 +36,7 @@ Big, fat, hairless hippos that live in the ocean.
 Cat and cat-adjacent critters.
 * [[African lion]]
 * [[Cheetah]]
+* [[Red panda]]
 * [[Snow leopard]]
 
 ### Fish
@@ -99,6 +100,7 @@ Stuff with scales.
 
 ### Rodents and other small mammals
 Is it small, furry, and smaller than a bread box?
+* [[Black footed ferret]]
 * [[Brown rat]]
 
 ### Ungulates and hoofstock
