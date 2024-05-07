@@ -4,27 +4,27 @@ The **western lowland gorilla** *(Gorilla gorilla gorilla)* is a [[large|List-of
 
 
 ## Spawning and taming
-Western lowland gorillas are a [[RARITY|Animal-stats#rarity]] spawn in [[HABITAT|List-of-animals-by-biome#HABITAT]] biomes. <<They spawn in groups of 4-6.|They spawn alone.>> <<Male and females are equally likely to spawn, and are not sexually dimorphic.|Male ANIMALs are rare, and represent only PERCENT% of wild spawns. Male ANIMALs can be easily identified by DIMORPHISM.>>
+Western lowland gorillas are a [[super rare|Animal-stats#rarity]] spawn in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] biomes. They spawn in groups of 2-4. Male gorillas are rare, and represent only 25% of wild spawns. Male gorillas can be easily identified by their large size compared to females.
 
-The ANIMAL is a [[SPEED|Animal-stats#speed]], [[BEHAVIOR|Animal-stats#BEHAVIOR]] animal. <<ANIMALs display pack behavior, and if one is threatened, all in the area will come to its defense.>> <<They will sprint towards players or threats to attack them and can move very quickly.>>
+The western lowland gorilla is a [[medium speed|Animal-stats#speed]], [[defensive|Animal-stats#defensive]] animal. Gorillas display protective behavior, and if one is threatened, all in the area will come to its defense.
 
-<<Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and <<enough darts to subdue an entire group>> if trying to capture a ANIMAL.>> <<ANIMALs are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.|ANIMALs can be caught in [[capture nets|Animal-capture#capture-net]].>>
+Keepers should be sure to bring a [[tranquilizer gun|Animal-capture#tranquilizer-gun]] and enough darts to subdue an entire group if trying to capture a gorilla. Gorillas can only be caught in [[capture cages|Animal-capture#capture-cage]].
 
-Western lowland gorillas can be tamed with [[KIBBLE kibble|Animal-stats#kibble]]. 
+Western lowland gorillas can be tamed with [[omnivore kibble|Animal-stats#kibble]]. 
 
 
 ## Care
-Western lowland gorillas have HEALTH hearts (HEALTH points) of health, can deal DAMAGE hearts (DAMAGE points) of damage, and drop [[DROP|Items#DROP]] upon death.
+Western lowland gorillas have 17 hearts (34 points) of health, can deal 5 hearts (10 points) of damage, and drop 3 [[medium meat|Items#medium meat]] upon death.
 
-Western lowland gorillas are [[SIZE|Animal-stats#size]] animals with <<pint-sized|modest|moderate|high|massive >> food needs. They eat a [[DIET|Diets#DIET]] diet.
+Western lowland gorillas are [[large|Animal-stats#size]] animals with high food needs. They eat a [[herbivore|Diets#herbivore]] diet.
 
-Western lowland gorillas can use the [[ENRICHMENTITEM|Items#ENRICHMENTITEM]], and [[ENRICHMENTBLOCK|Blocks#ENRICHMENTBLOCK]] enrichment items.
+Western lowland gorillas can use the [[boomer ball]], [[scented ball]], [[tire swing]], [[hanging browse]], [[puzzle feeder]], and [[apple ice treat|ice treat]] enrichment items.
 
-Western lowland gorillas are a [[FERTILITY fertility|Animal-breeding]] species, and can be bred with **BREEDINGITEM**. As SIZE-sized animals they have a [[gestation time|Animal-breeding#gestation]] of GESTATION ticks, and <<give birth to LITTERSIZE babies that will take|lay LITTERSIZE egg. Once hatched, baby ANIMALs will take>> GROWTHTIME minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+Western lowland gorillas are a [[medium fertility|Animal-breeding]] species, and can be bred with **jungle leaves**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and give birth to 1 baby that will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Variants
-Western lowland gorillas have VARIANTS natural variants: VARIANTS. <<CAPTIVE, a DESCRIPTION variant, is a captive-bred color and does not spawn naturally.>> These are in-game color variants, not real subspecies!
+Western lowland gorillas have 3 natural variants: sterling, britannia, and tarnish. Leucistic, a mostly white variant, is a captive-bred color and does not spawn naturally. These are in-game color variants, not real subspecies!
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
 
