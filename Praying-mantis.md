@@ -17,4 +17,27 @@ Praying mantises can be bred with [[mealworms|Items#mealworm]].
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
-There are six species of praying mantis represented in ZAWA Evolved: African mantis, Chinese mantis, devil’s flower mantis, European mantis, ghost mantis, and orchid mantis.
+There are six species of praying mantis represented in ZAWA Evolved: Chinese mantis, orchid mantis, European mantis, African mantis, devil’s flower mantis, and ghost mantis.
+
+<!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
+
+<table style="table-layout:fixed;">
+  <tr>
+    <th width="16%">Chinese</th>
+    <th width="16%">Orchid</th>
+    <th width="16%">European</th>
+    <th width="16%">African</th>
+    <th width="16%">Devil's flower</th>
+    <th width="16%">Ghost</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/45f11124-73f1-49e1-b5ae-2cbb210f4491"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/da4f7eff-3511-4d09-8e01-addc8f65d0ab"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e8130569-d400-488f-9227-5e681502340c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/30efbab2-4e2f-4c84-b005-e6a6f3aa166d"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/194744ea-69bf-44fc-b376-bfd851fdf3f2"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/41f7675b-5d14-4628-8b48-ba0b3bafbfd9"></td>
+  </tr>
+</table>
+
+*Variant images by discord user Gianluca Zanna#0063*
