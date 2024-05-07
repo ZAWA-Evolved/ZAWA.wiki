@@ -30,12 +30,25 @@ Common chimpanzees have 5 natural variants: Linnaeus, Goodall, Darwin, Galen, an
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="18%">VARIANT</th>
-    <th width="10%">Baby</th>
+    <th width="33%">Linnaeus</th>
+    <th width="33%">Goodall</th>
+    <th width="33%">Darwin</th>
   </tr>
   <tr>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/0fa775e8-47bf-4b2a-b6e9-968ed3ce76b8"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b10c785e-e37f-415b-86d4-33c2133adc2f"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/47f567be-69c5-44d9-9ae5-2e2cfdd04e64"></td>
+  </tr>
+
+  <tr>
+    <th width="33%">Galen</th>
+    <th width="33%">Jenner</th>
+    <th width="33%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9ce2a4ef-708f-4ce5-a0b6-70402576cd4c"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c9fba7e4-828a-4396-9442-7d2975bb828f"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b7c35c63-7c8c-413e-8e66-2466d8ec5e2b"></td>
   </tr>
 </table>
 
