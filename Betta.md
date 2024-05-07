@@ -4,7 +4,7 @@ Bettas are [[ambient|Animal-stats#size]] freshwater fish that live in shallow st
 ## Spawning and taming
 Bettas are [[rare|Animal-stats#rarity]] spawn in ponds, lakes and other water features in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They only spawn alone or in groups of 2.
 
-As ambient, [[territorial|Animal-stats#temperament]] animals, they can be [[picked up|Animal-capture#bare-hand-capture]], however it would be unsafe to handle them with your bare hands so bring along a pair of [[handling gloves|handling glove]]. They can also be safely picked up in a bucket.
+As ambient, [[territorial|Animal-stats#temperament]] animals, attempting to [[pick them up|Animal-capture#bare-hand-capture]] will be considered as an attack and they will begin to deal damage to the player. It is recommended to bring along a pair of [[handling gloves|handling glove]], or use a [[slingshot net|Items#slingshot-net]] instead. While dangerous, fortunately they are [[slow|Animal-stats#speed]]. They can also be safely picked up in a bucket.
 
 Bettas cannot be tamed, but are still perfect for your exhibits anyways! As [[slow|Animal-stats#speed]] speed animals, it should be an easy feat.
 
