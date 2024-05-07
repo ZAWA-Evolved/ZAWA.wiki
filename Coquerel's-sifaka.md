@@ -33,13 +33,15 @@ Coquerel's sifakas have 3 natural variants: Chris, Martin, and Jovian. These are
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="18%">VARIANT</th>
-    <th width="10%">Baby</th>
+    <th width="26%">Chris</th>
+    <th width="26%">Martin</th>
+    <th width="26%">Jovian</th>
+    <th width="22%">Baby</th>
   </tr>
   <tr>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ebb912dc-7250-48d9-9611-13bab07f4979"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e02ce4c0-4f89-4a5e-9424-7cff8018eba6"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1c9d5ebc-37a1-4b4b-8c1b-bef208d2c001"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/5eeeafed-6e81-4286-a0af-c58d680aa126"></td>
   </tr>
 </table>
-
-<!-- *Variant images by discord user Gianluca Zanna#0063* -->
