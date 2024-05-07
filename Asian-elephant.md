@@ -30,7 +30,7 @@ Asian elephants live in small family groups, and keepers should be ready to hous
 
 Because of their size, their social nature, and their natural tendency to roam for miles each day, Asian elephant exhibits need to be open-aired and expansive. Keepers who can't provide this, or meet the massive food needs of several elephants, should work on building up farms and block resources before attempting to keep elephants.
 
-As a mostly peaceful forest-dwelling animal, mixed species exhibits with Asian elephants may be doable. Housing small primates or ringneck parrots with elephants can be done safely. Junglefowl can also clean up spilled feed and prevent [[rodent]] infestations.  
+As a mostly peaceful forest-dwelling animal, mixed species exhibits with Asian elephants may be doable. Housing small primates or ringneck parrots with elephants can be done safely. Junglefowl can also clean up spilled feed and prevent rodent infestations.  
 
 While elephants do not jump or climb fences, visitors might. Building strong, tall fences, or inaccessible moats and pits, to keep unwanted attention away from them is a necessity.
 
