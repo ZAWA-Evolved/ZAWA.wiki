@@ -23,9 +23,9 @@ There are four color variants of orca: Type A, Type B, Type C, and Type D. These
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="33%">Type A</th>
-    <th width="33%">Type B</th>
-    <th width="30%">Baby</th>
+    <th width="37%">Type A</th>
+    <th width="37%">Type B</th>
+    <th width="26%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
