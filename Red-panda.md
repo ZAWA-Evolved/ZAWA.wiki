@@ -30,13 +30,17 @@ Red pandas have 4 natural variants: ceylon, rooibos, oolong, and matcha. These a
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="18%">VARIANT</th>
-    <th width="10%">Baby</th>
+    <th width="20%">Ceylon</th>
+    <th width="20%">Rooibos</th>
+    <th width="20%">Oolong</th>
+    <th width="20%">Matcha</th>
+    <th width="16%">Baby</th>
   </tr>
   <tr>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/bbbc5c09-c2b9-4b4a-a857-49eef85e324a"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9476b9cc-ccc7-45c4-9620-d59e1bc075b1"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/71b795fb-5d54-4b28-9bb8-ec55bdf3c197"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/a6c0ab44-d233-44bc-96b8-78edf4db52db"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4e2a5a73-2082-4e1e-b618-618ac7f3e944"></td>
   </tr>
 </table>
-
-<!-- *Variant images by discord user Gianluca Zanna#0063* -->
