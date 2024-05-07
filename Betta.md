@@ -1,13 +1,21 @@
-
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
 Bettas are [[ambient|Animal-stats#size]] freshwater fish that live in shallow streams, canals, and rice paddies. They have a specialized organ called a "labyrinth," and they can breathe oxygen directly from the air. 
 
+
 ## Spawning and taming
+Bettas are [[rare|Animal-stats#rarity]] spawn in ponds, lakes and other water features in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They only spawn alone or in groups of 2.
+
+As ambient, [[territorial|Animal-stats#temperament]] animals, they can be [[picked up|Animal-capture#bare-hand-capture]], however it would be unsafe to handle them with your bare hands so bring along a pair of [[handling gloves|handling glove]]. They can also be safely picked up in a bucket.
+
+Bettas cannot be tamed, but are still perfect for your exhibits anyways! As [[slow|Animal-stats#speed]] speed animals, it should be an easy feat.
+
 
 ## Care
+Bettas have 1 hearts (2 points) of health, can deal 0.5 hearts (1 points) of damage, and drop [[raw betta|Items#betta]] upon death.
 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+As ambient animals, they do not need specialized care.
+
+Bettas can be bred with **termites**.
+
 
 ## Variants
-While only *Betta splendens*, *Betta hendra*, *Betta macrostoma*, *Betta ruilans* and *Betta browni* can appear in the wild, you can breed wild species for lots of colorful domestic color and fin types. 
+There are 6 species variants of betta: *Betta splendens*, *Betta hendra*, *Betta macrostoma*, *Betta ruilans*, *Betta mahachaiensis*, and *Betta brownorum*. The remaining 10 (koi plakat, blue veiltail, purple veiltail, black dragon plakat, pastel plakat, red veiltail, black crowntail, white veiltail, gold plakat, and green plakat) are captive-bred only variants that will not spawn in the wild.
