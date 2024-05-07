@@ -55,5 +55,3 @@ Sloths are a [[low fertility|Animal-breeding]] species, and can be bred with **j
     <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/713b1f33-2778-4c21-94d6-6fc995c2e009"></td>
   </tr>
 </table>
-
-<!-- *Variant images by discord user Gianluca Zanna#0063* -->
