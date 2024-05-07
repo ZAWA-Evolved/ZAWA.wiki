@@ -28,13 +28,45 @@ Tree frogs are a [[medium fertility|Animal-breeding]] species, and can be bred w
 
 <table style="table-layout:fixed;">
   <tr>
-    <th width="18%">VARIANT</th>
-    <th width="10%">Baby</th>
+    <th width="20%">Red-eyed</th>
+    <th width="20%">Panamanian golden</th>
+    <th width="20%">Cuban</th>
+    <th width="20%">Clown</th>
+    <th width="20%">Gray's</th>
   </tr>
   <tr>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7722ace2-46e9-41dc-b56e-f091d472c102"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/20699dba-afc5-4eba-8d14-8cfe4c6d802b"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4085269c-e81f-48fb-b1a5-3c8638dbe68e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/4ad30110-7a4a-44d4-8746-8ca1ba7001c4"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9bcd1cc6-5a42-4958-8104-2cba69c7b007"></td>
+  </tr>
+
+  <tr>
+    <th width="20%">White's</th>
+    <th width="20%">Vietnamese mossy</th>
+    <th width="20%">Splendid leaf</th>
+    <th width="20%">Glass</th>
+    <th width="20%">Magnificent</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/1597d14a-7b90-4d93-83dc-2b5ffa1ac455"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/270412d7-a852-4fca-a7e2-5a3ed3003d79"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/719fd5d5-9e5a-4bb7-bf82-4b4d5c84f501"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/f8f0b3cc-f52f-438f-8210-80466bff2698"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6755444f-4424-494c-a892-87b3fb873354"></td>
+  </tr>
+
+  <tr>
+    <th width="20%">Pacific</th>
+    <th width="20%">Rufous foam nest</th>
+    <th width="20%">Amazon milk</th>
+    <th width="20%">Baby</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/9786c6da-b9d1-47b5-ad0e-10573f78a41d"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/08465b7f-9729-4794-81a3-d66032d209b5"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ae97d8c0-f1bf-4cd1-8366-8b04a2319aef"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e5250802-01ac-429e-af5c-19ced38304d8"></td>
   </tr>
 </table>
-
-<!-- *Variant images by discord user Gianluca Zanna#0063* -->
