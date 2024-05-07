@@ -31,17 +31,38 @@ Western lowland gorillas have 3 natural variants: sterling, britannia, and tarni
 <table style="table-layout:fixed;">
   <tr>
     <th></th>
-    <th width="25%">VARIANT</th>
+    <th width="25%">Sterling</th>
+    <th width="25%">Britannia</th>
+    <th width="25%">Tarnish</th>
     <th width="25%">Baby</th>
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src=""></td>
-    <td rowspan="2"><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3ceba50a-e797-4bac-90fd-8f00a60e8a60"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/5eac305c-ba83-46be-bb4b-89437a6dfc0e"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/ffa69852-fab8-4604-8d1d-d58e28f76733"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c4dac656-240f-4e2c-83d9-6d414925508a"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b973c719-ab17-489c-aa35-5091cb7cd3a0"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/c551e482-3c30-4498-b95e-4e0a94c78021"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/019e76da-a6a5-45a6-bad3-44e5b3e13361"></td>
+  </tr>
+
+  <tr>
+    <th></th>
+    <th width="25%">Leucistic</th>
+    <th width="25%">Baby</th>
+  </tr>
+  <tr>
+    <th scope="row">♂</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/42c2dd19-0178-4cb7-9fff-073753369df5"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3988e84e-bfea-4a6f-b1f6-388ceecd2234"></td>
+  </tr>
+  <tr>
+    <th scope="row">♀</th>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/34f301dc-6227-422b-ada0-81a041621b98"></td>
   </tr>
 </table>
 
