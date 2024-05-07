@@ -17,6 +17,7 @@ Zookeepers can also grow [[prickly pear|Plants#Prickly-pear-cactus]], which, whe
 * [[Hornbill]]
 * [[Kakapo]]
 * [[Macaw]]
+* [[Ring-tailed lemur]]
 * [[Spider monkey]]
 
 # Herbivore
