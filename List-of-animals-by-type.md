@@ -88,6 +88,7 @@ Things with thumbs.
 * [[Common chimpanzee]]
 * [[Coquerel's sifaka]]
 * [[Mandrill]]
+* [[Ring-tailed lemur]]
 * [[Spider monkey]]
 * [[Sumatran orangutan]]
 * [[Western lowland gorilla]]
