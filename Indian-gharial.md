@@ -37,15 +37,15 @@ Indian gharials have 5 natural variants: jig, treble, siwash, aberdeen, and kahl
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6c663a4d-fa8a-41b5-a97b-b1ca9e34efe3"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/12cb3eb4-4196-4cbf-882d-b6a98fb81b05"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8034ead3-5039-4970-b4d7-aa825eb6443e"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/09aeb1eb-3112-490c-ba9a-754c23fd24ab"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/02e0720f-39d3-4d29-8924-00a863702115"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d809cc70-cef4-4f5c-b9e8-55b489285e59"></td>
   </tr>
 
   <tr>
@@ -56,13 +56,13 @@ Indian gharials have 5 natural variants: jig, treble, siwash, aberdeen, and kahl
   </tr>
   <tr>
     <th scope="row">♂</th>
-    <td><img src=""></td>
-    <td><img src=""></td>
-    <td rowspan="2"><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/09834cd2-7248-4639-8f62-460afffa88f2"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7eae92ba-de89-4890-9161-ccc8894f80cf"></td>
+    <td rowspan="2"><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e81ff030-71fb-402b-9c66-82b1846fa2b5"></td>
   </tr>
   <tr>
     <th scope="row">♀</th>
-    <td><img src=""></td>
-    <td><img src=""></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/46ec9a2d-4aad-4178-a8ad-5fc2918eb58a"></td>
+    <td><img src="https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/6dcf6c3a-b10b-4265-b809-a0bbde48e9b7"></td>
   </tr>
 </table>
