@@ -106,7 +106,7 @@ Birds, but wetter.
 * [[Emperor penguin]]
 * [[Flamingo]]
 
-### Xenarthran
+### Xenarthran mammals
 Placental mammals native to the Americas.
 * [[Giant anteater]]
 * [[Sloth]]
