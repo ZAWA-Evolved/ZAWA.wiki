@@ -1,14 +1,14 @@
-The **sloth** *(SCIENTIFIC)* is a [[SIZE|List-of-animals-by-size#SIZE]] [[TYPE|List-of-animals-by-type#TYPE]]. Native to [[REGION|List-of-animals-by-region#REGION]].
+The **sloth** is a [[tiny|List-of-animals-by-size#tiny]] [[xenarthran mammal|List-of-animals-by-type#Xenarthran mammals]]. Native to [[Central South America|List-of-animals-by-region#South America]].
 
 
 ## Spawning and taming
-Sloths are a [[RARITY|Animal-stats#rarity]] spawn in [[HABITAT|List-of-animals-by-biome#HABITAT]] biomes. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
+Sloths are an [[uncommon|Animal-stats#rarity]] spawn in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] (pygmy three-toed, pale-throated, Hoffman's two-toed) and [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (brown-throated, maned three-toed, Linnaeus's two-toed) biomes. They spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
-The ANIMAL is a [[SPEED|Animal-stats#speed]], [[BEHAVIOR|Animal-stats#BEHAVIOR]] animal. <<Sloths display pack behavior, and if one is threatened, all in the area will come to its defense.>> <<They will sprint towards players or threats to attack them and can move very quickly.>>
+The sloth is a [[slow|Animal-stats#speed]], [[neutral|Animal-stats#neutral]] animal.
 
 Sloths are one of the least difficult animals to capture. Once found, they can be picked up and moved with ease by the player without any tranquilizing or extra items.
 
-Sloths can be tamed with [[KIBBLE kibble|Animal-stats#kibble]]. 
+Sloths can be tamed with [[herbivore kibble|Animal-stats#kibble]]. 
 
 
 ## Care
