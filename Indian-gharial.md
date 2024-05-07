@@ -20,7 +20,7 @@ Indian gharials are [[large|Animal-stats#size]] animals with high food needs. Th
 
 Indian gharials can use the [[beef ice treat|ice-treat]], [[heat lamp]], [[heat rock]], and [[sprinkler]] enrichment items.
 
-Indian gharials are a [[low fertility|Animal-breeding]] species, and can be bred with **tropical fish**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and give birth to 4-5 babies that will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
+Indian gharials are a [[low fertility|Animal-breeding]] species, and can be bred with **tropical fish**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and lay 4-5 eggs. Once hatched, baby gharials will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
 
 ## Variants
