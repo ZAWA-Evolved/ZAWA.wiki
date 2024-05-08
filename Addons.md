@@ -2,6 +2,6 @@
 If you want to create an addon for ZAWA, you have come to the right place! Creating an addon allows you to basically piggyback off existing ZAWA: Evolved code; however, it is still recommended to **have a basic knowledge and understanding of the Java language** beforehand. [[Get started creating an addon|Creating-addons]]!
 
 ## List of Addons
-- [Essentials](https://github.com/kmfisk/ZAWA-Essentials/wiki), by [[fisk|Credits#fisk]], focuses on adding [[parrot|List-of-animals-by-type#parrots]] species, as well as enrichment and decor.
+- [Essentials](https://github.com/kmfisk/ZAWAEssentials/wiki), by [[fisk|Credits#fisk]], focuses on adding [[parrot|List-of-animals-by-type#parrots]] species, as well as enrichment and decor.
 - [Lil' Critters](https://github.com/Mnesikos/LilCritters/wiki), by [[Mnesikos|Credits#Mnesikos]], focuses on adding [[small animal|List-of-animals-by-type#rodents-and-other-small-animals]] species to add more ambiance to your zoos.
 - [Wonders of the World](https://github.com/HelloCrossy/WondersOfTheWorld/wiki), by [[HelloCrossy|Credits#HelloCrossy]], showcases not only icons of various global ecosystems, but also dives into the hidden gems that are barely in the limelight of modern media.
