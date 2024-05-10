@@ -1,3 +1,6 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/b28ba4aa-b9cc-4235-a5be-641b0df859ec)
+_(image by ondranik)_
+
 Hornbills are large, omnivorous birds, with several species across Africa and Asia. They fit a very similar ecological niche to South American toucans, with large beaks that can grab far-hanging fruit and forage. Just like many other exotic birds, hornbills are frequent victims of the exotic animal trade, and are also endangered by palm oil deforestation. Evolved will have five species of Asian hornbill, two of which are sexually dimorphic.
 
 ## Spawning and taming
