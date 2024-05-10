@@ -1,4 +1,4 @@
-**<p align="center"> This page is a work in progress! </p>**
+Giraffes are a large species of hoof-stock found across Africa. 4 species, these giants are a zoo staple, found in almost every large and small scale AZA & BIAZA zoo. Similar to other African savannah species, the giraffe unfortunately falls fate to the poaching trade & habitat destruction, with multiple species listed as "endangered".
 
 ## Spawning and taming
 Giraffes are [[uncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] (reticulated, masai and southern) and [[dry savanna|List-of-animals-by-biome#wet savanna]] (northern) biomes. They always spawn in herds of 3-5 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
@@ -20,8 +20,18 @@ Giraffes are a [[high|Animal-breeding]] fertility species, and can be bred with 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
+Giraffes are a key example of group animals - herds of up to 14 are a sight on the savannah, and are shown in similar sized family herds within zoos and safari parks.
+
+Players should be building exhibits large enough to house a group, with space for other hoofstock as well. In the wild, Giraffes share the savannah with a multitude of species - this may be replicated within player zoos: with zebra, antelope, rhinos, wildebeest and even vultures being kept alongside them, a form of interspecies enrichment, benefitting both giraffe and other animals.
+
+[Zebras](https://github.com/ZAWA-Evolved/ZAWA/wiki/Grevy's-zebra) need a similar amount of space, similar landscaping, and are large enough to not be bullied. Relying on space availability, larger, multi species exhibits are a great idea for these guys. Giraffes do not jump or climb fences, however fences are essential for a safe environment. 
+
+Giraffes are herbivorous animals, trees and grasses are necessary for a functional enclosure, however in most zoos, raised feeders, which can be made from ZAWA original blocks like [Rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Rope), [Scratching Posts](https://github.com/ZAWA-Evolved/ZAWA/wiki/Scratching-post), [Wall Forages](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#animal-feeders) & [Wall Bowls](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#animal-feeders)!
+
+Giving giraffes & other exhibit sharers lots of tall grass to hide in can improve their confidence. Grass, tall grass, [Johnson grass](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#johnson-grass) and [Elephant grass](https://github.com/ZAWA-Evolved/ZAWA/wiki/Plants#elephant-grass) are all good options, but should be placed to not block visitors' line of sight. Shelter needs to be large enough to contain the herd comfortably, and usually offer not just visibility for visitors & shelter, but open up opportunities to display other smaller species within, such as [Ring Tailed Lemurs](https://github.com/ZAWA-Evolved/ZAWA/wiki/Ring-tailed-lemur) & [African Lake Cichlids](https://github.com/ZAWA-Evolved/ZAWA/wiki/African-lake-cichlid).
+
 ## Variants
-Three species of giraffe are represented: reticulated giraffe, Masai giraffe, northern giraffe, and southern giraffe. 
+Three species of giraffe are represented: Reticulated giraffe, Masai giraffe, Northern giraffe, and Southern giraffe. 
 
 
 <!-- html table docs: https://www.w3schools.com/html/html_tables.asp -->
