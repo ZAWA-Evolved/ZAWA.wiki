@@ -30,6 +30,7 @@ Be warned, all indoor and outdoor facilities (both of which are necessary for th
 
 Primarily arboreal animals, trees and foliage are essential for development, and opportunities for hanging and climbing can be replicated artificially or naturally. Water & Food should be applied in more creative ways, as these are animals with higher intelligence compared to some others - however keeper and visitor safety is essential for a functioning orangutan complex. 
 
+While Sumatran Orangutanns can tolerate heat, they don't do well in the cold. Keepers in temperate climates should have all shelter heat regulated in case the summer sun or cold snow gets to be too much.
 
 ## Variants
 There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, and tangerine. These are in-game color variants, not real subspecies.
