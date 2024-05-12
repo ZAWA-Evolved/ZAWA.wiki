@@ -1,3 +1,6 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/a6519b80-c939-4fd0-a22a-22d2d5660556)
+_(image by ondranik)_
+
 ## Spawning and taming
 Giant anteaters are [[rare|Animal-stats#rarity]] spawns in [[dry grassland|List-of-animals-by-biome#dry grassland]] biomes. They always spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
