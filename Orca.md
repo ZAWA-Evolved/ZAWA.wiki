@@ -1,3 +1,6 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/ae7d3c4d-24dc-445e-97c1-22bc55b5ceda)
+_(image by ondranik)_
+
 ## Spawning and taming
 Orcas are [[rare|Animal-stats#rarity]] spawns in [[pelagic ocean|List-of-animals-by-biome#pelagic ocean]] biomes. They spawn in pods of 3-4 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
