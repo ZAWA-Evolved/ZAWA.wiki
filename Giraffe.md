@@ -1,3 +1,7 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/64f5a650-e680-41fc-8164-f4ad589a6408)
+_(image by ondranik)_
+
 Giraffes are a large species of hoof-stock found across Africa. 4 species, these giants are a zoo staple, found in almost every large and small scale AZA & BIAZA zoo. Similar to other African savannah species, the giraffe unfortunately falls fate to the poaching trade & habitat destruction, with multiple species listed as "endangered".
 
 ## Spawning and taming
