@@ -1,3 +1,7 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/5afe5f5c-193d-453f-8ee2-fe87ed2ecb49)
+_(image by ondranik)_
+
 The **Asian elephant** is a [[giant|List-of-animals-by-size#giant]] [[megafauna|List-of-animals-by-type#megafauna]] animal. Native to [[India and Southeast Asia|List-of-animals-by-region#asia]], they are closely related to the African bush elephant and have similar care needs.
 
 In real life, Asian elephants are the smaller, but no less intelligent, major species of elephant. Elephants have been a novelty in zoos, collections, circuses and even as war animals for millennia, but modern animal research shows that they are much more complex animals than once thought.
