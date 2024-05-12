@@ -1,3 +1,6 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/be7b690f-4143-4420-ab62-4096939994b0)
+_(image by ondranik)_
+
 These frisky, fat feathered friends are native to New Zealand, and due to their docile nature, they are very vulnerable to invasive predators. There are less than 250 kakapos left alive today, and they are all heavily monitored by scientists and conservationists.
 
 ## Spawning and taming
