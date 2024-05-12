@@ -22,7 +22,7 @@ Sumatran orangutans are a [[high|Animal-breeding]] fertility species, and can be
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
-One of our closest living relatives, Orangutans are Great Apes. Similar to other Great Apes, they live in family groups, consisting of multiple individuals, mostly females & juveniles.
+One of our closest living relatives, Sumatran Orangutans are Great Apes. Similar to other Great Apes, they live in family groups, consisting of multiple individuals, mostly females & juveniles.
 
 Players should aim to build a decently sized enclosure, with plenty of climbing space for these arboreal animals. They should be kept in medium-sized family group and it is suggested to keep an individual male. Opportunities for enrichment and arboreal enrichment can be achieved through creative use of [Rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Rope), [Scratching Posts](https://github.com/ZAWA-Evolved/ZAWA/wiki/Scratching-post), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Hanging-browse) & [Tire Swings](https://github.com/ZAWA-Evolved/ZAWA/wiki/Tire-swing). In the case of Interspecies Enrichment, Sumatran Orangutans are known to share with species such as Lar Gibbon, Asian Short Clawed Otters & Malayan Tapir.
 
