@@ -19,6 +19,18 @@ Sumatran orangutans can use the [[scented ball|Items#scented ball]], [[rope|Item
 
 Sumatran orangutans are a [[high|Animal-breeding]] fertility species, and can be bred with a **melon block**. As medium-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 56000 ticks, and give birth to 1 infant that will take 4 2/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
+## Exhibit building
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+
+One of our closest living relatives, Orangutans are Great Apes. Similar to other Great Apes, they live in family groups, consisting of multiple individuals, mostly females & juveniles.
+
+Players should aim to build a decently sized enclosure, with plenty of climbing space for these arboreal animals. They should be kept in medium-sized family group and it is suggested to keep an individual male. Opportunities for enrichment and arboreal enrichment can be achieved through creative use of [Rope](https://github.com/ZAWA-Evolved/ZAWA/wiki/Rope), [Scratching Posts](https://github.com/ZAWA-Evolved/ZAWA/wiki/Scratching-post), [Hanging Browse](https://github.com/ZAWA-Evolved/ZAWA/wiki/Hanging-browse) & [Tire Swings](https://github.com/ZAWA-Evolved/ZAWA/wiki/Tire-swing). In the case of Interspecies Enrichment, Sumatran Orangutans are known to share with species such as Lar Gibbon, Asian Short Clawed Otters & Malayan Tapir.
+
+Be warned, all indoor and outdoor facilities (both of which are necessary for these orange apes!) must be secured, as orangutans are notorious escape artists.
+
+Primarily arboreal animals, trees and foliage are essential for development, and opportunities for hanging and climbing can be replicated artificially or naturally. Water & Food should be applied in more creative ways, as these are animals with higher intelligence compared to some others - however keeper and visitor safety is essential for a functioning orangutan complex. 
+
+
 ## Variants
 There are four color variants of Sumatran orangutan: orange, lemon, grapefruit, and tangerine. These are in-game color variants, not real subspecies.
 
