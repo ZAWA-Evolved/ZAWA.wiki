@@ -1,3 +1,7 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/6e75ddc2-5b2a-47db-991c-618d51952932)
+_(image by ClimbableChunky)_
+
 The **African lion** is a [[large|List-of-animals-by-size#large]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[sub-saharan Africa|List-of-animals-by-region#africa]], lions are the only cat species that lives and hunts in large social groups. 
 
 In real life, African lions are one of two extant species: its cousin, the Asiatic lion, has an incredibly limited and threatened population, and another, the barbary lion, is extinct. 
