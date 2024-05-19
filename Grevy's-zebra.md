@@ -1,3 +1,7 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/5277b726-be67-472f-9e89-d2a5178b5590)
+_(image by ClimbableChunky)_
+
 **Grevy's zebra** is a [[large|List-of-animals-by-size#large]] [[ungulate|List-of-animals-by-type#ungulates-and-hoofstock]] animal. Native to [[sub-saharan Africa|List-of-animals-by-region#africa]], Grevy's zebra is the largest living equine species. 
 
 In real life, zebras are occasionally preyed on by African leopards, African lions, and other large African predators. They live in small herds of 5-10 during the dry season, comprised of several females, their young, and immature stallions.
