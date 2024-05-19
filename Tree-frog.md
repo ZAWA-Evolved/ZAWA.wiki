@@ -1,3 +1,7 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/480d65ef-12d5-4e2b-9808-74c1cd44932a)
+_(Image By ClimbableChunky)_
+
 The **tree frog** is a [[tiny|List-of-animals-by-size#tiny]] [[amphibian|List-of-animals-by-type#Amphibians]]. Native [[worldwide|List-of-animals-by-region#widespread-over-several-continents]].
 
 
