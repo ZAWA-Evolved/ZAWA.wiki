@@ -1,3 +1,7 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/360de3b6-b38d-4476-889b-3a61c5e96602)
+_(image by ClimbableChunky)_
+
 ## Spawning and taming
 Polar bears are [[super rare|Animal-stats#rarity]] spawns in [[coastal tundra|List-of-animals-by-biome]] biomes. They always spawn alone. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
