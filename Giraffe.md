@@ -2,7 +2,9 @@
 ![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/64f5a650-e680-41fc-8164-f4ad589a6408)
 _(image by ondranik)_
 
-Giraffes are a large species of hoof-stock found across Africa. 4 species, these giants are a zoo staple, found in almost every large and small scale AZA & BIAZA zoo. Similar to other African savannah species, the giraffe unfortunately falls fate to the poaching trade & habitat destruction, with multiple species listed as "endangered".
+Giraffes are a [[large|List-of-animals-by-size#large]] species of hoof-stock found across [[Africa|List-of-animals-by-region#africa]].
+
+With 4 newly classified species, these giants are a zoo staple, found in almost every large and small scale AZA & BIAZA zoo. Similar to other African savannah species, the giraffe unfortunately falls fate to the poaching trade & habitat destruction, with multiple species listed as "endangered".
 
 ## Spawning and taming
 Giraffes are [[uncommon|Animal-stats#rarity]] spawns in [[wet savanna|List-of-animals-by-biome#wet savanna]] (reticulated, masai and southern) and [[dry savanna|List-of-animals-by-biome#wet savanna]] (northern) biomes. They always spawn in herds of 3-5 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
