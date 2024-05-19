@@ -1,3 +1,6 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/346f0373-f779-4fef-9ef2-a6aad7c1cda3)
+_(image by ClimbableChunky)_
 The **snow leopard** is a [[medium|List-of-animals-by-size#medium]] [[felid|List-of-animals-by-type#feline-and-catlike-animals]]. Native to [[mountainous regions of east Asia|List-of-animals-by-region#asia]].
 
 
