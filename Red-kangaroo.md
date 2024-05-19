@@ -1,3 +1,7 @@
+
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/b7314a8e-d266-429d-b0a5-585510fbf177)
+_(image by ClimbableChunky)_
+
 The **red kangaroo** is a [[medium-sized|List-of-animals-by-size#medium]] [[marsupial|List-of-animals-by-type#marsupials]]. Native to [[Australia|List-of-animals-by-region#australia]], the kangaroo is a common symbol of the country and its unique fauna.
 
 In real life, red kangroos are herd-dwelling herbivores that occupy a similar ecological niche to [[deer|List-of-animals-by-type#deer-and-cervid-animals]]. This massive macropod is the largest mammal native to Australia. Red kangaroos roam and graze in large herds. Male kangaroos are a lot bigger than the gray-brown females.
