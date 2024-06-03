@@ -35,7 +35,6 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[African wild dog]]
 * `REDACTED`
 * `REDACTED`
-* [[Coquerel's sifaka]]
 * [[Ring-tailed lemur]]
 * [[Koala]]
 * [[Red kangaroo]]
