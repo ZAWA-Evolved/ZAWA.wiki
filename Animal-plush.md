@@ -34,7 +34,7 @@ One eagle plush can be crafted with **1x Bamboo, 3x White Wool, 4x Brown Wool, a
 | String +<br>White Wool +<br>Brown Wool +<br>Yellow Wool | ![](https://i.imgur.com/1QAArkj.png) |
 
 
-### Elephant plush
+## Elephant plush
 > _Africa or Asia is where I live!_  
 _I gotta say, I’m pretty massive!_  
 _Afraid of mice? Now that’s not true!_  
@@ -55,7 +55,7 @@ One flamingo plush can be crafted with **1x Bamboo, 1x Black Wool, 2x Yellow Woo
 | String +<br>Black Wool +<br>Yellow Wool +<br>Pink Wool | ![](https://i.imgur.com/yySCF7W.png) |
 
 
-### Gaur plush
+## Gaur plush
 > _I’m big and brown, but I can be black too!_  
 _Grass and shrubs is what I love to chew!_  
 _Both females and males have upturned horns!_  
@@ -81,7 +81,7 @@ One giraffe plush can be crafted with **1x Bamboo, 4x Yellow Wool and 4x Orange 
 | String +<br>Yellow Wool +<br>Orange Wool | ![](https://i.imgur.com/Z8Wj9KN.png) |
 
 
-### Gorilla plush
+## Gorilla plush
 This plush is the soft, cuddly counterpart of the [Western lowland gorilla.]()
 
 One gorilla plush can be crafted with **1x Bamboo, 1x Gray Wool, and 7x Black Wool.**
@@ -205,14 +205,14 @@ One penguin plush can be crafted with **1x Bamboo, 1x Yellow Wool, 1x Orange Woo
 | String +<br>Yellow Wool +<br>Orange Wool +<br>Black Wool +<br>White Wool | ![](https://i.imgur.com/6NgffoB.png) |
 
 
-### Polar bear plush
-This plush is the soft, cuddly counterpart of the [polar bear.]()
+## Polar bear plush
+This plush is the soft, cuddly counterpart of the [[polar bear]].
 
 One polar bear plush can be crafted with **1x Bamboo, 1x Black Wool and 7x White Wool.**
 
 
-### Red panda plush
-This plush is the soft, cuddly counterpart of the [red panda.]()
+## Red panda plush
+This plush is the soft, cuddly counterpart of the [[red panda]].
 
 One red panda plush can be crafted with **1x Bamboo, 1x White Wool, 3x Red Wool and 4x Black Wool.**
 
