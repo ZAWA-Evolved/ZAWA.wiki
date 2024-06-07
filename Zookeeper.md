@@ -1,6 +1,7 @@
 **<p align="center">While this NPC is released, it isn't fully functional. Hang tight, we're working on it!<p align="center">**
 <p align="center">Right now the Zookeeper spawns and has trades and can technically be "hired" but does not do any tasks!</p>
 <br>
+
 **Zookeepers** are NPCs that can be hired by the player to perform zoo husbandry tasks. They are versatile helpers in both animal keeping and zoo maintenance, and can even be assigned to give other players items or speak dialogue for multiplayer servers.
 
 Zookeepers have 10 hearts (20 health points) just like the player.
@@ -93,9 +94,7 @@ When ordered to **stay**, zookeepers will stand at their current position and no
 ## Customization
 Once hired, zookeepers can be customized.
 
-Like with zoo animals in the [[data book]], zookeepers can be named in their GUI. Players should give zookeepers nice, normal names, because they will show up in world chat. 
-
-They have a GUI slot where a **dye** can be placed. This will change their uniform color to any of the **16 unique themed colors.** Zookeeper uniforms match the themes of the [[zoo cart]].
+A zookeeper's uniform color can be changed to any of the **16 unique themed colors** by giving it to them via right-click. Zookeeper uniforms match the themes of the [[zoo cart]].
 
 Players can also obtain, and dye, matching [[zookeeper uniforms|zookeeper-uniform]].
 
