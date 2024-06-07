@@ -4,7 +4,7 @@ When placed by the player, the zoo cart can be ridden with a right click. It is 
 
 Zoo carts can also be used for storage and item transportation. When shift-right clicked, they have a 48-item (double chest) inventory. This can allow players to move large quantities of food, building blocks, or animal nets across a map or a large zoo build with ease.
 
-It cannot be crafted, and must be traded from Master-level [[zookeeper|NPCs#Zookeeper]] NPCs.
+It can be traded from [[zookeeper|NPCs#Zookeeper]] NPCs as well as crafted, though is rather expensive.
 
 ## Customization
 Like with animal species variants, players can pick what color of zoo cart they would like by holding down **shift** and right-clicking until the color they would like shows up. Zoo carts match [[zookeeper uniforms|zookeeper uniform]].
