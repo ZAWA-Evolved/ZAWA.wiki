@@ -18,9 +18,9 @@ Species variants of animals are listed, but not captive-bred colors.
 * `REDACTED`
 * [[Asian elephant]]
 * [[Hornbill]] (great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, yellow-billed hornbill)
-* `REDACTED`
+* [[Gaur]]
 * [[Snow leopard]]
-* `REDACTED`
+* [[Common hippopotamus]]
 * [[African lion]]
 * `REDACTED`
 * [[Giraffe]] (northern, Masai, reticulated, southern)
