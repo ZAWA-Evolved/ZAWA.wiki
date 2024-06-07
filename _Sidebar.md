@@ -24,6 +24,7 @@
 - [[Capture cage|Animal-capture#capture-cage]]
 - [[Decorative blocks|Blocks#decorative-blocks]]
 - [[Enrichment blocks|Blocks#enrichment-blocks]]
+- [[Hydroponics table]]
 - [[Incubator]]
 - [[Plush|Animal-plush]]
 
