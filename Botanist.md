@@ -1,6 +1,6 @@
-**Botanists** are NPCs that can help keepers obtain and maintain plants and gardens for their zoo.
+**Botanists** are villagers that can help keepers obtain and maintain plants and gardens for their zoo.
 
-Botanists seek shelter indoors at night. Like other NPCs, they can use doors, but not gates or trapdoors.
+Botanists seek shelter indoors at night. Like other villagers, they can use doors, but not gates or trapdoors.
 
 Botanists appear as kind old gardeners, and are able to sell their plant growing and maintenance services to players.
 
