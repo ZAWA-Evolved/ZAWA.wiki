@@ -6,7 +6,7 @@
 
 Zookeepers have 10 hearts (20 health points) just like the player.
 
-2-5 zookeepers can spawn with a **research post** structure. Research posts can generate in plains, savanna, jungle, extreme hills and taiga biomes. Zookeepers can spawn in 1 of 8 textures, and can even be further customized with dyes. Zookeepers, like animals, can be named in their GUI without the use of a name tag.
+((COMING SOON 2-5 zookeepers can spawn with a **research post** structure. Research posts can generate in plains, savanna, jungle, extreme hills and taiga biomes.)) For now, zookeepers spawn similarly to wandering traders! Zookeepers can spawn in 1 of 4 textures, and can even be further customized with [[keeper uniforms|zookeeper-uniform]].
 
 Zookeepers seek shelter indoors at night. Players should consider building shelter buildings in or around exhibits where they plan on housing zookeepers.
 
