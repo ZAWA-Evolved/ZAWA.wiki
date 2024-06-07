@@ -6,11 +6,11 @@
 
 Zookeepers have 10 hearts (20 health points) just like the player.
 
-((COMING SOON 2-5 zookeepers can spawn with a **research post** structure. Research posts can generate in plains, savanna, jungle, extreme hills and taiga biomes.)) For now, zookeepers spawn similarly to wandering traders! Zookeepers can spawn in 1 of 4 textures, and can even be further customized with [[keeper uniforms|zookeeper-uniform]].
+<!-- 2-5 zookeepers can spawn with a **research post** structure. Research posts can generate in plains, savanna, jungle, extreme hills and taiga biomes. -->As of now, zookeepers spawn similarly to wandering traders! Zookeepers can spawn in 1 of 4 textures, and can even be further customized with [[keeper uniforms|zookeeper-uniform]].
 
-Zookeepers seek shelter indoors at night. Players should consider building shelter buildings in or around exhibits where they plan on housing zookeepers.
+<!-- Zookeepers seek shelter indoors at night. Players should consider building shelter buildings in or around exhibits where they plan on housing zookeepers.
 
-Like villager NPCs, zookeepers can open and close doors. They cannot, however, use gates or trapdoors.
+Like villager NPCs, zookeepers can open and close doors. They cannot, however, use gates or trapdoors. -->
 
 Zookeepers will never be attacked by animals, even wild or unhappy tamed animals. Their secret is, presumably, their [[keeper uniforms|zookeeper-uniform]].
 
