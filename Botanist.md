@@ -1,5 +1,3 @@
-**<p align="center">While this NPC has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
 **Botanists** are NPCs that can help keepers obtain and maintain plants and gardens for their zoo.
 
 Botanists seek shelter indoors at night. Like other NPCs, they can use doors, but not gates or trapdoors.
