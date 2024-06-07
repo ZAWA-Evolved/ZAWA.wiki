@@ -1,5 +1,3 @@
-**<p align="center">While this vehicle has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
-
 The **zoo cart** is a utility vehicle.
 
 When placed by the player, the zoo cart can be ridden with a right click. It is approximately as fast as the fastest horse mobs, and can drive up 1-block slopes.
@@ -9,7 +7,7 @@ Zoo carts can also be used for storage and item transportation. When shift-right
 It cannot be crafted, and must be traded from Master-level [[zookeeper|NPCs#Zookeeper]] NPCs.
 
 ## Customization
-Like with animal species variants, players can pick what color of zoo cart they would like by holding down **shift** and right-clicking until the color they would like shows up. Zoo carts match [[zookeeper|NPCs#Zookeeper]] NPCs and `REDACTED`.
+Like with animal species variants, players can pick what color of zoo cart they would like by holding down **shift** and right-clicking until the color they would like shows up. Zoo carts match [[zookeeper uniforms|zookeeper uniform]].
 
 * The **default** zoo cart is green and yellow with a "ZOO" flag.
 * The **black** zoo cart is black, orange, yellow and blue with a sulfur-crested cockatoo logo.
