@@ -2,7 +2,7 @@
 *(image by Arzher)*
 
 ## Spawning and taming
-Macaws are [[common|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] (scarlet, green-winged, blue and gold, chestnut-fronted), [[dry rainforest|List-of-animals-by-biome#dry rainforest]] (hyacinth, red-shouldered), [[dry forest|List-of-animals-by-biome#dry forest]] (spix, military, blue-throated) biomes. They always spawn in flocks of 1-4 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
+Macaws are [[common|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] (scarlet, green-winged, blue and gold, chestnut-fronted), [[dry rainforest|List-of-animals-by-biome#dry rainforest]] (hyacinth, red-fronted), [[dry forest|List-of-animals-by-biome#dry forest]] (spix, military, blue-throated) biomes. They always spawn in flocks of 1-4 animals. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
 The macaw is a [[fast|Animal-stats#speed]], [[neutral|Animal-stats#temperament]] animal; they are wary of the player and will flee from them on sight until cornered or captured. 
 
@@ -17,8 +17,18 @@ Macaws can use the [[perching blocks|Items#perching blocks]], [[scented ball|Ite
 
 Macaws are a [[low|Animal-breeding]] fertility species, and can be bred with **melon seeds**. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and lay 1-3 eggs. Their chicks will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
+## Exhibit building
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+
+Macaws are presumably one of the easiest species to build for, being “just a bird” - in actuality, it's quite the contrary! Macaws require a multitude of items and opportunities to thrive in a captive habitat. Unfortunately, Macaws fall victim to the exotic pet trade, so the player may choose to dedicate additional time to educating the visitor about the horrors of the exotic pet trade, and even feature their Macaws as “rescues”. 
+
+Macaws are great birds for interspecies enrichment opportunities - They can thrive with many ZAWA & Addon animals, including the [Giant Anteater](https://github.com/ZAWA-Evolved/ZAWA/wiki/Giant-anteater), Hawk Headed Parrot, [Guinea Pig](https://github.com/Mnesikos/LilCritters/wiki/Guinea-pig) & [Spider Monkey](https://github.com/ZAWA-Evolved/ZAWA/wiki/Spider Monkey). It's always a wonderful sight to see a flock of macaws in a large “rainforest dome” alongside a plethora of South American Animals. However, the player must ensure that space requirements and opportunities to fly and forage are essential as well.
+
+Keepers should ensure the birds have access to plenty of enrichment and an array of nesting opportunities: [branches](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#branch), [vines](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#climbing-vine) and [perches](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#perching-stand) are great enrichment opportunities for Macaws and other birds that share the habitat. Many keepers also choose to use the [Pedestal Feeders](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#animal-feeders) as a source of food and water for their macaws, however items such as the [Wall Bowl](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#animal-feeders) are generally a good idea.
+
+
 ## Variants
-There are nine species of macaw represented in ZAWA Evolved: scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, and red-shouldered macaw. 
+There are nine species of macaw represented in ZAWA Evolved: scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, and red-fronted macaw. 
 
 All species variants can be found in the wild.
 
@@ -71,7 +81,7 @@ All species variants can be found in the wild.
     <th></th>
     <th width="33%">Chestnut fronted</th>
     <th width="33%">Blue-throated</th>
-    <th width="33%">Red-shouldered</th>
+    <th width="33%">Red-fronted</th>
   </tr>
   <tr>
     <th scope="row">Adult</th>
