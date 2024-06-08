@@ -31,10 +31,12 @@
 ### [[Items]]
 - [[Animal data book]]
 - [[Animal drops|Items#animal-drops]]
+- [[Baby formula]]
 - [[Capture net|Animal-capture#capture-net]]
 - [[Food items|Items#feeder-items]]
 - [[Handling glove]]
 - [[Net gun and slingshot net|Animal-capture#slingshot-net]]
+- [[Release form]]
 - [[Target stick]]
 - [[Tranquilizer gun and dart|Animal-capture#tranquilizer-gun]]
 
