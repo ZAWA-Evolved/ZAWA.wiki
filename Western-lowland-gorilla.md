@@ -1,4 +1,5 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/314dc6da-2772-4c5c-9743-69074b52ca25)
+_(image by: ondranik)_
 
 The **western lowland gorilla** *(Gorilla gorilla gorilla)* is a [[large|List-of-animals-by-size#large]] [[primate|List-of-animals-by-type#primates]]. Native to [[central Africa|List-of-animals-by-region#africa]].
 
