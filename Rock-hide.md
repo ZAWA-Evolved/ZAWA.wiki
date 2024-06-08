@@ -5,6 +5,7 @@ Rock hides are small, decorative structures that spawn in the overworld. They ap
 When broken, each block has a 10% chance to yield 1-4 [[feeder shellfish|Mussel-box]] by default, and a fortune enchanted tool increases that chance.
  - Blackstone rock hides drop **mussels.**
  - Cobblestone rock hides drop **clams.**
+ - River stone rock hides drop **mussels.**
  - Sandstone rock hides drop **shrimp.**
 
 Rock hides can be placed in animal exhibits to create realistic hiding places, climbing structures, and nests. They can be **waterlogged**. [[Aquatic plants|Plants#Aquatic-plants]] can be placed on them.
