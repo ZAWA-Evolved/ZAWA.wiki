@@ -18,6 +18,17 @@ Polar bears can use the [[boomer ball|Items#boomer ball]], [[scented ball|Items#
 
 Polar bears are a [[low|Animal-breeding]] fertility species, and can be bred with **salmon**. As large-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 72000 ticks, and give birth to 1-2 cubs that will take 6 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
+## Exhibit building
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+
+Of the ZAWA 1.0 roster, Polar Bears are one of the most difficult species to build for, only really behind the [Orca](https://github.com/ZAWA-Evolved/ZAWA/wiki/Orca)! Guidelines and exhibits for Polar Bears are messy, but the general gist is that space, enrichment and diversity of exhibit are of key importance.
+
+Polar Bears are a very large and [[carnivorous|Animal-stats#large carnivore diet]] species, therefore it is advised not to keep other mammals alongside them, however ambient species, like the ZAWA [Salmon](https://github.com/ZAWA-Evolved/ZAWA/wiki/Salmon) or [Cod](https://github.com/ZAWA-Evolved/ZAWA/wiki/Cod) can work well in bathing pools. On the other hand, Predator & Prey exhibits, when there is an unseen (but still present!) barrier between a predator and prey exhibit, can work extremely well for these bears, with their prey primarily consisting of seals.
+
+When it comes to the exhibit itself, it is advised to keep polar bears in groups of up to 3 or 4, however it is important that the space requirements are met. It is advised to have multiple exhibits for the bears, to allow for separation due to violence or breeding between the bears. Furthermore, it is essential to have a water source for these bears, along with adequate shelter - water sources need to be large enough to fit the bears comfortably, and sometimes underwater viewing for visitors can work extremely well. 
+
+Similarly to the main enclosure, shelter must be adequate for all bears, as well as for separation from each other. Indoor viewing for bears is something the player may choose to build for the bears, however safety for visitors and staff is of essential importance! Finally, polar bears need to be provided with enrichment, of which can take the form of the [[Boomer Ball|Items#boomer ball]], [[Scented Ball|Items#scented ball]], [[Scratching Post|Items#scratching post]], [[Snow Spray|Items#snow spray], and [[Beef Ice Treat|Items#beef ice treat]].
+
 ## Variants
 Polar bears have three in-game color variants: vanilla, butter pecan, and french vanilla.
 
