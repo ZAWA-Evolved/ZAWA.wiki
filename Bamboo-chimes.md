@@ -2,7 +2,7 @@
 
 
 
-A bamboo chime can be crafted with **2x string, 1x oak slab & 4x Black, Yellow or Green bamboo.**
+A bamboo chime can be crafted with **2x string, 1x oak slab & 4x black, yellow or green bamboo.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
