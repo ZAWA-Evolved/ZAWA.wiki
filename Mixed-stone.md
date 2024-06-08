@@ -10,11 +10,11 @@ Mixed stone can be crafted into every type of building block, as well as **Mossy
 | --- | --- | --- | --- |
 | <img src="https://media.discordapp.net/attachments/954857218187075644/972259157807869982/file_9.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972259158223097856/file_11.png" width="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972259158017589318/file_10.png" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/972264617957027910/file_16.png" height="200px"> |
 
-16 mixed stone can be crafted with **6x Granite and 3x Sandstone.**
+16 mixed stone can be crafted with **6x Granite and 3x Gravel.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Granite +<br>Sandstone | ![](https://i.imgur.com/qlsZdG7.png) |
+| Granite +<br>Gravel| ![mixed stone](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/2dd46ed3-3496-466e-8661-58319a412d7a) |
 
 
 
@@ -26,7 +26,7 @@ Eight mixed mossy stone can be crafted with **8x Mixed Stone and 1x Vine.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Mixed Stone +<br>Vine | ![](https://i.imgur.com/UFDPv7w.png) |
+| Mixed Stone +<br>Vine | ![mossy mixed stone](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d697336c-d120-42d5-a500-47c8b2da0734) |
 
 
 
