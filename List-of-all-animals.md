@@ -23,7 +23,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Common hippopotamus]]
 * [[African lion]]
 * `REDACTED`
-* [[Giraffe]] (northern, Masai, reticulated, southern)
+* [[Giraffe]] (northern, masai, reticulated, southern)
 * `REDACTED`
 * [[Coquerel's sifaka]]
 * [[Mandrill]]
