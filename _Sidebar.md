@@ -39,6 +39,7 @@
 - [[Release form]]
 - [[Target stick]]
 - [[Tranquilizer gun and dart|Animal-capture#tranquilizer-gun]]
+- [[Zoo cart]]
 
 ### [[Advancements]]
 
