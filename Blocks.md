@@ -208,6 +208,7 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 ### [[Rock hide]]
 - Blackstone rock hide
 - Cobblestone rock hide
+- River stone rock hide
 - Sandstone rock hide
 
 ### [[Rotting log]]
