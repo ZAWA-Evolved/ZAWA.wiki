@@ -2,11 +2,13 @@
 
 ## Tools and helpful items
 ### [[Animal data book]]
+### [[Baby formula]]
 ### [[Capture cage|Animal-capture#capture-cage]]
 ### [[Capture net|Animal-capture#capture-net]]
 ### [[Handling glove]]
 ### [[Motor boat]]
 ### [[Net launcher|Animal-capture#slingshot-net]]
+### [[Release form]]
 ### [[Seine net|Animal-capture#seine-net]]
 ### [[Slingshot net|Animal-capture#slingshot-net]]
 ### [[Target stick]]
