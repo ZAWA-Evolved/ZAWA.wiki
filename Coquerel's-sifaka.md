@@ -1,4 +1,5 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/6e91726b-815f-4e73-9a24-b413dfc83288)
+_(image by: ondranik)_
 
 The **Coquerel's sifaka** *(Propithecus coquereli)* is a [[small|List-of-animals-by-size#small]] [[primate|List-of-animals-by-type#Primates]]. Native to [[Madagascar|List-of-animals-by-region#africa]].
 
