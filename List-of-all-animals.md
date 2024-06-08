@@ -39,7 +39,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Koala]]
 * [[Red kangaroo]]
 * [[Kakapo]]
-* [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-shouldered macaw)
+* [[Macaw]] (scarlet macaw, green-winged macaw, hyacinth macaw, military macaw, spix macaw, blue and gold macaw, chestnut fronted macaw, blue-throated macaw, red-fronted macaw)
 * `REDACTED`
 * `REDACTED`
 * [[Sloth]] (pygmy three-toed sloth, brown-throated sloth, maned three-toed sloth, pale-throated sloth, Hoffman's two-toed sloth, Linnaeus two-toed sloth)
