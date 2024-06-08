@@ -1,4 +1,5 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/66b4537e-edec-4f6b-b340-8f8eadbe8a14)
+_(image by: ondranik)_
 
 The **ring-tailed lemur** *(Lemur catta)* is a [[small|List-of-animals-by-size#small]] [[primate|List-of-animals-by-type#primates]]. Native to [[Madagascar|List-of-animals-by-region#africa]].
 
