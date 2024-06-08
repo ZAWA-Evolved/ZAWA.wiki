@@ -16,6 +16,18 @@ Flamingos can use the [[sprinkler|Items#sprinkler]] enrichment item.
 
 Flamingos are a [[high|Animal-breeding]] fertility species, and can bred with [[mussels|Items#mussels]]. As small-sized animals they have a [[gestation time|Animal-breeding#gestation]] of 40000 ticks, and lay 1 egg. Their chicks will take 3 1/3 minecraft days to [[reach adulthood|Animal-breeding#growth-times]].
 
+## Exhibit building
+_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
+
+Flamingos are a Zoo Staple - commonly found at a Zoo Entrance, or in an Africa Section, these guys are actually found in South & North America too!
+
+Exhibits should be built to house a large group of flamingos, from anywhere between 10-100 can be found in US & UK zoos! In the wild, flamingos cohabitate  with a multitude of aquatic, semi aquatic and terrestrial animals, including the [Common Hippopotamus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Common-hippopotamus), Giant Otters, Tapirs - as well as various species of waterfowl! However, it is important to note that some species of bird, and especially the Common Hippopotamus, can cause a threat to the birds and their nests.
+
+When building for flamingos, there is a very specific list of features essential for these stunning birds - A water source being arguably the most important, as flamingos rely on sources similar to these for their krill-based diet, of which gives them their pink colouration! Additionally, flamingos need access to adequate shelter, especially if kept in multi-species exhibits, as they both need a form of escape and protection from the aforementioned dangers presented by species such as [Common Hippopotamus](https://github.com/ZAWA-Evolved/ZAWA/wiki/Common-hippopotamus) and to nest in peace. 
+
+It is also important to provide adequate enrichment for the flamingos, this can be achieved by using the [Sprinkler](https://github.com/ZAWA-Evolved/ZAWA/wiki/Blocks#sprinkler) enrichment item.
+
+
 ## Variants
 There are six species of flamingo represented in ZAWA Evolved: American flamingo, Andean flamingo, Chilean flamingo, James' flamingo, greater flamingo, and lesser flamingo.
 
