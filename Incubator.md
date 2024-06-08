@@ -6,4 +6,4 @@ The **incubator** is a block used to incubate **fertilized eggs** with charcoal 
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Iron Block +<br>Glass Block +<br>Hay Block +<br>Redstone Block | !\[](link) |
+| Iron Block +<br>Glass Block +<br>Hay Block +<br>Redstone Block | ![incubator](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/07a6325d-4274-406d-add2-0e8febb93cbf) |
