@@ -8,6 +8,8 @@
 - [[Stats|Animal-stats]]
 
 ### **[[NPCs]]**
+- [[Zookeeper|Plants#aquatic-plants]]
+- [[Botanist]]
 
 ### [[Plants]]
 - [[Aquatic plants|Plants#aquatic-plants]]
