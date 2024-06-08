@@ -1,4 +1,5 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/e06e9fe7-f03c-492f-9970-3342ba12566d)
+_(image by: ondranik)_
 
 The **common chimpanzee** *(Pan troglodytes)* is a [[medium|List-of-animals-by-size#medium]] [[primate|List-of-animals-by-type#primates]]. Native to [[Africa|List-of-animals-by-region#Africa]].
 
