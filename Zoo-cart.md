@@ -4,7 +4,11 @@ When placed by the player, the zoo cart can be ridden with a right click. It is 
 
 Zoo carts can also be used for storage and item transportation. When shift-right clicked, they have a 48-item (double chest) inventory. This can allow players to move large quantities of food, building blocks, or animal nets across a map or a large zoo build with ease.
 
-It can be traded from [[zookeeper|NPCs#Zookeeper]] NPCs as well as crafted, though is rather expensive.
+It can be traded from [[zookeeper|NPCs#Zookeeper]] NPCs as well as crafted, though is rather expensive. A default zoo cart can be crafted with **1x Banner, 2x Block of Iron, 1x Minecart with Chest, 2x Black Concrete, and 1x Block of Redstone.** A colored zoo cart can be crafted with **1x Zoo Cart, and 1x Dye.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Banner +<br>Block of Iron +<br>Minecart with Chest +<br>Black Concrete +<br>Block of Redstone | ![zoo cart](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7f415bbd-2b38-489c-a3e5-3c5ca675e177) |
 
 ## Customization
 Like with animal species variants, players can pick what color of zoo cart they would like by holding down **shift** and right-clicking until the color they would like shows up. Zoo carts match [[zookeeper uniforms|zookeeper uniform]].
