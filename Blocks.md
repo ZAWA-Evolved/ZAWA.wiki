@@ -55,6 +55,16 @@ See: [[Enrichment|Animal-care#Enrichment]]
 
 ### [[Tire swing]]
 
+### [[Bamboo chimes]]
+
+### [[Bamboo feeder]]
+
+### [[Pineapple pinata]]
+
+### [[Ball pit]]
+
+### [[Snow pit]]
+
 
 
 # Decorative blocks
@@ -170,6 +180,19 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 - Rainbow zebra plush
 - Red macaw plush
 - Zebra plush
+- Elephant plush
+- Gorilla plush
+- Lemur plush
+- Red Panda plush
+- Big giraffe plush
+- Big gorilla plush
+- Big lion plush
+- Big macaw plush
+- Hanging gorilla plush
+- Hanging lemur plush
+- Hanging mandrill plush
+- Hanging monkey plush
+- Hanging orangutan plush
 
 
 
