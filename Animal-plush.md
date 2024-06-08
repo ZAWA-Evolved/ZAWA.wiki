@@ -88,6 +88,12 @@ One giraffe plush can be crafted with **1x Bamboo, 4x Yellow Wool and 4x Orange 
 | --- | --- |
 | Bamboo +<br>Yellow Wool +<br>Orange Wool | ![giraffe plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/d3403878-9404-4496-a40e-f48346536e56) |
 
+One big giraffe plush can be crafted with **1x Giraffe Plush, 4x Yellow Wool and 4x Orange Wool.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Giraffe Plush +<br>Yellow Wool +<br>Orange Wool | ![big giraffe plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/3b657c89-8a2b-4f11-9ad4-dfe52478ee53) |
+
 
 ## Gorilla plush
 This plush is the soft, cuddly counterpart of the [Western lowland gorilla.]()
@@ -97,6 +103,18 @@ One gorilla plush can be crafted with **1x Bamboo, 1x Brown Wool, 1x Gray Wool, 
 | Ingredients | Crafting Recipe |
 | --- | --- |
 | Bamboo +<br>Brown Wool +<br>Gray Wool +<br>Light Gray Wool +<br>Black Wool | ![gorilla plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7ac6d316-3d9e-4f47-af4a-046f2968d980) |
+
+One hanging gorilla plush can be crafted with **1x Gorilla Plush, 2x Black Wool, and 1x Rope.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Gorilla Plush +<br>Black Wool +<br>Rope | ![hanging gorilla plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/b048798e-8c41-4cce-a6d3-9ea52e45e288) |
+
+One big gorilla plush can be crafted with **1x Gorilla Plush, 1x Brown Wool, 1x Gray Wool, 1x Light Gray Wool, and 5x Black Wool.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Gorilla Plush +<br>Brown Wool +<br>Gray Wool +<br>Light Gray Wool +<br>Black Wool | ![big gorilla plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/139fbbb7-f036-4d16-a718-7ac3e0625f2e) |
 
 
 ## Kangaroo plush
@@ -128,6 +146,12 @@ One lemur plush can be crafted with **1x Bamboo, 3x White Wool, 3x Light Gray Wo
 | --- | --- |
 | Bamboo +<br>White Wool +<br>Light Gray Wool +<br>Black Wool | ![lemur plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/8fb0f07c-bd3e-4f13-b2f0-af82307a3475) |
 
+One hanging lemur plush can be crafted with **1x Lemur Plush, 2x Light Gray Wool, and 1x Rope.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Lemur Plush +<br>Light Gray Wool +<br>Rope | ![hanging lemur plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/0f9954ee-a98a-4d2c-afba-eb229fd704c4) |
+
 
 ## Lion plush
 This plush is the soft, cuddly counterpart of the [[African lion]].
@@ -137,6 +161,12 @@ One lion plush can be crafted with **1x Bamboo, 3x Brown Wool and 5x Yellow Wool
 | Ingredients | Crafting Recipe |
 | --- | --- |
 | Bamboo +<br>Brown Wool +<br>Yellow Wool | ![lion plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/76ae5eeb-c3ce-4619-ab6d-1a7843319442) |
+
+One big lion plush can be crafted with **1x Lion Plush, 3x Brown Wool and 5x Yellow Wool.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Lion Plush +<br>Brown Wool +<br>Yellow Wool | ![big lion plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/177f3556-e7a8-4596-9cd0-42072126fa32) |
 
 
 ## Macaw plush
@@ -154,6 +184,12 @@ One blue macaw plush can be crafted with **1x Bamboo, 1x Black Wool, 1x White Wo
 | --- | --- |
 | Bamboo +<br>Black Wool +<br>White Wool +<br>Light Blue Wool +<br>Yellow Wool +<br>Blue Wool | ![blue macaw plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/be1f4ce4-18e3-428b-bb2b-ddb2d9c24141) |
 
+One big macaw plush can be crafted with **1x Blue Macaw Plush, 1x Black Wool, 1x White Wool, 1x Light Blue Wool, 3x Yellow Wool and 2x Blue Wool.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Blue Macaw Plush +<br>Black Wool +<br>White Wool +<br>Light Blue Wool +<br>Yellow Wool +<br>Blue Wool | ![big macaw plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/272b9cf4-2db7-4692-8145-dc42941fc3c8) |
+
 
 ## Mandrill plush
 This plush is the soft, cuddly counterpart of the [[mandrill]].
@@ -163,6 +199,12 @@ One mandrill plush can be crafted with **1x Bamboo, 1x Red Wool, 1x Light Blue W
 | Ingredients | Crafting Recipe |
 | --- | --- |
 | Bamboo +<br>Red Wool +<br>Light Blue Wool +<br>Yellow Wool +<br>Brown Wool +<br>Gray Wool +<br>White Wool | ![mandrill plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/5bb5f9da-5804-46a8-b546-bd3ffce93027) |
+
+One hanging mandrill plush can be crafted with **1x Mandrill Plush, 2x Gray Wool, and 1x Rope.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Mandrill Plush +<br>Gray Wool +<br>Rope | ![hanging mandrill plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/590e2a9c-547d-413c-8ef4-b7f10e7f29a9) |
 
 
 ## Monkey plush
@@ -174,6 +216,12 @@ One monkey plush can be crafted with **1x Bamboo, 1x Pink Wool and 7x Black Wool
 | --- | --- |
 | Bamboo +<br>Pink Wool +<br>Black Wool | ![monkey plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/68efb27e-633d-4543-9ee7-d31197ef8aa3) |
 
+One hanging monkey plush can be crafted with **1x Monkey Plush, 2x Black Wool, and 1x Rope.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Monkey Plush +<br>Black Wool +<br>Rope | ![hanging monkey plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/e60adbe0-f07f-4565-b884-fc3c13b1069f) |
+
 
 ## Orangutan plush
 This plush is the soft, cuddly counterpart of the [[Sumatran orangutan]].
@@ -183,6 +231,12 @@ One orangutan plush can be crafted with **1x Bamboo, 3x Gray Wool and 5x Orange 
 | Ingredients | Crafting Recipe |
 | --- | --- |
 | Bamboo +<br>Gray Wool +<br>Orange Wool | ![orangutan plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/770298e5-b7ff-4625-86e2-dd4acca4fef8) |
+
+One hanging orangutan plush can be crafted with **1x Orangutan Plush, 2x Orange Wool, and 1x Rope.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Orangutan Plush +<br>Orange Wool +<br>Rope | ![hanging orangutan plush](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/49ebe290-ff24-4764-95c1-caff8e0da87d) |
 
 
 ## Orca plush
