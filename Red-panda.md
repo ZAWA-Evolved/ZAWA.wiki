@@ -1,4 +1,5 @@
-**<p align="center">While this animal has been revealed, it hasn't been added in-game yet. Hang tight, it's coming!<p align="center">**
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/07a58eb4-a67c-4aab-805b-9d74cd7df98f)
+_(image by: ondranik)_
 
 The **red panda** *(Ailurus fulgens)* is a [[small|List-of-animals-by-size#small]] [[musteloid|List-of-animals-by-type#Musteloids]]. Native to [[east Asia|List-of-animals-by-region#asia]].
 
