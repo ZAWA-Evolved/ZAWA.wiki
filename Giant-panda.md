@@ -1,3 +1,7 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/157293d7-6aec-4e8b-8e4e-26ef5798cb00)
+_(image by: ondranik)_
+
+
 The **giant panda** is a [[medium|List-of-animals-by-size#medium]] [[bear|List-of-animals-by-type#bears]]. Native to [[east Asia|List-of-animals-by-region#asia]].
 
 ## Spawning and taming
