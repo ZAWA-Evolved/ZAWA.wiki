@@ -99,4 +99,18 @@ A tall, arid plant that spawns in **desert and badlands** biomes.
 ### Violet
 A temperate plant that spawns in **forest, dark forest, taiga, and mountain** biomes.
 
+### Bassia
+
+### Creeping tick trefoil
+
+### Jinns tongue
+
+### Jinns tongue
+
+### Legume
+
+### Spleenwort
+
+### Bird-of-Paradise
+
 > Jump to: [Aquatic plants](aquatic-plants), [Terrestrial plants](#terrestrial-plants)
