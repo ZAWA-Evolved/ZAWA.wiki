@@ -1,3 +1,6 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/940e7305-49b5-4b09-bbb4-098ae8fe137a)
+_(image by: ondranik)_
+
 The **koala** is a [[small|List-of-animals-by-size#small]] [[marsupial|List-of-animals-by-type#marsupials]]. Native to [[Australia|List-of-animals-by-region#australia]], the koala is a charismatic, iconic animal. 
 
 In real life, koalas are solitary, slow moving animals that are notable for their specialization to feed on [[eucalyptus|Plants#Eucalyptus-tree]] foliage. Often called the "koala bear," these animals are actually marsupials. These small, slow-moving eucalyptus specialists are often mocked for being an evolutionary joke, but are a great example of a well-specialized animal filing an otherwise empty niche. Unfortunately, their very picky palette means koalas are especially threatened by the rampant forest mismanagement in Australia, and are common road casualties as they try to travel between shrinking habitats.
