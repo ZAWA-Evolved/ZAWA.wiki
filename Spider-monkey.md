@@ -1,3 +1,6 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/b889f3bd-7809-4438-aa2e-6a4a7729d558)
+_(image by: ondranik)_
+
 ## Spawning and taming
 Spider monkeys are [[uncommon|Animal-stats#rarity]] spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (black-handed, red-faced), [[wet rainforest|List-of-animals-by-biome#wet rainforest]], and [[tropical alpine|List-of-animals-by-biome#tropical alpine]] (white-bellied) biomes. They always spawn in groups of 3. Male and females are equally likely to spawn, and are not sexually dimorphic.
 
