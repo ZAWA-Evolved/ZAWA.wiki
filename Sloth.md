@@ -1,3 +1,6 @@
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/e88231d7-7552-40e5-aaa0-54d8ee23341f)
+_(image by: ondranik)_
+
 The **sloth** is a [[tiny|List-of-animals-by-size#tiny]] [[xenarthran mammal|List-of-animals-by-type#Xenarthran mammals]]. Native to [[Central South America|List-of-animals-by-region#South America]].
 
 
