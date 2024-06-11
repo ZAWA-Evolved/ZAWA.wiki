@@ -3,12 +3,13 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Alpine
 ### Dry alpine
   > **minecraft: savanna plateau, wooded badlands plateau, badlands plateau, shattered savanna plateau, modified wooded badlands plateau, modified badlands plateau** // byg: stone forest, pointed stone forest, canyons
-* 
+* [[Coquerel's sifaka]]
 
 ### Temperate alpine
   > **minecraft: wooded mountains, taiga mountains** // byg: cika mountains, pointed stone forest // bop: jade cliffs
 * [[Butterfly]] (all variants)
 * [[Giant panda]]
+* [[Red panda]]
 
 ### Tropical alpine
   > **minecraft: modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: crag gardens // bop: tropic beach,  fungal field,  fungal jungle,  tropics
@@ -38,6 +39,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
   > **minecraft: savanna plateau, shattered savanna plateau, forest, wooded hills, birch forest, birch forest hills, flower forest** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna // bop: redwood forest edge,  orchard,  grove,  seasonal forest,  seasonal orchard,  seasonal pumpkin patch,  woodland
 * [[Koala]]
 * [[Macaw]] (blue-throated, military, spix)
+* [[Ring-tailed lemur]]
 
 ### Temperate forest
   > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, guiana clearing, jacaranda clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna, pointed stone forest, guiana springs, crag gardens // bop: redwood forest edge,  orchard,  bamboo blossom grove,  cherry blossom grove,  grove,  mystic grove,  seasonal forest,  seasonal orchard,  seasonal pumpkin patch,  woodland
@@ -105,6 +107,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Spider monkey]] (black-headed, red-faced)
 * [[Sumatran orangutan]]
 * [[Tree frog]] (all variants)
+* [[Western lowland gorilla]]
 
 ### Dry rainforest
   > **minecraft: plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, flowering grove, flowering enchanted grove, wooded grassland plateau, flowering meadow, wooded meadow, rose fields, crag gardens, guiana clearing, jacaranda clearing, guiana springs // bop: golden prairie,  grassland clover patch,  lavender field,  shrubland hills,  tropic beach,  fungal field,  fungal jungle,  rainforest floodplain,  tropics
@@ -116,6 +119,7 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 ### Wet rainforest
   > **minecraft: jungle, jungle hills, modified jungle, swamp, swamp hills** // byg: guiana shield, tropical fungal forest, tropical rainforest, fungal patch, jacaranda forest hills, tropical fungal rainforest hills, tropical rainforest hills, bayou, cold swamplands, cypress swamplands, glowshroom bayou, mangrove marshes, vibrant swamplands, coral mangroves, bog, marshlands // bop: rainforest,  rainforest cliffs, bayou mangrove,  bayou,  deep bayou,  dense marsh,  highland moor,  marsh,  rainforest floodplain,  shroomy wetland,  wetland,  wetland forest
 * [[Betta]] (all variants)
+* [[Common chimpanzee]]
 * [[Corydoras]] (all variants)
 * [[Hornbill]] (wreathed, wrinkled)
 * [[Leafcutter ant]]
