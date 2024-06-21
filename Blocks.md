@@ -223,6 +223,8 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
   - Light paving stone slab
   - Light paving stone stairs
 
+### [[Plants]]
+
 ### [[River stone]]
   - River stone slab
   - River stone stairs
