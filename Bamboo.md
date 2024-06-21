@@ -20,10 +20,25 @@ Four bamboo blocks can be crafted with **4x [[Bamboo]] of the same variety.**
 | --- | --- | --- |
 | Full Block | Matching Bamboo | ![](https://i.imgur.com/oZG1P0w.png) |
 
-Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trapdoors.**
+Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trapdoors,** as well as two new decorative variants: **dwarf bamboo** and **tiny bamboo**.
 
 
-### Bamboo door
+## Dwarf and tiny bamboo
+| **Dwarf bamboo** | **Tiny bamboo** |
+| --- | --- |
+| <img src="" height="200px"> | <img src="" height="200px"> |
+
+One **dwarf bamboo** can be crafted with **4x [[Bamboo]] of the same variety** and 1x dirt.
+
+One **tiny bamboo** can be crafted with **1x [[Bamboo]] of the same variety** and 1x dirt.
+
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Dwarf bamboo | Matching Bamboo +<br>Dirt | ![]() |
+| Tiny bamboo | Matching Bamboo +<br>Dirt | ![]() |
+
+
+## Bamboo door
 | **Bamboo door** | **Bamboo trapdoor** |
 | --- | --- |
 | <img src="https://media.discordapp.net/attachments/954857218187075644/955359462582005820/ezgif-5-d24c32c315.gif" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955504666966380554/ezgif-4-f589c56e98.gif" width="200px"> |
@@ -32,17 +47,14 @@ Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trap
 
 One bamboo door can be crafted with **6x [[Bamboo]] of the same variety.**
 
-| Type | Ingredients | Crafting Recipe |
-| --- | --- | --- |
-| Door | Matching Bamboo | ![](https://i.imgur.com/Xd6FFvh.png) |
-
 Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the same variety.**
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
+| Door | Matching Bamboo | ![](https://i.imgur.com/Xd6FFvh.png) |
 | Trapdoor | Matching Bamboo +<br>Stick | ![](https://i.imgur.com/cKvfW3L.png) |
 
-### Bamboo fence
+## Bamboo fence
 | **Bamboo fence** | **Bamboo fence gate** |
 | --- | --- |
 | img | img |
@@ -51,12 +63,9 @@ Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the sa
 
 Six bamboo fences can be crafted with **6x [[Bamboo]] of the same variety.**
 
-| Type | Ingredients | Crafting Recipe |
-| --- | --- | --- |
-| Fence | Matching Bamboo | ![](https://i.imgur.com/BqIzH3E.png) |
-
 One bamboo fence gate can be crafted with **1x Bamboo Fence and 2x [[Bamboo]] of the same variety.**
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
+| Fence | Matching Bamboo | ![](https://i.imgur.com/BqIzH3E.png) |
 | Gate | Matching Bamboo +<br>Matching Fence | ![](https://i.imgur.com/s7qlCKa.png) |
