@@ -73,10 +73,20 @@ An arctic plant that spawns in **snowy** biomes.
 ### [[Bamboo]]
 - Black bamboo is a temperate plant that spawns in **dark forest and taiga** biomes.
 - Yellow bamboo is a temperate plant that spawns in **forest and mountain** biomes.
+- Dwarf and tiny bamboos are decorative variants that can be crafted but do not spawn naturally.
+
+### Bassia
+A grassy plant that spawns in **desert** biomes.
+
+### [[Bird-of-Paradise]]
+A tall and even taller flower plant. This plant does not spawn naturally!
 
 ### Bromeliad
 - Red bromeliad is a tropical plant that spawns in **jungle, beach, and swamp** biomes.
 - Yellow bromeliad is a tropical plant that spawns in **jungle, beach, and swamp** biomes.
+
+### Creeping tick trefoil
+A tropical clover type plant that spawns in **wet forest** biomes.
 
 ### [[Eucalyptus tree]]
 A tall, grassland plant that spawns in **plains and savanna** biomes.
@@ -87,30 +97,25 @@ A tall, tropical plant that spawns in **jungle, beach, and swamp** biomes.
 ### Golden barrel cactus
 An arid plant that spawns in **desert and badlands** biomes.
 
+### Jinns tongue
+A tall and short succulent plant that spawns in **desert** biomes.
+
 ### Johnson grass
 A tall, grassland plant that spawns in **plains and savanna** biomes.
 
 ### Kochia
 An arid plant that spawns in **desert and badlands** biomes.
 
+### Legume
+A flowering plant that spawns in **plains** biomes.
+
 ### [[Prickly pear cactus]]
 A tall, arid plant that spawns in **desert and badlands** biomes.
 
+### Spleenwort
+An evergreen fern that spawns in **rainforest type** biomes.
+
 ### Violet
 A temperate plant that spawns in **forest, dark forest, taiga, and mountain** biomes.
-
-### Bassia
-
-### Creeping tick trefoil
-
-### Jinns tongue
-
-### Jinns tongue
-
-### Legume
-
-### Spleenwort
-
-### Bird-of-Paradise
 
 > Jump to: [Aquatic plants](aquatic-plants), [Terrestrial plants](#terrestrial-plants)
