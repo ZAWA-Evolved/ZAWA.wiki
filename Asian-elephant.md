@@ -1,6 +1,6 @@
 
-![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/5afe5f5c-193d-453f-8ee2-fe87ed2ecb49)
-_(image by ondranik)_
+![image](https://github.com/ZAWA-Evolved/ZAWA/assets/117866534/d438441f-f5c0-4941-864b-7d36aa246a57)
+_(image by ClimbableChunky)_
 
 The **Asian elephant** is a [[giant|List-of-animals-by-size#giant]] [[megafauna|List-of-animals-by-type#megafauna]] animal. Native to [[India and Southeast Asia|List-of-animals-by-region#asia]], they are closely related to the African bush elephant and have similar care needs.
 
