@@ -1,4 +1,4 @@
-> Jump to: [Aquatic plants](aquatic-plants), [Terrestrial plants](#terrestrial-plants)
+> Jump to: [Aquatic plants](#aquatic-plants), [Terrestrial plants](#terrestrial-plants)
 
 **Plants** are decorative blocks added by ZAWA: Evolved. 
 
