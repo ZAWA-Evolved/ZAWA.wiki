@@ -14,7 +14,7 @@ Both bamboo plants behave identically to vanilla minecraft's bamboo: they can be
 
 **Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.
 
-Four bamboo blocks can be crafted with **4x [[Bamboo]] of the same variety.**
+Four bamboo blocks can be crafted with **4x Bamboo of the same variety.**
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
@@ -28,9 +28,9 @@ Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trap
 | --- | --- |
 | <img src="" height="200px"> | <img src="" height="200px"> |
 
-One **dwarf bamboo** can be crafted with **4x [[Bamboo]] of the same variety** and 1x dirt.
+One **dwarf bamboo** can be crafted with **4x Bamboo of the same variety** and 1x dirt.
 
-One **tiny bamboo** can be crafted with **1x [[Bamboo]] of the same variety** and 1x dirt.
+One **tiny bamboo** can be crafted with **1x Bamboo of the same variety** and 1x dirt.
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
@@ -45,9 +45,9 @@ One **tiny bamboo** can be crafted with **1x [[Bamboo]] of the same variety** an
 
 **Bamboo doors** and **bamboo trapdoors** behave identically to vanilla wooden doors and trapdoors. They can be opened without the use of redstone by the player.
 
-One bamboo door can be crafted with **6x [[Bamboo]] of the same variety.**
+One bamboo door can be crafted with **6x Bamboo of the same variety.**
 
-Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the same variety.**
+Two bamboo trapdoors can be crafted with **2x Sticks and 2x Bamboo of the same variety.**
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
@@ -61,9 +61,9 @@ Two bamboo trapdoors can be crafted with **2x Sticks and 2x [[Bamboo]] of the sa
 
 **Bamboo fences** and **bamboo fence gates** are functional barriers.
 
-Six bamboo fences can be crafted with **6x [[Bamboo]] of the same variety.**
+Six bamboo fences can be crafted with **6x Bamboo of the same variety.**
 
-One bamboo fence gate can be crafted with **1x Bamboo Fence and 2x [[Bamboo]] of the same variety.**
+One bamboo fence gate can be crafted with **1x Bamboo Fence and 2x Bamboo of the same variety.**
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
