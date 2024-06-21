@@ -14,6 +14,7 @@
 ### [[Plants]]
 - [[Aquatic plants|Plants#aquatic-plants]]
 - [[Bamboo]]
+- [[Bird-of-Paradise]]
 - [[Eucalyptus|Eucalyptus-tree]]
 - [[Prickly pear cactus]]
 - [[Saltwater plants and coral|Plants#saltwater-and-corals]]
