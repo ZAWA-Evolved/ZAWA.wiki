@@ -1,12 +1,12 @@
 > Jump to: [Aquatic plants](aquatic-plants), [Terrestrial plants](#terrestrial-plants)
 
-**Plants** are decorative blocks added by ZAWA:Evolved. 
+**Plants** are decorative blocks added by ZAWA: Evolved. 
 
-All plants generate naturally on worldgen if ZAWA:Evolved is installed. If the player is starting a new world, or is not in a biome where a desired plant spawns, they may be able to obtain one from a botanist.
+All plants generate naturally on worldgen if ZAWA is installed. If the player is starting a new world, or is not in a biome where a desired plant spawns, they may be able to obtain one from a [[botanist]].
 
-Plants are a great way to decorate zoos, gardens and walkways, as well as making realistic enclosures. Some plants also have additional functionality, such as cactus spiking and even growing fruit.
+Plants are a great way to decorate zoos, gardens and walkways, as well as making realistic enclosures. Some plants also have additional functionality, such as cactus growing fruit.
 
-Most plants can be placed on either dirt/grass/podzol, or sand. Most plants can also be placed on [[mulch]]. Aquatic plants and corals can also be placed on stone, wood, gravel and log blocks.
+Most plants can be placed on either dirt, grass, podzol, or sand. Most plants can also be placed on [[mulch]]. Aquatic plants and corals can also be placed on stone, wood, gravel and log blocks.
 
 # Aquatic Plants
 
@@ -43,6 +43,7 @@ A floating, aquatic plant that spawns in **jungle and dark forest** biomes.
 
 
 ## Saltwater and corals
+All corals naturally spawn in **coral reefs** found in **warm ocean** biomes.
 ### Brain coral
 ### Branch coral
 ### Condy anemone
