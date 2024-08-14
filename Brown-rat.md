@@ -13,8 +13,6 @@ Brown rats have 3 heart (6 points) of health, can deal 0.5 hearts (1 point) dama
 As ambient animals, they do not need specialized care.
 
 Brown rats can be bred with **seeds**. 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 While the cheddar, stilton, and gruyere color variants can all be found in wild rats, only in captive-bred rats can you find the swiss and romeo color variants! 
