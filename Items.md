@@ -89,9 +89,9 @@ See: [[Enrichment|Animal-care#Enrichment]]
 ### Shrimp
 ### Termites
 
-## Kibble
-### Carnivore kibble
-### Herbivore kibble
-### Omnivore kibble
-### Piscivore kibble
-### Shellfish kibble
+## [[Kibble]]
+### [[Carnivore kibble|Kibble#Carnivore kibble]]
+### [[Herbivore kibble|Kibble#Herbivore kibble]]
+### [[Omnivore kibble|Kibble#Omnivore kibble]]
+### [[Piscivore kibble|Kibble#Piscivore kibble]]
+### [[Shellfish kibble|Kibble#Shellfish kibble]]
