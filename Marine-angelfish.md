@@ -7,11 +7,18 @@ As [[ambient|Animal-stats#size]], [[timid|Animal-stats#temperament]] animals, th
 Marine angelfish cannot be tamed, but are still perfect for your exhibits anyways! As [[fast|Animal-stats#speed]] speed animals, it may take you a couple tries.
 
 ## Care
-Marine angelfish have 2 hearts (4 points) of health, can deal 0 hearts (0 points) of damage, and drop [[raw angelfish|Items#raw angelfish]] upon death.
+Marine angelfish have 2 hearts (4 points) of health, can deal 0 hearts (0 points) of damage, and drop raw angelfish upon death.
 
 As ambient animals, they do not need specialized care. 
 
-Marine angelfish can be bred with [[mussels|Items#mussels]]. 
+Marine angelfish can be bred with [[mussels]]. 
+
+
+## Usage
+**Angelfish** is a food item obtained from marine angelfish when killed, and is part of several [[diets]] to feed tamed animals.
+### Food
+Eating one raw angelfish restores 2 hunger.
+
 
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
