@@ -10,15 +10,15 @@ Bettas cannot be tamed, but are still perfect for your exhibits anyways! As [[sl
 
 
 ## Care
-Bettas have 1 hearts (2 points) of health, can deal 0.5 hearts (1 points) of damage, and drop [[raw betta|Items#betta]] upon death.
+Bettas have 1 hearts (2 points) of health, can deal 0.5 hearts (1 points) of damage, and drop raw betta upon death.
 
 As ambient animals, they do not need specialized care.
 
-Bettas can be bred with **termites**.
+Bettas can be bred with **[[termites]]**.
 
 
 ## Usage
-**Raw betta** is a food item obtained from Bettas when killed, and is part of several [[diets]] to feed tamed animals.
+**Betta** is a food item obtained from Bettas when killed, and is part of several [[diets]] to feed tamed animals.
 ### Food
 Eating one raw betta restores 2 hunger.
 
