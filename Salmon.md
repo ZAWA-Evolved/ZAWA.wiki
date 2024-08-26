@@ -8,11 +8,11 @@ Salmon cannot be tamed, but are still perfect for your exhibits anyways! As [[fa
 
 
 ## Care
-Salmon have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop salmon upon death.
+Salmon have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop raw salmon upon death.
 
 As ambient animals, they do not need specialized care. 
 
-Salmon can be bred with [[termites|termites]]. 
+Salmon can be bred with [[termites]]. 
 
 
 ## Usage
