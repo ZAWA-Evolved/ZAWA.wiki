@@ -12,6 +12,11 @@ Once tamed, the animal is your responsibility to [[care|Animal-care]] for! Care 
 | --- | --- |
 | [[Prickly Pear]] +<br>Wheat Seeds +<br>Beetroot +<br>Wheat |  |
 
+### Insectivore kibble
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| [[Mealworms]] +<br>[[Termites]] +<br>Egg +<br>Wheat |  |
+
 ### Omnivore kibble
 | Ingredients | Crafting Recipe |
 | --- | --- |
