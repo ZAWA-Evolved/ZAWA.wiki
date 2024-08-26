@@ -5,7 +5,7 @@ An injured, tamed animal can be hand fed [[kibble|Items#kibble]], each restoring
 
 # Tamed animal care
 
-If you decide to [[tame|Animal-taming]] the animals from ZAWA: Evolved, they will have 3 new care stats you need to keep an eye on: **enrichment**, **hunger**, and **thirst**. These can all be tracked with the [[animal data book]] and are also highly [[configurable|configuration]].
+If you decide to [[tame|kibble]] the animals from ZAWA: Evolved, they will have 3 new care stats you need to keep an eye on: **enrichment**, **hunger**, and **thirst**. These can all be tracked with the [[animal data book]] and are also highly [[configurable|configuration]].
 
 ## Enrichment
 **Enrichment** is a care mechanic in ZAWA: Evolved. 
