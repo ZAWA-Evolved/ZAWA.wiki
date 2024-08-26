@@ -5,15 +5,14 @@ This is the **official ZAWA: Evolved wiki**! It is maintained by ZAWA staff, and
 Looking around the wiki, you may find empty or missing pages. This is intended! Information will not be updated until it has made a public release or reveal. :) Enjoy speculating on anything that may be `REDACTED`!
 
 ## How to download
-Versions needed:
-* Minecraft: 1.16.5
-* Forge: [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
+What you need:
+* Minecraft 1.16.5
+* Forge [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
+* ZAWA: Evolved's latest version from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/zawa-evolved) or [Modrinth](https://modrinth.com/mod/zawa-evolved)
 
-ZAWA: Evolved's Curseforge page: <https://www.curseforge.com/minecraft/mc-mods/zawa-evolved>
+Drop the mod file directly in your minecraft instance's `/mods` folder along with any [[addons]] of your choice. Alternatively, you can import ZAWA and addons through various minecraft launchers such as CurseForge, MultiMC, or GDLauncher.
 
-Download the latest file and put it in your mods folder! Or, you can also import ZAWA through various mod launchers (CurseForge, MultiMC, GDLauncher are all good options).
-
-NEVER download ZAWA from any website that isn't curseforge.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
+NEVER download ZAWA from any website that isn't curseforge.com or modrinth.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
 
 ## Modpacks
 You are permitted to add ZAWA: Evolved to your modpack; however, all public modpacks must be through Curseforge. Public redistribution of ZAWA: Evolved is **not** permitted. Support our team by downloading our mod from Curseforge!
