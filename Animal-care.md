@@ -1,6 +1,13 @@
-> Jump to: [Enrichment](#enrichment), [Health](#health), [Hunger](#hunger), [Thirst](#thirst)
+# Health
+**Health** is vital. You can keep track of and check an animal's health with an [[animal data book]].
 
-# Enrichment
+An injured, tamed animal can be hand fed [[kibble|Items#kibble]], each restoring 5 points! Alternatively, an injured [[ambient]] animal can be hand fed their [[breeding item|animal-stats#breeding-item]], each restoring 1 point.
+
+# Tamed animal care
+
+If you decide to tame the animals from ZAWA: Evolved, they will have 3 new care stats you need to keep an eye on: **enrichment**, **hunger**, and **thirst**. These can all be tracked with the [[animal data book]] and are also highly [[configurable|configuration]].
+
+## Enrichment
 **Enrichment** is a care mechanic in ZAWA: Evolved. 
 
 Enrichment equipment consists of blocks, items, and entities used by animals to play, groom, or simulate natural behaviors. Animals will seek out and use any enrichment equipment set out close to them as they need it.
@@ -14,15 +21,7 @@ Different species of animals have different sets of enrichment equipment they ca
 [[Enrichment blocks|Blocks#enrichment-blocks]] are placed by the player, and are permanent. [[Enrichment entities|Items#enrichment-entities]] are placed, interactive items that are generally cheap to craft and may break after so many uses; but they yield high enrichment value. [[Enrichment items|Items#enrichment-items]] are held tools used by the player directly on an animal.
 
 
-# Health
-**Health** is vital.
-
-You can keep track of and check an animal's health with an [[animal data book]].
-
-An injured, tamed animal can be hand fed [[kibble|Items#kibble]], each restoring 5 points! Alternatively, an injured [[ambient]] animal can be hand fed their [[breeding item|animal-stats#breeding-item]], each restoring 1 point.
-
-
-# Hunger
+## Hunger
 **Hunger** is a care mechanic in ZAWA: Evolved.
 
 Once tamed, animals require regular feeding to survive. Animals also must have a full hunger stat to [[breed|Animal-breeding]].
@@ -65,7 +64,7 @@ Items can be added to diets, and can generally be changed, through [[data packs|
 * [[Small carnivore|Diets#Small-carnivore]] is a carnivore diet consisting of small animals, small animal meat, and eggs.
 
 
-# Thirst
+## Thirst
 **Thirst** is an animal care mechanic in ZAWA: Evolved. Unlike ZAWA: Rebuilt, thirst works correctly and is a vital aspect of animal husbandry. 
 
 An animal's thirst meter and current status can be checked in the [[animal data book]]. 
@@ -75,6 +74,3 @@ Every animal has a thirst meter equal to its [hunger](#hunger), which is based o
 Animals need water to survive, and will begin to dehydrate to death after 4 days (96000 ticks) without access to it. Animals do not display [[wild behavior|Animal-stats#temperament]] when deprived of water, so it's important to monitor them. 
 
 Animals can consume water out of water-filled [[feeder blocks|Animal-feeders]], from water source blocks, or when given manually by hand with a bucket or water bottle. Building ponds, moats, watering holes and other water features can be a creative way to meet animals' water needs while keeping enclosures themed.
-
-
-> Jump to: [Enrichment](#enrichment), [Health](#health), [Hunger](#hunger), [Thirst](#thirst)
