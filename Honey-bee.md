@@ -9,11 +9,15 @@ Honey bees cannot be tamed, but are still perfect for your exhibits anyways! As 
 
 
 ## Care
-Honey bees have 1 heart (2 points) of health, can deal 1 heart (2 points) damage, and drop [[honey bee|Items#honey-bee]] upon death.
+Honey bees have 1 heart (2 points) of health, can deal 1 heart (2 points) damage, and drop honey bee upon death.
 
 As ambient animals, they do not need specialized care.
 
 Honey bees can be bred with **sugar**.
+
+
+## Usage
+**Honey bee** is an item obtained from honey bees when killed, and is part of several [[diets]] to feed tamed animals.
 
 
 ## Exhibit building
