@@ -16,7 +16,7 @@ African lake cichlids have 2 hearts (4 points) of health, can deal 0 hearts of d
 
 As ambient animals, they do not need specialized care. 
 
-African lake cichlids can be bred with **seeds**. 
+African lake cichlids can be bred with **wheat seeds**. 
 
 
 ## Usage
