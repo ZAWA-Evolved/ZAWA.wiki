@@ -6,6 +6,7 @@
 - [[Capture|Animal-capture]]
 - [[Care|Animal-care]]
 - [[Stats|Animal-stats]]
+- [[Taming|Kibble]]
 
 ### **[[NPCs]]**
 - [[Zookeeper]]
