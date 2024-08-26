@@ -2,18 +2,26 @@
 
 In real life, african lake cichlids are diverse specialists, beloved by both new and veteran aquarists for their feisty personalities and bright colors. There are hundreds of species across just a few lakes in East Africa.
 
+
 ## Spawning and taming
 African lake cichlids are [[uncommon|Animal-stats#rarity]] spawn in ponds, lakes and other water features in [[wet savanna|List-of-animals-by-biome#wet savanna]] biomes. They always spawn in schools of 5-6 fish. 
 
 As ambient, [[neutral|Animal-stats#temperament]] animals, they can be [[picked up|Animal-capture#bare-hand-capture]] without issue. They can also be picked up in a bucket.
 
 African lake cichlids cannot be tamed, but are still perfect for your exhibits anyways! As [[medium|Animal-stats#speed]] speed animals, it may take you a couple tries. 
+
+
 ## Care
-African lake cichlids have 2 hearts (4 points) of health, can deal 0 hearts of damage, and drop [[raw cichlid|Items#raw cichlid]] upon death.
+African lake cichlids have 2 hearts (4 points) of health, can deal 0 hearts of damage, and drop raw cichlid upon death.
 
 As ambient animals, they do not need specialized care. 
 
 African lake cichlids can be bred with **seeds**. 
+
+
+## Usage
+**Raw cichlid** is a food item obtained from African lake cichlids when killed, and is part of several [[diets]] to feed tamed animals.
+
  
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
