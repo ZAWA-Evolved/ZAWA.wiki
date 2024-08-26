@@ -15,3 +15,5 @@ Eating one raw mealworms restores 1 hunger.
 | Name | Ingredients | Crafting recipe |
 | ---- | ----------- | --------------- |
 | [Insectivore Kibble](Kibble#insectivore-kibble) | **Mealworms** +<br>[[Termites]] +<br>Egg +<br>Wheat |  |
+### Breeding
+Mealworms can be used to [[breed|animal-breeding]] ambient [[Tarantula]] and [[Praying Mantis]]. Mealworms will also make their babies grow up faster by 10% of the remaining time.
