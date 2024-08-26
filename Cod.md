@@ -8,11 +8,11 @@ Cod cannot be tamed, but are still perfect for your exhibits anyways! As [[fast|
 
 
 ## Care
-Cod have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop [[cod|Items#cod]] upon death.
+Cod have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop cod upon death.
 
 As ambient animals, they do not need specialized care. 
 
-Cod can be bred with [[mussels|Items#mussels]]. 
+Cod can be bred with [[mussels]]. 
 
 
 ## Usage
