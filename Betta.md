@@ -17,5 +17,11 @@ As ambient animals, they do not need specialized care.
 Bettas can be bred with **termites**.
 
 
+## Usage
+**Raw betta** is a food item obtained from Bettas when killed, and is part of several [[diets]] to feed tamed animals.
+### Food
+Eating one raw betta restores 2 hunger.
+
+
 ## Variants
 There are 6 species variants of betta: *Betta splendens*, *Betta hendra*, *Betta macrostoma*, *Betta ruilans*, *Betta mahachaiensis*, and *Betta brownorum*. The remaining 10 (koi plakat, blue veiltail, purple veiltail, black dragon plakat, pastel plakat, red veiltail, black crowntail, white veiltail, gold plakat, and green plakat) are captive-bred only variants that will not spawn in the wild.
