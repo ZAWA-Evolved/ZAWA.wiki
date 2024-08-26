@@ -10,11 +10,17 @@ Plecostomus cannot be tamed, but are still perfect for your exhibits anyways! As
 
 
 ## Care
-Plecostomus have 4 hearts (8 points) of health, can deal 0.5 hearts (1 points) of damage, and drop [[raw plecostomus|Items#plecostomus]] upon death.
+Plecostomus have 4 hearts (8 points) of health, can deal 0.5 hearts (1 points) of damage, and drop raw plecostomus upon death.
 
 As ambient animals, they do not need specialized care.
 
 Plecostomus can be bred with **wheat seeds**.
+
+
+## Usage
+**Plecostomus** is a food item obtained from plecostomus when killed, and is part of several [[diets]] to feed tamed animals.
+### Food
+Eating one raw plecostomus restores 2 hunger.
  
  
 ## Variants
