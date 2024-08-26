@@ -14,4 +14,4 @@ Eating one raw earthworm restores 1 hunger.
 ### Crafting ingredient
 | Name | Ingredients | Crafting recipe |
 | ---- | ----------- | --------------- |
-| [[Data book]] | Feather +<br>Book +<br>Dirt +<br>Leaves +<br>**Earthworm** |  |
+| [[Animal Data Book]] | Feather +<br>Book +<br>Dirt +<br>Leaves +<br>**Earthworm** |  |
