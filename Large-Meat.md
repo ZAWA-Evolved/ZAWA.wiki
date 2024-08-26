@@ -20,4 +20,4 @@ Eating one raw large meat restores 3 hunger, and eating one cooked large meat re
 | ---- | ----------- | --------------- |
 | [Carnivore Kibble](kibble#carnivore-kibble) | **Large Meat** +<br>Chicken +<br>Bones +<br>Wheat |  |
 ### Breeding
-Large meat can be used to [[breed|animal-breeding]] tamed [[African Lions|african lion]], [[Orcas|orca]], and [[African Wild Dogs|african wild dog]]. Large meat will also make babies grow up faster by 10% of the remaining time.
+Large meat can be used to [[breed|animal-breeding]] tamed [[African Lions|african lion]], [[Orcas|orca]], and [[African Wild Dogs|african wild dog]]. Large meat will also make their babies grow up faster by 10% of the remaining time.
