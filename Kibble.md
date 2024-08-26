@@ -25,7 +25,7 @@ Once tamed, the animal is your responsibility to [[care|Animal-care]] for! Care 
 ### Piscivore kibble
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Salmon +<br>Cod +<br>Egg +<br>Wheat |  |
+| [[Salmon]] +<br>[[Cod]] +<br>Egg +<br>Wheat |  |
 
 ### Shellfish kibble
 | Ingredients | Crafting Recipe |
