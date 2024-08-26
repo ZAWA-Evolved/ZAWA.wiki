@@ -12,7 +12,7 @@ African lake cichlids cannot be tamed, but are still perfect for your exhibits a
 
 
 ## Care
-African lake cichlids have 2 hearts (4 points) of health, can deal 0 hearts of damage, and drop raw cichlid upon death.
+African lake cichlids have 2 hearts (4 points) of health, can deal 0 hearts of damage, and drop cichlid upon death.
 
 As ambient animals, they do not need specialized care. 
 
@@ -20,7 +20,7 @@ African lake cichlids can be bred with **wheat seeds**.
 
 
 ## Usage
-**Raw cichlid** is a food item obtained from African lake cichlids when killed, and is part of several [[diets]] to feed tamed animals.
+**Cichlid** is a food item obtained from African lake cichlids when killed, and is part of several [[diets]] to feed tamed animals.
 
  
 ## Exhibit building
