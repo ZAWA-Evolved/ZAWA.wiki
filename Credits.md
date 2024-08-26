@@ -4,10 +4,10 @@
 **Julio** is the creator, concept writer, and leader of our team. He is the OG Zoo and Wild Animals Mod man, and none of us would be here without him. Julio writes up all the animal rosters and lists of everything that goes into ZAWA.
 
 ### Mnesikos
-**Mnesikos** is an artist, modeler, concept writer, and the head coder. She contributes many things to ZAWA, but her distinct style of modeling [[feline|List-of-animals-by-type#feline-and-catlike-animals]] animals is notable. Mnesikos also created, and maintains, the [[Lil' Critters|Lil-Critters-addon]] addon, and is the coder for the [[Click For Hot Chicks|Click-For-Hot-Chicks]] mod.
+**Mnesikos** is an artist, modeler, concept writer, and the head coder. She contributes many things to ZAWA, but her distinct style of modeling [[feline|List-of-animals-by-type#feline-and-catlike-animals]] animals is notable. Mnesikos also created, and maintains, the [[Lil' Critters|Addons]] addon, and is the coder for the [Click For Hot Chicks](https://github.com/kmfisk/HotChicks/wiki) mod.
 
 ### fisk
-**fisk** is the main artist, animator, modeler and concept writer. He maintains the Rebuilt and Evolved [style guides](Style-guides), and created the [[ZAWA: Essentials|ZAWA:-Essentials-addon]] addon. He is also the owner of, and primary artist for, the [[Click For Hot Chicks|Click-For-Hot-Chicks]] mod.
+**fisk** is the main artist, animator, modeler and concept writer. He maintains the Rebuilt and Evolved [style guides](Style-guides), and created the [[ZAWA: Essentials|Addons]] addon. He is also the owner of, and primary artist for, the [Click For Hot Chicks](https://github.com/kmfisk/HotChicks/wiki) mod.
 
 ### Bolcko
 **Bolcko** is a modeler and texturer. He is a veteran team member, and is responsible for the distinct "ZAWA style." He is known for his detailed, accurate [[cetacean|List-of-animals-by-type#cetaceans]] and [[reptile|List-of-animals-by-type#reptiles]] models.
@@ -48,6 +48,12 @@
 ### Tobiasspet
 **Tobiasspet** is a texturer and artist.
 
+### Arty
+**Arty** is a modeler, texturer, and [[plush|Blocks#Animal-plush]] flavor text writer. Also the creator of the [[Eco Regions|Addons]] addon.
+
+### HelloCrossy
+**HelloCrossy** is a sound artist. Also the creator of the [[Wonders of the World|Addons]] addon.
+
 
 # Retired team members
 
@@ -59,9 +65,6 @@
 
 
 # Contributors
-
-### Arty
-**Arty** is a [[plush|Blocks#Animal-plush]] flavor text writer.
 
 ### Coda1552
 **Coda1552** is an artist.
