@@ -5,7 +5,7 @@
 
 
 ## [[Kibble]]
-**Kibble** is needed to [[tame|kibble]] ZAWA animals. Down from ZAWA: Rebuilt, ZAWA: Evolved only has 5 types of craftable kibble.
+**Kibble** is needed to [[tame|kibble]] ZAWA animals. Down from ZAWA: Rebuilt, ZAWA: Evolved only has 6 types of craftable kibble.
 
 
 ## Litter size
