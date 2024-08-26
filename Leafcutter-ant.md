@@ -15,10 +15,6 @@ Leafcutter ants have 1 hearts (2 points) of health, can deal 0.5 hearts (1 point
 As ambient animals, they do not need specialized care.
 
 Leafcutter ants can be bred with **wheat seeds**.
- 
- 
-## Variants
-There are 3 color variants of the leafcutter ant: Texas, Mexican, and Brazilian.
 
 
 ## Usage
@@ -27,3 +23,7 @@ There are 3 color variants of the leafcutter ant: Texas, Mexican, and Brazilian.
 Eating one Leafcutter ant restores 1 hunger.
 ### Breeding
 Leafcutter ants can be used to [[breed|Animal-breeding]] tamed [[Giant Anteaters|giant anteater]] and [[Tree Frogs|tree frog]]. Leafcutter ants will also make their babies grow up faster by 10% of the remaining time.
+ 
+ 
+## Variants
+There are 3 color variants of the leafcutter ant: Texas, Mexican, and Brazilian.
