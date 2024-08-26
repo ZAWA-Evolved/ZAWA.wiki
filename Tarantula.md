@@ -13,6 +13,11 @@ As ambient animals, they do not need specialized care.
 
 Tarantulas can be bred with [[mealworms|Items#mealworm]]. 
 
+
+## Usage
+When killed, tarantulas drop a species specific tarantula item, and are part of several [[diets]] to feed tamed animals.
+
+
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
