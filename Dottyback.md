@@ -7,6 +7,9 @@ There are over 100 species of dottybacks, but you can catch and care for 9 of th
 ## Care
 
 
+## Usage
+
+
 ## Variants
 There are 9 species of dottyback represented in ZAWA Evolved: blue-striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, and the surge dottyback.
 
