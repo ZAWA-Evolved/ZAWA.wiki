@@ -25,4 +25,4 @@ Once tamed, the animal is your responsibility to [[care|Animal-care]] for! Care 
 ### Shellfish kibble
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| [[Mussels]] +<br>[[Clam]] +<br>Shrimp +<br>Wheat |  |
+| [[Mussels]] +<br>[[Clam]] +<br>[[Shrimp]] +<br>Wheat |  |
