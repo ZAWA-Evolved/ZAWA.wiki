@@ -1,6 +1,6 @@
 **Breeding** is an animal care mechanic in ZAWA: Evolved. 
 
-Unlike in ZAWA: Rebuilt, animals are bred with specific food items, as seen in their [[animal data book]] profile. To breed two animals, they must be [[tamed|Taming]] and happy! This means full health, [[hunger|Animal-care#hunger]], [[thirst|Animal-care#thirst]], and [[enrichment|Animal-care#enrichment]].
+Unlike in ZAWA: Rebuilt, animals are bred with specific food items, as seen in their [[animal data book]] profile. To breed two animals, they must be [[tamed|kibble]] and happy! This means full health, [[hunger|Animal-care#hunger]], [[thirst|Animal-care#thirst]], and [[enrichment|Animal-care#enrichment]].
 
 Animals can be put "in the mood" by hand feeding them their breeding item. They have to be hand-fed by a player, specifically the player who tamed them. If animals eat these items off of the ground, or out of a [[feeder|animal-feeders]], they will not attempt to breed.
 
