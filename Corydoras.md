@@ -8,11 +8,18 @@ As ambient, [[timid|Animal-stats#temperament]] animals, they can be [[picked up|
 
 Corydoras cannot be tamed, but are still perfect for your exhibits anyways! As [[medium|Animal-stats#speed]] speed animals, it may take you a couple of tries. 
 ## Care
-Corydoras have 1 hearts (2 points) of health, can deal 0 hearts of damage, and drop [[raw corydoras|Items#corydoras]] upon death.
+Corydoras have 1 hearts (2 points) of health, can deal 0 hearts of damage, and drop raw corydoras upon death.
 
 As ambient animals, they do not need specialized care. 
 
 Corydoras can be bred with **beetroot seeds**. 
+
+
+## Usage
+**Corydoras** is a food item obtained from Corydoras when killed, and is part of several [[diets]] to feed tamed animals.
+### Food
+Eating one raw corydoras restores 2 hunger.
+
  
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
