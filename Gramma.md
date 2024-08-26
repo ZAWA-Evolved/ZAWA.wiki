@@ -8,11 +8,18 @@ As ambient, [[neutral|Animal-stats#temperament]] animals, they can be [[picked u
 
 Grammas cannot be tamed, but are still perfect for your exhibits anyways! As [[fast|Animal-stats#speed]] speed animals, it may take you a couple of tries. 
 ## Care
-Grammas have 1 hearts (2 points) of health, can deal 0 hearts of damage, and drop [[raw gramma|Items#raw gramma]] upon death.
+Grammas have 1 hearts (2 points) of health, can deal 0 hearts of damage, and drop raw gramma upon death.
 
 As ambient animals, they do not need specialized care. 
 
-Grammas can be bred with [[mussels|Items#mussels]]. 
+Grammas can be bred with [[mussels]]. 
+
+
+## Usage
+**Gramma** is a food item obtained from Grammas when killed, and is part of several [[diets]] to feed tamed animals.
+### Food
+Eating one raw gramma restores 2 hunger.
+
  
 ## Exhibit building
 _(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
