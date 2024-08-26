@@ -2,7 +2,7 @@
 
 ## Obtaining
 ### Harvesting
-When a [[sandstone rock hide|rock hide]] is mined, there is a 10% chance for a single shrimp to drop instead of the [[rock hide]] block. When mined with a Fortune-enchanted tool, this chance increases to 16% at Fortune I, 25% at Fortune II, and 100% at Fortune III. Rock hides mined with Silk Touch never produces mussels.
+When a [[sandstone rock hide|rock hide]] is mined, there is a 10% chance for a single shrimp to drop instead of the [[rock hide]] block. When mined with a Fortune-enchanted tool, this chance increases to 16% at Fortune I, 25% at Fortune II, and 100% at Fortune III. Rock hides mined with Silk Touch never produces shrimp.
 ### Breeding
 | Ingredients | [[Mussel box]] recipe |
 | ----------- | ----------------- |
