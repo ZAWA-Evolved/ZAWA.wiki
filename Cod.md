@@ -8,7 +8,7 @@ Cod cannot be tamed, but are still perfect for your exhibits anyways! As [[fast|
 
 
 ## Care
-Cod have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop cod upon death.
+Cod have 4 hearts (8 points) of health, can deal 0 hearts of damage, and drop raw cod upon death.
 
 As ambient animals, they do not need specialized care. 
 
