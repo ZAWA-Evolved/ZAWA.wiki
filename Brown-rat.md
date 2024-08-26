@@ -14,7 +14,7 @@ Brown rats have 3 heart (6 points) of health, can deal 0.5 hearts (1 point) dama
 
 As ambient animals, they do not need specialized care.
 
-Brown rats can be bred with **seeds**. 
+Brown rats can be bred with **wheat seeds**. 
 
 
 ## Usage
