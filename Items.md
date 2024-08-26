@@ -1,4 +1,4 @@
-> Tip: Use the ctrl+F function to find a specific item!
+> Tip: Use the CTRL+F function to find a specific item!
 
 ## Tools and helpful items
 - [[Animal data book]]
