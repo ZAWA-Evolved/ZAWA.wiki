@@ -40,10 +40,10 @@
 ### [[Dottyback]]
 ### [[Gramma]]
 ### [[Honey bee]]
-### Large meat
+### [[Large meat]]
 ### [[Leafcutter ant]]
 ### [[Marine angelfish]]
-### Medium meat
+### [[Medium meat]]
 ### [[Plecostomus]]
 ### [[Praying mantis]]
 - African praying mantis
@@ -60,7 +60,7 @@
 - Common yellow scorpion
 - Giant hairy desert scorpion
 - Red claw scorpion
-### Small meat
+### [[Small meat]]
 ### [[Tarantula]]
 - Antilles pinktoe tarantula
 - Brazilian black tarantula
@@ -81,13 +81,12 @@ See: [[Enrichment|Animal-care#Enrichment]]
 
 ## Feeder items
 *See: [[Rotting log]], [[Rock hide]], [[Bug box]], and [[Mussel box]]*
-### Clam
-### Earthworm
-### Leafcutter ant
-### Mealworms
-### Mussels
-### Shrimp
-### Termites
+### [[Clam]]
+### [[Earthworm]]
+### [[Mealworms]]
+### [[Mussels]]
+### [[Shrimp]]
+### [[Termites]]
 
 ## [[Kibble]]
 ### [[Carnivore kibble|Kibble#Carnivore kibble]]
