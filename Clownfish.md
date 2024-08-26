@@ -9,11 +9,11 @@ Clownfish cannot be tamed, but are still perfect for your exhibits anyways! As [
 
 
 ## Care
-Clownfish have 1 heart (2 points) of health, can deal 0 hearts of damage, and drop [[raw clownfish|Items#raw clownfish]] upon death.
+Clownfish have 1 heart (2 points) of health, can deal 0 hearts of damage, and drop raw clownfish upon death.
 
 As ambient animals, they do not need specialized care. 
 
-Clownfish can be bred with [[shrimp|Items#shrimp]].
+Clownfish can be bred with **[[shrimp]]**.
 
 
 ## Usage
