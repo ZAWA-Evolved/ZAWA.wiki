@@ -1,6 +1,6 @@
 **Rotting logs** are decorative blocks.
 
-Rotting logs appear as hollow, fallen logs with dirt, grass, or another substrate inside. These blocks generate naturally\* as part of **fallen trees** in forest, taiga, jungle, dark forest, and savanna biomes.
+Rotting logs appear as hollow, fallen logs with dirt, grass, or another substrate inside.
 
 When broken, each block has a 10% chance to yield 1-4 [[feeder insects|Bug-box]] by default. With a Fortune-enchanted tool, this chance increases to 14% at Fortune I, 25% at Fortune II, and 100% at Fortune III.
  - Acacia rotting logs drop **termites.**
@@ -17,5 +17,3 @@ Rotting logs can be crafted with **2x Logs of their type and 1x Dirt.**
 | Ingredients | Crafting Recipe |
 | --- | --- |
 | Matching Log +<br>Dirt | ![](https://i.imgur.com/HovYGNk.png) |
-
-*\*Natural generation is not implemented in current versions, you must craft them to obtain them.*
