@@ -2,7 +2,7 @@
 
 Rotting logs appear as hollow, fallen logs with dirt, grass, or another substrate inside.
 
-When broken, each block has a 10% chance to yield 1-4 [[feeder insects|Bug-box]] by default. With a Fortune-enchanted tool, this chance increases to 14% at Fortune I, 25% at Fortune II, and 100% at Fortune III.
+When broken, each block has a 10% chance to yield 1-4 [[feeder insects|Bug-box#insects]] by default. With a Fortune-enchanted tool, this chance increases to 14% at Fortune I, 25% at Fortune II, and 100% at Fortune III.
  - Acacia rotting logs drop **termites.**
  - Birch rotting logs drop **earthworms** and **leafcutter ants.**
  - Dark oak rotting logs drop **earthworms** and **mealworms.**
