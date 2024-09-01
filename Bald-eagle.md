@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/6da64458-224b-4c1e-ab94-a2bfc7c34a14)
+_(image by: alonetraveler)_
+
 The **bald eagle** is a [[small|List-of-animals-by-size#small]] [[bird of prey|List-of-animals-by-type#birds-of-prey]]. They are native to the continental [[United States|List-of-animals-by-region#north-america]]. 
 
 In real life, bald eagles are a national symbol of the United States, and a significant cultural animal for many native American tribes. They are threatened by several factors: poaching, pollution, and habitat loss, and more.
