@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/f3150e04-5c78-49f3-8d59-315a3dfa90c5)
+_(image by: alonetraveler)_
+
 Bettas are [[ambient|Animal-stats#size]] freshwater fish that live in shallow streams, canals, and rice paddies. They have a specialized organ called a "labyrinth," and they can breathe oxygen directly from the air. 
 
 
