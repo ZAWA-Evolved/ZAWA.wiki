@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/596ce0a5-768b-4ccc-9031-c30433fbb730)
-_(image by: alometraveler)_
+_(image by: alonetraveler)_
 
 Peaceful, hardy, and brightly colored, gramma are popular marine fish to keep. Though they usually get along with their nautical neighbors, gramma can be plucky when it comes to territory, and quickly chase off intruders. If you can find a reef, you can keep gramma fish yourself! From the iconic royal gramma to the newly-discovered, rare golden basslet, these vibrant tropical fish are ready to bring life to any aquarium.
 
