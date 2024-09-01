@@ -1,4 +1,6 @@
-**<p align="center"> This page is a work in progress! </p>**
+![image](https://github.com/user-attachments/assets/94fd7ed5-5435-4713-8c95-c285bfc778ff)
+_(image by: alonetraveler)_
+
 ## Spawning and taming
 Praying mantises are [[rare|Animal-stats#rarity]] spawns in [[dry grassland|List-of-animals-by-biome#dry grassland]] (African, devil's flower), [[temperate forest|List-of-animals-by-biome#temperate forest]] (Chinese, European), [[dry rainforest|List-of-animals-by-biome#dry rainforest]] (ghost), [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (orchid) biomes. They spawn alone.
 
