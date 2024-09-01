@@ -1,4 +1,6 @@
-**<p align="center"> This page is a work in progress! </p>**
+![image](https://github.com/user-attachments/assets/596ce0a5-768b-4ccc-9031-c30433fbb730)
+_(image by: alometraveler)_
+
 Peaceful, hardy, and brightly colored, gramma are popular marine fish to keep. Though they usually get along with their nautical neighbors, gramma can be plucky when it comes to territory, and quickly chase off intruders. If you can find a reef, you can keep gramma fish yourself! From the iconic royal gramma to the newly-discovered, rare golden basslet, these vibrant tropical fish are ready to bring life to any aquarium.
 
 ## Spawning and taming
@@ -19,10 +21,6 @@ Grammas can be bred with [[mussels]].
 **Gramma** is a food item obtained from Grammas when killed, and is part of several [[diets]] to feed tamed animals.
 ### Food
 Eating one raw gramma restores 2 hunger.
-
- 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 There are four species of grammas represented in ZAWA Evolved: golden basslet, black cap basslet, royal gramma, and yellow lined basslet.
