@@ -1,4 +1,6 @@
-**<p align="center"> This page is a work in progress! </p>**
+![image](https://github.com/user-attachments/assets/ba32eaab-80a5-41cb-89a7-e7dc9be9ca16)
+_(image by: alonetraveler)_
+
 ## Spawning and taming
 Scorpions are [[rare|Animal-stats#rarity]] spawns in [[deep rainforest|List-of-animals-by-biome#deep rainforest]] (emperor, red claw, Asian forest),  [[hot desert|List-of-animals-by-biome#hot desert]] (hairy desert, common yellow), and [[dry grassland|List-of-animals-by-biome#dry grassland]] (Arizona bark, northern) biomes. They spawn alone.
 
@@ -13,13 +15,8 @@ As ambient animals, they do not need specialized care.
 
 Scorpions can be bred with [[termites|Items#termite]]. 
 
-
 ## Usage
 When killed, scorpions drop a species specific scorpion item, and are part of several [[diets]] to feed tamed animals.
-
-
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 There are seven species represented in ZAWA Evolved: Arizona bark scorpion, Asian forest scorpion, emperor scorpion, northern scorpion, common yellow scorpion, giant hairy desert scorpion, and red claw scorpion.
