@@ -1,5 +1,5 @@
-**Plecostomus** are [[ambient]] fish.
-
+![image](https://github.com/user-attachments/assets/adfba3d3-cbe1-44eb-80ff-e301f132b344)
+_(image by: alonetraveler)_
 
 ## Spawning and taming
 Plecostomus are [[uncommon|Animal-stats#rarity]] spawn in water features of [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes. They spawn alone.
