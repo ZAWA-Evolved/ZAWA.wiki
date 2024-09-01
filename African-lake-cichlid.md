@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/788612e5-729d-4b0c-ac3c-bc6729034830)
+_(image by: alonetraveler)_
+
 **African lake cichlids** are [[ambient]] freshwater fish. Colorful, easy to breed, and easy to keep in captivity, they are the best friend of any exhibit designer.
 
 In real life, african lake cichlids are diverse specialists, beloved by both new and veteran aquarists for their feisty personalities and bright colors. There are hundreds of species across just a few lakes in East Africa.
@@ -18,19 +21,8 @@ As ambient animals, they do not need specialized care.
 
 African lake cichlids can be bred with **wheat seeds**. 
 
-
 ## Usage
 **Cichlid** is a food item obtained from African lake cichlids when killed, and is part of several [[diets]] to feed tamed animals.
-
- 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
-Lake cichlids are semi-aggressive (note: they will not attack other fish entities) freshwater fish that are very popular with new and veteran aquarists for their bright colors, active temperament, and hardy health. In the wild, there are thousands of species of cichlids across isolated African lakes, all of which live in an incredible population density.
-
-Cichlids take well to being housed with other semi-aggressive freshwater fish but cannot be housed with smaller, more passive fish. Because they can be bullies to other fish, it's important to make sure any water feature with cichlids is heavily planted and has lots of rocky hiding places. [[Java moss|Plants#java-moss]], [[Amazon swords|plants#amazon-sword]], [[hornwort|plants#hornwort]], and [[myrio|plants#myrio]] can be layered in a way that allows fish to feel safe, and also allows visitors a good view of your tank. With Evolved moved over to 1.16, using waterlogged stairs, slabs and other blocks is a great way to add hiding places to tanks.
-
-In other African animal exhibits, cichlids are a great filler. Try building an underwater view of your semi-aquatics' pools, with a massive school of different cichlids. 
 
 ## Variants
 There are 12 species variants of African lake cichlid, although only 8 (electric yellow cichlid, red zebra cichlid, demason cichlid, maingano cichlid, dogtooth cichlid, pemba flame cichlid, flameback cichlid, and duboisi cichlid) will spawn in your world. The remaining 4 (red blotch zebra cichlid, yellow peacock cichlid, german red peacock cichlid, and blue tiger peacock cichlid) are captive-bred only variants that will not spawn in the wild.
