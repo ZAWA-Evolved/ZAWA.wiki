@@ -22,9 +22,6 @@ Corydoras can be bred with **beetroot seeds**.
 ### Food
 Eating one raw corydoras restores 2 hunger.
 
- 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 There are five species of corydoras represented in ZAWA Evolved: green corydoras, panda corydoras, gold corydoras, julii corydoras, and skunk corydoras.
