@@ -1,4 +1,6 @@
-**<p align="center"> This page is a work in progress! </p>**
+![image](https://github.com/user-attachments/assets/639797c0-2c2a-4bf1-8494-837cc09fe27f)
+_(image by: alonetraveler)_
+
 Corydoras are small, humble catfish from South America. While lots of catfish can grow several feet long, "cories" only get about 2-3 inches! All species of corydoras are docile, but active, and very fun for both expert zookeepers and novice aquarists to take care of.
 
 ## Spawning and taming
