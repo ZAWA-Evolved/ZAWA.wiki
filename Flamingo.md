@@ -1,3 +1,6 @@
+![image](https://github.com/user-attachments/assets/93e98065-7cee-404c-8283-8978840738c2)
+_(image by: alonetraveler)_
+
 Flamingos are smart, social, and long-lived shellfish specialists, who use unique toothed beaks to filter feed. These gentle, gregarous birds are a wonderful addition to any zoo or park!
 
 ## Spawning and taming
