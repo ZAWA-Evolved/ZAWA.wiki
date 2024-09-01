@@ -1,5 +1,5 @@
-**Leafcutter ants** are [[ambient]] invertebrates.
-
+![image](https://github.com/user-attachments/assets/0f62500b-e62f-4c20-be61-a157efb82ce0)
+_(image by: alonetraveler)_
 
 ## Spawning and taming
 Leafcutter ants are [[rare|Animal-stats#rarity]] spawns in [[wet rainforest|List-of-animals-by-biome#wet rainforest]] biomes in groups of 4-6.
