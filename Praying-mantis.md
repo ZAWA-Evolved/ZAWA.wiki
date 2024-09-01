@@ -19,10 +19,6 @@ Praying mantises can be bred with [[mealworms|Items#mealworm]].
 ## Usage
 When killed, praying mantises drop a species specific praying mantis item, and are part of several [[diets]] to feed tamed animals.
 
-
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
-
 ## Variants
 There are six species of praying mantis represented in ZAWA Evolved: Chinese mantis, orchid mantis, European mantis, African mantis, devil’s flower mantis, and ghost mantis.
 
