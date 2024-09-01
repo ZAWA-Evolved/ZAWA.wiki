@@ -1,4 +1,6 @@
-**<p align="center"> This page is a work in progress! </p>**
+![image](https://github.com/user-attachments/assets/16e21dd7-0c67-4aa1-bd4d-a20f76673f9d)
+_(image by: alonetraveler)_
+
 These jewels of the skies, whether placed in their own house or flying free around a park, bring lots of life to any building. In Evolved, you can find and breed a whopping 11 different species!
 
 ## Spawning and taming
@@ -18,10 +20,6 @@ Butterflies can be bred with **sugar**.
 
 ## Usage
 When killed, butterflies drop a species specific butterfly item, and are part of several [[diets]] to feed tamed animals.
-
-
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 There are 11 species of butterfly represented in ZAWA: monarch butterfly, green hairstreak butterfly, red admiral butterfly, cabbage white butterfly, Eastern tiger swallowtail butterfly, black swallowtail butterfly, cloudless sulphur butterfly, blue morpho butterfly, zebra swallowtail butterfly, tawny emperor butterfly, white checkered butterfly.
