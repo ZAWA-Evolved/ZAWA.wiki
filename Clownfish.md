@@ -1,4 +1,5 @@
-**<p align="center"> This page is a work in progress! </p>**
+![image](https://github.com/user-attachments/assets/905f75df-f05a-408e-9601-aacac53ad749)
+_(image by: alonetraveler)_
 
 ## Spawning and taming
 Clownfish are [[uncommon|Animal-stats#rarity]] spawns in [[tropical ocean|List-of-animals-by-biome#tropical ocean]] biomes. They always spawn in schools of 2-3 fish. 
@@ -7,7 +8,6 @@ As ambient, [[timid|Animal-stats#temperament]] animals, they can be [[picked up|
 
 Clownfish cannot be tamed, but are still perfect for your exhibits anyways! As [[medium|Animal-stats#speed]] speed animals, it may take you a couple of tries. 
 
-
 ## Care
 Clownfish have 1 heart (2 points) of health, can deal 0 hearts of damage, and drop raw clownfish upon death.
 
@@ -15,15 +15,10 @@ As ambient animals, they do not need specialized care.
 
 Clownfish can be bred with **[[shrimp]]**.
 
-
 ## Usage
 **Clownfish** is a food item obtained from clownfish when killed, and is part of several [[diets]] to feed tamed animals.
 ### Food
 Eating one raw clownfish restores 2 hunger.
-
- 
-## Exhibit building
-_(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)_
 
 ## Variants
 There are 6 variants of clownfish: ocellaris, maroon, black saddleback, tomato, domino, and black storm. Domino and black storm are captive-bred variants.
