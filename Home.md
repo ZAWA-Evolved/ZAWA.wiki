@@ -1,4 +1,7 @@
-# Welcome!
+# ZAWA: Evolved Wiki
+
+<img src="https://github.com/user-attachments/assets/eb20f203-bcb7-4ce7-9ec8-ec2675b5bbdb" width="600px">
+
 
 This is the **official ZAWA: Evolved wiki**! It is maintained by ZAWA staff, and should contain accurate information on the mod.
 
