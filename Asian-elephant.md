@@ -16,7 +16,6 @@ Their large size, territorial nature and herding nature means Asian elephants ar
 
 Asian elephants can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
-
 ## Care
 Asian elephants have 50 hearts (100 points) of health, can deal 7 hearts (14 points) of damage, and drop 3 [[large meat|Items#large meat]], 2 bones, and 4 leather upon death. 
 
