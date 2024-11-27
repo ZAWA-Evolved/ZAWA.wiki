@@ -8,8 +8,8 @@ Interacting with a branch block yields 2 enrichment points for an animal.
 
 As an exhibit building block, branches are extremely versatile. [[Birds|List-of-animals-by-type#birds]] and [[primates|List-of-animals-by-type#primates]] can perch or hang off of branches. Combined with leaves and logs, they can be used to custom build realistic trees, branch climbing areas and simulated driftwood.
 
-Sixteen branches can be crafted with **4x Stripped Oak Log and 1x Iron Ingot.**
+Sixteen branches can be crafted with **4x Stripped Oak Log and 1x Iron Nugget.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Stripped Oak Log +<br>Iron Ingot | ![](https://i.imgur.com/FrwAyaE.png) |
+| Stripped Oak Log +<br>Iron Nugget | ![](https://github.com/user-attachments/assets/793e98c8-00af-4bd4-a2ad-567adf4bab6a) |
