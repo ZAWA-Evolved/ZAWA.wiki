@@ -17,7 +17,7 @@ Sixteen ropes can be crafted with **8x String and 1x Iron Nugget.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| String +<br>Iron Nugget | ![](https://i.imgur.com/cDY1IVz.png) |
+| String +<br>Iron Nugget | ![](https://github.com/user-attachments/assets/f9380d6b-0879-4e84-ab7f-eaec6f828e66) |
 
 Rope is a required crafting ingredient for several other items, such as the [[tire swing]], [[hanging browse]], and [[puzzle feeder]].
 
