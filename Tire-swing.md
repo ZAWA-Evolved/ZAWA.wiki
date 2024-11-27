@@ -13,4 +13,4 @@ One tire swing can be crafted with **1x [[Rope]] and 4x Black Concrete.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Rope +<br>Black Concrete | ![](https://i.imgur.com/oFRF6UU.png) |
+| Rope +<br>Black Concrete | ![](https://github.com/user-attachments/assets/67e65f6b-c32b-4650-8435-26081dc78d49) |
