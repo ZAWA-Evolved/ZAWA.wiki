@@ -14,4 +14,4 @@ Four rock hides can be crafted with **2x Stone of their type and 1x Dirt.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Matching Stone +<br>Dirt | ![](https://i.imgur.com/cl4ltOw.png) |
+| Matching Stone +<br>Dirt | ![](https://github.com/user-attachments/assets/afeecff8-1e2b-4db1-b2a6-85543ac7d254) |
