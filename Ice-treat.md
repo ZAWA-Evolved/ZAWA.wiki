@@ -6,4 +6,15 @@ There are two variants of the ice treat: the **apple ice treat** is usable by ma
 
 Four apple ice treats can be crafted with **4x ice and 1x apple**.
 
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Ice +<br>Apple | ![](https://github.com/user-attachments/assets/6734225c-706e-4d9a-8516-8600bfa67c31) |
+
+
+
 Four beef ice treats can be crafted with **4x ice and 1x raw beef.** 
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| Ice +<br>Beef | ![](https://github.com/user-attachments/assets/b062ea86-73ec-441f-9988-83f001611f78) |
+
