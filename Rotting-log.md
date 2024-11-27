@@ -16,4 +16,4 @@ Rotting logs can be crafted with **2x Logs of their type and 1x Dirt.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Matching Log +<br>Dirt | ![](https://i.imgur.com/HovYGNk.png) |
+| Matching Log +<br>Dirt | ![](https://github.com/user-attachments/assets/43198af7-2233-467c-aaac-2c525872bf7c) |
