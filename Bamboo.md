@@ -10,7 +10,7 @@ Both bamboo plants behave identically to vanilla minecraft's bamboo: they can be
 # Bamboo blocks
 | **Bamboo** | **Bamboo slab** | **Bamboo stairs** |
 | --- | --- | --- |
-| <img src="https://media.discordapp.net/attachments/954857218187075644/954863780267974737/ezgif.com-gif-maker.gif" height="200px"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957033934540144660/ezgif.com-gif-maker_1.gif" width="200px"> | <img src="https://cdn.discordapp.com/attachments/954857218187075644/957033934305239100/ezgif.com-gif-maker.gif" height="200px"> |
+| <img src="https://github.com/user-attachments/assets/e75bff35-5434-4397-aa6b-5d4a82f08ed8" height="200px"> | <img src="https://github.com/user-attachments/assets/77b6062b-9b48-4935-8337-e4fa11172abf" width="200px"> | <img src="https://github.com/user-attachments/assets/1db1f34a-4403-408d-99be-e95d48f7ae26" height="200px"> |
 
 **Bamboo** is a building block that comes in 3 different varieties; vanilla green, and zawa black and yellow.
 
@@ -34,14 +34,15 @@ One **tiny bamboo** can be crafted with **1x Bamboo of the same variety** and 1x
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| Dwarf bamboo | Matching Bamboo +<br>Dirt | ![]() |
-| Tiny bamboo | Matching Bamboo +<br>Dirt | ![]() |
+| Dwarf bamboo | Matching Bamboo +<br>Dirt | ![](https://github.com/user-attachments/assets/28d1c0c3-030d-4349-9c5c-138cb5212ba9) |
+| Tiny bamboo | Matching Bamboo +<br>Dirt | ![](https://github.com/user-attachments/assets/5519c4f6-29b8-4d1e-a86c-76b13c89b9a7) |
+
 
 
 ## Bamboo door
 | **Bamboo door** | **Bamboo trapdoor** |
 | --- | --- |
-| <img src="https://media.discordapp.net/attachments/954857218187075644/955359462582005820/ezgif-5-d24c32c315.gif" height="200px"> | <img src="https://media.discordapp.net/attachments/954857218187075644/955504666966380554/ezgif-4-f589c56e98.gif" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/d6c3e965-adc0-40c9-b8ad-55fcc947878f" height="200px"> | <img src="https://github.com/user-attachments/assets/fd5db4ac-a5f6-415f-bafb-9921251bf40b" width="200px"> |
 
 **Bamboo doors** and **bamboo trapdoors** behave identically to vanilla wooden doors and trapdoors. They can be opened without the use of redstone by the player.
 
