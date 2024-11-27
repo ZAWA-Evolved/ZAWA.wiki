@@ -4,4 +4,5 @@
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Paper +<br>Capture Cage +<br>Kibble | ![release-form](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/72f9258f-248b-4559-bcea-165cb347d333) |
+| Paper +<br>Capture Cage +<br>Kibble | ![](https://github.com/user-attachments/assets/3a07c380-bd7e-4f69-974c-b65037c63b44) |
+
