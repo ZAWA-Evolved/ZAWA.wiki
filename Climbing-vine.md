@@ -11,4 +11,4 @@ Sixteen climbing vines can be crafted with **4x Jungle Leaves, 5x Vines and 1x I
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Jungle Leaves +<br>Vines +<br>Iron Nugget | ![]() |
+| Jungle Leaves +<br>Vines +<br>Iron Nugget | ![](https://github.com/user-attachments/assets/0dfac02e-9623-4cbf-8929-66836e894bca) |
