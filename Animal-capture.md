@@ -8,6 +8,10 @@ Tranquilizer guns are only traded by Weaponsmiths and cannot be crafted in survi
 One tranquilizer gun can be traded for **6x Emeralds** from a Weaponsmith villager.  
 Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Venom bottle]], and 1x Wool of any color.**
 
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Tranquilizer Dart | Iron Nugget +<br>Venom Bottle +<br> Any Wool | ![](https://github.com/user-attachments/assets/305b0e9d-80e1-424b-b82f-fd3d9bbd4462) |
+
 
 # Bare hand capture
 [[Ambient|List-of-animals-by-size#ambient]], [[tiny|List-of-animals-by-size#tiny]], and [[small|List-of-animals-by-size#small]] animals can be **picked up** by right clicking them with an empty hand. Animals can then be set down by sneaking.
@@ -15,6 +19,10 @@ Four tranquilizer darts can be crafted with **1x Iron Nugget, 1x [[Venom bottle]
 Timid, neutral, and tamed animals of all [[temperaments|Animal-stats#Temperament]] will tolerate this, but wild defensive, territorial, or aggressive animals consider this an attack and will begin to deal damage to the player. Any damage can be negated while holding these dangerous animals if the player has a [[handling glove]] equipped in their offhand.
 
 This is a safe option to move smaller tame animals around a zoo facility, and potentially a viable way to bring less dangerous wild animals into a safe location to tame them.
+
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Handling Glove | Iron Nugget +<br>Leather | ![](https://github.com/user-attachments/assets/0a73f2f0-6141-4ec4-89d3-a6b85e6bf36b) |
 
 
 # Capture net
@@ -24,7 +32,12 @@ Using the capture net on an entity deals 1 heart (2 points) of damage to an anim
 
 Capture nets have four uses before breaking. They can be repaired in an anvil with an **iron ingot.**
 
-One capture net can be crafted with **3x [[Rope]], 1x Iron and 1x Stick.**
+One capture net can be crafted with **3x [[Rope]], 1x Iron Ingot and 1x Stick.**
+
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Capture Net | Rope +<br>Iron Ingot +<br>Stick | ![](https://github.com/user-attachments/assets/e8ad8c02-0c84-4123-b79b-b35af8ecd6a8) |
+
 
 
 # Capture cage
@@ -38,6 +51,11 @@ Animals released from the cage will always be awake and alert, and thus may reac
 
 Capture cages never break, and are fairly costly to craft. One cage can be crafted with **1x Tripwire Hook, 1x Light Weighted Pressure Plate, 4x Iron Trapdoor and 3x Iron Block.**
 
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Capture Cage | Tripwire Hook +<br>Light Weighted Pressure Plate +<br>Iron Trapdoor +<br>Iron Block | ![](https://github.com/user-attachments/assets/cb96a17f-f9cd-4702-b337-363dcde9ac46) |
+
+
 
 # Seine net
 **Seine nets** are used for capturing aquatic animals of any size.
@@ -46,7 +64,12 @@ Only placeable in water, these net blocks are the perfect tool for safely catchi
 
 Once a seine net has caught an animal, it will break into an item containing them and try to float to the surface. Unfortunately, these nets become entangled after use, and as such will break once the animal is released.
 
-Four seine nets can be crafted with **4x Iron and 5x [[Rope]].**
+Four seine nets can be crafted with **4x Iron Ingots and 5x [[Rope]].**
+
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Seine Net | Iron Ingot +<br>Rope | ![](https://github.com/user-attachments/assets/478524f8-d909-4bf3-a2ee-64f4c9518d2c) |
+
 
 
 # Slingshot net
@@ -60,3 +83,7 @@ Net guns are only traded by Weaponsmiths and cannot be crafted in survival. Whil
 
 One net launcher can be traded for **3x Emeralds** from a Weaponsmith villager.
 Two slingshot nets can be crafted with **4x Iron Nugget and 5x String.**
+
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Slingshot Net | Iron Nugget +<br>String | ![](https://github.com/user-attachments/assets/faf5e299-ed57-41db-9c6c-9ca8252f1b29) |
