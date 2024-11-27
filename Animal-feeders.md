@@ -15,7 +15,7 @@ With some exceptions, most feeders can be used for both food and water.
 
 | Food bowl |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980911620916150362/unknown.png" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/893cb7fe-4ea9-41a9-bb28-2eaf42d515d9" width="200px"> |
 
 **Food bowls** are small, metal "dog bowl" style feeders that are meant to be placed on the ground.
 
@@ -31,7 +31,7 @@ Two food bowls can be crafted with **1x Bowl, 2x Iron Ingot, and 3x Black Concre
 
 | Metal trough |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863136968794/unknown.png" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/a6f3321b-bd20-423d-935d-e9bda8b465b7" width="200px"> |
 
 **Metal troughs** are large, livestock-feed style blocks. They connect when placed next to each other. Connected troughs share one inventory.
 
@@ -47,7 +47,7 @@ Four metal troughs can be crafted with **1x Bowl, 3x Iron Ingot, and 5x Iron Nug
 
 | Pedestal feeder |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863342493756/unknown.png" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/08f07654-1c6f-427c-99cc-b34370001e12" width="200px"> |
 
 **Pedestal feeders** are stone "bird bath" type blocks. When **fruit** is placed in them, they show a special model.
 
@@ -63,7 +63,7 @@ One pedestal feeder can be crafted with **1x Stone, 3x Stone Pressure Plate, and
 
 | Stone bowl |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863594160128/unknown.png" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/eda92ba6-41b6-47b1-899b-e9b7139d5aa0" width="200px"> |
 
 **Stone bowls** are small stone crocks that are meant to be placed on the ground.
 
@@ -79,7 +79,7 @@ Two stone bowls can be crafted with **5x Stone and 1x Bowl.**
 
 | Stone trough |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918863816429608/unknown.png" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/97f45369-9ff7-40ea-9022-03b75ccfd6aa" width="200px"> |
 
 **Stone troughs** are rustic, brick tiled fixtures. They connect when placed next to each other. Connected troughs share one inventory.
 
@@ -95,7 +95,7 @@ Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab and 5x Sto
 
 | Wall bowl |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980918864126812200/unknown.png" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/b3e5b50d-be0d-4684-ba2b-8e900ca5a489" width="200px"> |
 
 **Wall bowls** are a sturdy, wall-mounted fixture with an attached wood perch.
 
@@ -111,7 +111,7 @@ One wall bowl can be crafted with **1x Food Bowl, 1x Iron Ingot, 1x Log and 2x I
 
 | Wall forage |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/980928669004468294/ezgif-3-af04e1fece.gif" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/b27bf665-d17e-4a25-ad99-d017b59cbbba" width="200px"> |
 
 **Wall forages** are wooden boxes with a wire fenced front. They are used to provide roughage for [[herbivores|Diets#herbivore]]. As such, they only display "grain" and "leaves" textures. Wall forages cannot be filled with water.
 
