@@ -7,3 +7,8 @@ Interacting with a scented ball gives animals 2 enrichment points. Animals will 
 The [[boomer ball]] is a similar, larger enrichment item for rougher play.
 
 A scented ball can be crafted with **8x White Wool and 1x Ink Sac.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| White Wool +<br>Ink Sac | ![](https://github.com/user-attachments/assets/8feeb391-eed5-4050-bb03-11f954a41108) |
+
