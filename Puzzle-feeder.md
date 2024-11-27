@@ -4,8 +4,8 @@ The **puzzle feeder** has a GUI with 9 inventory slots. [[Food items|Diets]] can
 
 Puzzle feeders work well with [[rope]] and chain, to be mounted from ceilings or ceiling beams of enclosures.
 
-A puzzle feeder can be crafted with **5x Logs, 2x Spruce Slab, 1x [[Rope]], and 1x Dispenser.**
+Two puzzle feeders can be crafted with **5x Wooden Slab, 1x [[Rope]], and 1x Dispenser.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Any Log +<br>Spruce Slab +<br>Rope +<br>Dispenser | ![](https://i.imgur.com/UTZSWh8.png) |
+| Any Wooden Slab +<br>Rope +<br>Dispenser | ![](https://github.com/user-attachments/assets/aafe301e-f6d0-4aaa-bd5c-77c7428e0903) |
