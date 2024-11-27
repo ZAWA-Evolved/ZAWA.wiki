@@ -8,7 +8,8 @@ It can be traded from [[zookeeper|NPCs#Zookeeper]] NPCs as well as crafted, thou
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Banner +<br>Block of Iron +<br>Minecart with Chest +<br>Black Concrete +<br>Block of Redstone | ![zoo cart](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7f415bbd-2b38-489c-a3e5-3c5ca675e177) |
+| Banner +<br>Block of Iron +<br>Minecart with Chest +<br>Black Concrete +<br>Block of Redstone | ![](https://github.com/ZAWA-Evolved/ZAWA/assets/36017380/7f415bbd-2b38-489c-a3e5-3c5ca675e177) |
+
 
 ## Customization
 Like with animal species variants, players can pick what color of zoo cart they would like by holding down **shift** and right-clicking until the color they would like shows up. Zoo carts match [[zookeeper uniforms|zookeeper uniform]].
