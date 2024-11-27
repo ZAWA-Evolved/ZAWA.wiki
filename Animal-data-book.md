@@ -8,5 +8,5 @@ An animal data book can be crafted with **1x [[earthworm]], 1x leaves, 2x feathe
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Earthworm +<br>Leaves +<br> Feather +<br> Dirt +<br> Book | ![](https://github.com/user-attachments/assets/c769398f-169b-44f1-8535-2ff314d5e907) |
+| Earthworm +<br>Any Leaves +<br> Feather +<br> Dirt +<br> Book | ![](https://github.com/user-attachments/assets/c769398f-169b-44f1-8535-2ff314d5e907) |
 
