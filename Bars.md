@@ -8,29 +8,32 @@ Bars come in four variants: **acrylic, steel, wire, and zoo.** All of these bloc
 * All bars and bar-related blocks can be waterlogged.
 * Like vanilla glass, bars, trapdoors, doors, blocks and slabs all allow unfiltered light through.
 
-All bar fences can be crafted into **bar doors** with **3x iron nugget and 3x fences.** Despite being crafted out of metal, bar doors all behave like wooden doors and can be opened with a right-click, as well as with redstone.
+All bar fences can be crafted into **four full blocks** with **4x bar fences**.
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| Door | Iron Nugget + <br>Matching Fence | ![](https://i.imgur.com/MgDnY8h.png) |
+| Bars | Matching Fence | ![](https://github.com/user-attachments/assets/76d6265f-eabe-4beb-857b-a2fd44aa3c0c) |
 
-All bar fences can be crafted into **trapdoors** with **2x iron nugget and 2x fences.** Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Animal-stats#aggressive]] animals.
 
-| Type | Ingredients | Crafting Recipe |
-| --- | --- | --- |
-| Trapdoor | Iron Nugget + <br>Matching Fence | ![](https://i.imgur.com/93mYMJ3.png) |
-
-All bar fences can be crafted into **two full blocks** with **4x fences**.
+All bars can be crafted into **three bar doors** with **6x bars** vertically. Despite being crafted out of metal, bar doors all behave like wooden doors and can be opened with a right-click, as well as with redstone.
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| Bars | Matching Fence | ![](https://i.imgur.com/zqoQeBr.png) |
+| Door | Iron Nugget + <br>Matching Fence | ![](https://github.com/user-attachments/assets/68f60e44-8b78-4d18-8389-813ce530696f) |
 
-Bars can be crafted into **bar slabs** with **3x bars.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates.
+
+All bars can be crafted into **two trapdoors** with **6x bars** horizontally. Trapdoors can be used to create safe feeding doors for zookeepers, to avoid direct contact with [[aggressive|Animal-stats#aggressive]] animals.
 
 | Type | Ingredients | Crafting Recipe |
 | --- | --- | --- |
-| Slab | Matching Bars | ![](https://i.imgur.com/qYrCTUF.png) |
+| Trapdoor | Iron Nugget + <br>Matching Fence | ![](https://github.com/user-attachments/assets/1cab68d1-3502-4ad1-9c06-2ab1e1829eb1) |
+
+
+Bars can be crafted into **six bar slabs** with **3x bars.** Bar slabs are versatile blocks that are perfect for enclosing [[bird|List-of-animals-by-type#birds]], [[primate|List-of-animals-by-type#primates]], or [[big cat|List-of-animals-by-type#feline-and-catlike-animals]] exhibits to prevent escapes, or creating overhangs or "barbed wire" on large animal exhibits. They can also be used to make drainage grates.
+
+| Type | Ingredients | Crafting Recipe |
+| --- | --- | --- |
+| Slab | Matching Bars | ![](https://github.com/user-attachments/assets/1069fb84-8744-4ef1-bdb1-8e8c803276eb) |
 
 
 
@@ -45,7 +48,7 @@ Eight acrylic bars can be crafted with **8x [Wire Bars](#wire-bars) around 1x Bl
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Wire Bars + <br>Black Dye | ![](https://i.imgur.com/8KY6c3n.png) |
+| Wire Bars + <br>Black Dye | ![](https://github.com/user-attachments/assets/8b15139d-40a9-49bc-90e9-8c689104ed01) |
 
 
 
@@ -60,7 +63,7 @@ Sixteen steel bars can be crafted with **2x Iron Nugget and 4x Iron Ingot.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Iron Nugget + <br>Iron Ingot | ![](https://i.imgur.com/ZtQTMbW.png) |
+| Iron Nugget + <br>Iron Ingot | ![](https://github.com/user-attachments/assets/a064f8d5-f35e-4fc4-ba51-86210be14c92) |
 
 
 
@@ -75,7 +78,7 @@ Sixteen wire bars can be crafted with **3x Iron Nugget and 3x Iron Ingot** in an
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Iron Nugget + <br>Iron Ingot | ![](https://i.imgur.com/BzUDCLO.png) |
+| Iron Nugget + <br>Iron Ingot | ![](https://github.com/user-attachments/assets/435e3842-f982-4afb-83e5-f02d98207514) |
 
 
 
@@ -90,4 +93,4 @@ Eight zoo bars can be crafted with **8x [Steel Bars](#steel-bars) around 1x Gree
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Steel bars + <br>Green Dye | ![](LINK) |
+| Steel bars + <br>Green Dye | ![](https://github.com/user-attachments/assets/79823b18-70ee-4036-ae2e-4cc52571ca78) |
