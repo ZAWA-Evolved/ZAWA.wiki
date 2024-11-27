@@ -4,8 +4,9 @@ Scratching posts are a versatile block, and can be used as enrichment by a large
 
 They can be stacked up to make parts of climbable structures, paired with fences and [[branches|branch]]. As decorative building blocks, scratching posts can be used to make fence posts or support beams for buildings.
 
-Scratching posts are crafted with **3x Wood and 6x String.** This recipe yields **8 scratching post blocks.**
+Scratching posts are crafted with **3x Log and 6x Rope.** This recipe yields **8 scratching post blocks.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Any Log +<br>String | ![](https://i.imgur.com/gPb7iCT.png) |
+| Any Log +<br>Rope | ![](https://github.com/user-attachments/assets/677267d5-b4f9-40ac-9be2-2a1312cece74) |
+
