@@ -4,8 +4,9 @@ Many species of animal seek out mineral licks, and **salt licks** are a way for 
 
 Salt licks, once placed, are a destructible block similar to vanilla cake, with 10 total uses. By interacting with a salt lick, animals receive 4 enrichment points, as well as restore 1 heart (2 points) of health. As such, they are a practical way to heal animals injured by [[capture|Animal-capture]] or accidents.
 
-Two salt licks can be crafted with **2x White Concrete Powder and 1x Stick.**
+Two salt licks can be crafted with **2x White Concrete and 1x Stick.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| White Concrete Powder +<br>Stick | ![](https://i.imgur.com/xLHZwQb.png) |
+| White Concrete +<br>Stick | ![](https://github.com/user-attachments/assets/b1dfc146-d526-46e9-aa58-b90d2d377aa4) |
+
