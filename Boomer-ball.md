@@ -7,3 +7,7 @@ Interacting with a boomer ball gives animals 2 enrichment points. Animals will "
 The [[scented ball]] is a similar, smaller enrichment item.
 
 A boomer ball can be crafted with **8x White Concrete and 1x Gravel.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| White Concrete +<br>Gravel | ![](https://github.com/user-attachments/assets/d34b45b5-9f81-4ae9-9529-13e08e270970) |
