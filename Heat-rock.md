@@ -6,8 +6,8 @@ Unlike the [[heat lamp]], heat rocks have a very small interaction radius, and a
 
 The [[heat lamp]] is a similar item, used by many of the same animals.
 
-One heat rock can be crafted with **1x Redstone Block, 2x Stone and 3x Stone Slab.**
+One heat rock can be crafted with **1x Redstone Dust, and 5x Stone Slab.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Redstone Block +<br>Stone +<br>Stone Slab | ![](https://i.imgur.com/UfXrsI3.png) |
+| Redstone Dust +<br>Stone Slab | ![](https://github.com/user-attachments/assets/b9ef4602-92a3-4195-8a00-9cce8945f363) |
