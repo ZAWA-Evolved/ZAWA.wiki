@@ -9,7 +9,8 @@ Four sprinklers can be crafted with **1x Water Bucket, and 3x Iron Nuggets.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Water Bucket +<br>Iron Nugget | ![](https://i.imgur.com/04A7ojS.png) |
+| Water Bucket +<br>Iron Nugget | ![](https://github.com/user-attachments/assets/01a56db9-ac90-40b9-b6ed-8d15e407adc3) |
+
 
 ### Rain/Mist
 This setting provides a playful spray of water for animals. It can be used to simulate rainforest weather and humidity, give dry-climate animals a way to cool off, or simply be used as a decoration on zoo grounds.
