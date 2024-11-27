@@ -2,8 +2,8 @@
 
 The [[heat rock]] is a similar item, used by many of the same animals.
 
-Two heat lamps can be crafted with **1x Chain, 1x Redstone Block, 1x Quartz Block, 2x Glass Pane and 2x Quartz Slab.**
+One heat lamp can be crafted with **3x Iron Nugget, 2x Glass Pane and 1x Redstone Torch.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Chain +<br>Redstone Block +<br>Quartz Block +<br>Glass Pane +<br>Quartz Slab | ![](https://i.imgur.com/1GunjU6.png) |
+| Iron Nugget +<br>Glass Pane +<br>Redstone Torch | ![](https://github.com/user-attachments/assets/fdb13d8a-15fc-426d-97a8-480e262450b0) |
