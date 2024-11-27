@@ -8,10 +8,12 @@ A **hay hanging browse** can be crafted with **4x [[Yellow bamboo|Plants#bamboo]
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Yellow Bamboo +<br>Rope +<br>Hay Bale | ![](https://i.imgur.com/jyjWli9.png) |
+| Yellow Bamboo +<br>Rope +<br>Hay Bale | ![](https://github.com/user-attachments/assets/bed8183e-3db1-435f-9752-bef154fcd128) |
+
 
 A **leaf hanging browse** can be crafted with **4x [[Yellow bamboo|Plants#bamboo]], 1x [[Rope]], and 1x Jungle Leaves.**
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Yellow Bamboo +<br>Rope +<br>Jungle Leaves | ![](https://i.imgur.com/Lpd7kXM.png) |
+| Yellow Bamboo +<br>Rope +<br>Jungle Leaves | ![](https://github.com/user-attachments/assets/ce284b13-62d8-4497-aa27-46d67553ffe4) |
+
