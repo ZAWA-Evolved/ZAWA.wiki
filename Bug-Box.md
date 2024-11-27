@@ -1,6 +1,6 @@
 | **Bug box** |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/957041427299323924/bug_box.png" height="200px"> |
+| <img src="https://github.com/user-attachments/assets/c1d9a973-44bd-48d9-afe9-d6e428dd1c23" height="200px"> |
 
 The **bug box** is an item used to breed **insects** as animal feed. They appear as several stacked trays of substrate, with veggie scraps inside.
 
