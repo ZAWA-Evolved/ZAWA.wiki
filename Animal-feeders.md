@@ -91,6 +91,21 @@ Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab and 5x Sto
 
 
 
+## Underwater feeder
+
+| Underwater feeder |
+| --- |
+| <img src="" width="200px"> |
+
+
+Two underwater feeders can be crafted with **.**
+
+| Ingredients | Crafting Recipe |
+| --- | --- |
+| | ![]() |
+
+
+
 ## Wall bowl
 
 | Wall bowl |
