@@ -1,6 +1,6 @@
 | **Mussel box** |
 | --- |
-| <img src="https://cdn.discordapp.com/attachments/954857218187075644/957041427563573268/mussel_box.png" height="200px"> |
+| <img src="https://github.com/user-attachments/assets/ffadd273-bce4-4344-b039-0463e75f1b41" height="200px"> |
 
 The **mussel box** is an item used to breed **shellfish** as animal feed.
 
