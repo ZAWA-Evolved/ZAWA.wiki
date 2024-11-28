@@ -1,6 +1,10 @@
 ![](https://i.imgur.com/RFeTrO3.png)
 *(image by Arzher)*
 
+| **Rope** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/1d4a842b-2c9a-4ba2-a01c-bb56cb8370b7" height="200px"> |
+
 **Ropes** are a decorative building block.
 
 Ropes can be placed horizontally or vertically. They connect to nearby ropes, and can be used to build complex climbing nets. Ropes are connected with metal-braced knots.
