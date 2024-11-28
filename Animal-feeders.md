@@ -19,11 +19,11 @@ With some exceptions, most feeders can be used for both food and water.
 
 **Food bowls** are small, metal "dog bowl" style feeders that are meant to be placed on the ground.
 
-Two food bowls can be crafted with **1x Bowl, 2x Iron Ingot, and 3x Black Concrete.**
+Two food bowls can be crafted with **1x Bowl, 2x Iron Ingot, and 3x Black Concrete**.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Bowl + <br>Iron Ingot + <br>Black Concrete | ![](https://i.imgur.com/G4nNvTr.png) |
+| Bowl + <br>Iron Ingot + <br>Black Concrete | ![](https://github.com/user-attachments/assets/3366e90a-b387-453f-9efb-0e5666f8fe73) |
 
 
 
@@ -35,11 +35,11 @@ Two food bowls can be crafted with **1x Bowl, 2x Iron Ingot, and 3x Black Concre
 
 **Metal troughs** are large, livestock-feed style blocks. They connect when placed next to each other. Connected troughs share one inventory.
 
-Four metal troughs can be crafted with **1x Bowl, 3x Iron Ingot, and 5x Iron Nugget.**
+Two metal troughs can be crafted with **1x Bowl, 3x Iron Ingot, and 5x Iron Nugget**.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Bowl + <br>Iron Ingot + <br>Iron Nugget | ![](https://i.imgur.com/Ev8QHt8.png) |
+| Bowl + <br>Iron Ingot + <br>Iron Nugget | ![](https://github.com/user-attachments/assets/73b54697-ee45-460d-8fac-2e3330407d56) |
 
 
 
@@ -51,11 +51,11 @@ Four metal troughs can be crafted with **1x Bowl, 3x Iron Ingot, and 5x Iron Nug
 
 **Pedestal feeders** are stone "bird bath" type blocks. When **fruit** is placed in them, they show a special model.
 
-One pedestal feeder can be crafted with **1x Stone, 3x Stone Pressure Plate, and 3x Stone Slab.**
+One pedestal feeder can be crafted with **1x Stone, 3x Stone Pressure Plate, and 3x Stone Slab**.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Stone + <br>Stone Pressure Plate + <br>Stone Slab | ![]() |
+| Stone + <br>Stone Pressure Plate + <br>Stone Slab | ![](https://github.com/user-attachments/assets/4a53852c-375c-4301-943c-f557d4664687) |
 
 
 
@@ -67,11 +67,11 @@ One pedestal feeder can be crafted with **1x Stone, 3x Stone Pressure Plate, and
 
 **Stone bowls** are small stone crocks that are meant to be placed on the ground.
 
-Two stone bowls can be crafted with **5x Stone and 1x Bowl.**
+Two stone bowls can be crafted with **5x Stone and 1x Bowl**.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Stone + <br>Bowl | ![](https://i.imgur.com/yOpQvGD.png) |
+| Stone + <br>Bowl | ![](https://github.com/user-attachments/assets/a5018736-e706-446f-90a1-de378bf5a44f) |
 
 
 
@@ -83,11 +83,11 @@ Two stone bowls can be crafted with **5x Stone and 1x Bowl.**
 
 **Stone troughs** are rustic, brick tiled fixtures. They connect when placed next to each other. Connected troughs share one inventory.
 
-Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab and 5x Stone.**
+Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab, and 5x Stone**.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Bowl + <br>Smooth Stone Slab + <br>Stone | ![](https://i.imgur.com/XLwY4op.png) |
+| Bowl +<br>Smooth Stone Slab + <br>Stone | ![](https://github.com/user-attachments/assets/0f5fde4c-bbbb-4b48-9611-f01653aa5a2c) |
 
 
 
@@ -98,11 +98,11 @@ Two stone troughs can be crafted with **1x Bowl, 3x Smooth Stone Slab and 5x Sto
 | <img src="https://github.com/user-attachments/assets/4aabf840-4693-48a3-910c-905dfda2d2e9" width="200px"> |
 
 
-Two underwater feeders can be crafted with **.**
+Two underwater feeders can be crafted with **1x Bowl, 3x Iron Nuggets, and 5x [[Zoo Bars|Bars#zoo bars]]**.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| | ![](https://github.com/user-attachments/assets/2f0a90ae-6c8f-4088-8fac-b6b1c4fec095) |
+| Bowl +<br>Iron Nugget +<br> Zoo Bars | ![](https://github.com/user-attachments/assets/2f0a90ae-6c8f-4088-8fac-b6b1c4fec095) |
 
 
 
@@ -114,11 +114,11 @@ Two underwater feeders can be crafted with **.**
 
 **Wall bowls** are a sturdy, wall-mounted fixture with an attached wood perch.
 
-One wall bowl can be crafted with **1x Food Bowl, 1x Iron Ingot, 1x Log and 2x Iron Nugget.**
+One wall bowl can be crafted with **1x Food Bowl, 1x Iron Ingot, 1x Log, and 2x Iron Nugget**.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Food Bowl + <br>Iron Ingot + <br>Any Log + <br>Iron Nugget | ![](https://i.imgur.com/Owtbj4z.png) |
+| Food Bowl + <br>Iron Ingot + <br>Any Log + <br>Iron Nugget | ![](https://github.com/user-attachments/assets/17596213-b2b3-43e0-8297-11a0fc71f524) |
 
 
 
@@ -130,11 +130,11 @@ One wall bowl can be crafted with **1x Food Bowl, 1x Iron Ingot, 1x Log and 2x I
 
 **Wall forages** are wooden boxes with a wire fenced front. They are used to provide roughage for [[herbivores|Diets#herbivore]]. As such, they only display "grain" and "leaves" textures. Wall forages cannot be filled with water.
 
-One wall forage can be crafted with **2x [[Wire Bars|Bars#wire-bars]], 3x Wooden Slab, and 4x Stripped Log.** Because wall forages have wood variants, all of the wood used needs to be the same type.
+One wall forage can be crafted with **2x [[Wire Bars|Bars#wire-bars]], 3x Wooden Slab, and 4x Stripped Log**. Because wall forages have wood variants, all of the wood used needs to be the same type.
 
 | Ingredients | Crafting Recipe |
 | --- | --- |
-| Wire Bars + <br>Matching Wooden Slab + <br>Matching Stripped Log | ![](https://i.imgur.com/vHoDQfx.png) |
+| Wire Bars + <br>Matching Wooden Slab + <br>Matching Stripped Log | ![](https://github.com/user-attachments/assets/d46b2773-3750-47c7-bd42-7eb2fdddeb30) |
 
 
 
