@@ -1,3 +1,7 @@
+| **Bamboo Feeder** | **Black Bamboo Feeder** | **Yellow Bamboo Feeder** |
+| --- | --- | --- |
+| <img src="https://github.com/user-attachments/assets/35d3bf22-7cdb-468d-ae9c-00d5ee03dde2" height="200px"> | <img src="https://github.com/user-attachments/assets/556ef15e-9e76-46f2-988c-9b5af16e9c78" height="200px"> | <img src="https://github.com/user-attachments/assets/cb222802-335e-4b44-9b8f-5b90b265e3d0" height="200px"> |
+
 A **bamboo feeder** is an enrichment block.
 
 **Bamboo feeders** come in three variations: vanilla green, and zawa black and yellow. All act the same, can be used by the same animals, and are only different aesthetically. When used by an animal, the bamboo feeder yields 7 enrichment points.
