@@ -1,6 +1,6 @@
 | **Hydroponics table** |
 | --- |
-| <\img src="link" height="200px"> |
+| <img src="https://github.com/user-attachments/assets/fbd43be9-f854-451c-80aa-2b620cb22a97" height="200px"> |
 
 The **hydroponics table** is a block used to propagate and grow various plants with dried kelp as a fuel source. It is also the [[Botanist]] job site block!
 
