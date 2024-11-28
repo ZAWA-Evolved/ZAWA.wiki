@@ -1,3 +1,7 @@
+| **Heat Lamp** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/0a7492fd-3cdc-4dd5-b53a-dbfd14e77149" width="200px"> |
+
 **Heat rocks** are an enrichment block. 
 
 Heat rocks are usable by small animals, [[amphibians|List-of-animals-by-type#amphibians]], [[reptiles|List-of-animals-by-type#reptiles]] and other heat-loving zoo residents.
