@@ -1,4 +1,4 @@
-| **Heat Lamp** |
+| **Heat Rock** |
 | --- |
 | <img src="https://github.com/user-attachments/assets/0a7492fd-3cdc-4dd5-b53a-dbfd14e77149" width="200px"> |
 
