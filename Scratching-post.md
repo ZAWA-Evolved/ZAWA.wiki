@@ -1,3 +1,7 @@
+| **Scratching Post** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/56908d2c-562a-46ea-a6db-2a1151730213" height="200px"> |
+
 **Scratching posts** are an enrichment and decoration block. 
 
 Scratching posts are a versatile block, and can be used as enrichment by a large majority of animals. Animals can scratch claws or horns on them, rub against them to remove shedding coat or pests, or climb on them.
