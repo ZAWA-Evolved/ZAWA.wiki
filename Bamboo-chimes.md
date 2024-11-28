@@ -1,6 +1,6 @@
 **Bamboo chimes** is an enrichment block.
 
-**Bamboo chimes** come in three variations: vanilla green, and zawa black and yellow. All act the same, can be used by the same animals, and are only different aesthetically. When used by an animal, the hanging browse yields 2 enrichment points.
+**Bamboo chimes** come in three variations: vanilla green, and zawa black and yellow. All act the same, can be used by the same animals, and are only different aesthetically. When used by an animal, the bamboo chimes yield 2 enrichment points.
 
 Bamboo chimes work well with [[rope]] and chain.
 
