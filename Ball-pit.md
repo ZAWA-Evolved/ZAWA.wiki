@@ -1,3 +1,7 @@
+| **Ball Pit** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/17279319-b367-452e-8835-64ba8cddea89" height="200px"> |
+
 A **ball pit** is an enrichment block.
 
 When used by an animal, the ball pit yields 5 enrichment points.
