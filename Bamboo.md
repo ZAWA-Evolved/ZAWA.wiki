@@ -26,7 +26,7 @@ Bamboo can be crafted into **doors, fences, fence gates, slabs, stairs, and trap
 ## Dwarf and tiny bamboo
 | **Dwarf bamboo** | **Tiny bamboo** |
 | --- | --- |
-| <img src="" height="200px"> | <img src="" height="200px"> |
+| <img src="https://github.com/user-attachments/assets/16be33d4-b1c5-4665-86e3-c0d3d70733c9" height="200px"> | <img src="https://github.com/user-attachments/assets/17d294c1-ff84-4ac8-84c1-e76239cf493d" height="200px"> |
 
 One **dwarf bamboo** can be crafted with **4x Bamboo of the same variety** and 1x dirt.
 
