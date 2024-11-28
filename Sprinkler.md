@@ -1,3 +1,7 @@
+| **Sprinkler** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/8329340b-06f3-4a89-88aa-e9fc3e642b30" height="200px"> |
+
 The **sprinkler** is a block with a couple different spray settings! These settings can be set by using specific items on a sprinkler.
 
 Sprinklers can be placed on the ground, upside down on a ceiling block, or sideways on a wall!
