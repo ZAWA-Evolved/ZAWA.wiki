@@ -60,7 +60,7 @@ Two bamboo trapdoors can be crafted with **6x Bamboo Blocks of the same variety*
 ## Bamboo fence
 | **Bamboo fence** | **Bamboo fence gate** |
 | --- | --- |
-| img | img |
+| <img src="https://github.com/user-attachments/assets/1100bdb0-5d13-4195-981c-7be5802290b9" height="200px"> | <img src="https://github.com/user-attachments/assets/f9b88e93-5e86-4131-90eb-5f25842bce56" height="200px"> |
 
 **Bamboo fences** and **bamboo fence gates** are functional barriers.
 
