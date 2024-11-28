@@ -1,3 +1,7 @@
+| **Branch** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/51f53b3b-dde2-45ac-a9ad-c1b5a430f888" height="200px"> |
+
 **Branches** are decorative blocks.
 
 Branches can be placed horizontally or vertically. They connect to nearby branches, and can be used to build complex climbing structures. Small, organic segments of branch appear on placed blocks randomly.
