@@ -1,3 +1,7 @@
+| **Climbing vine** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/569966e2-72bf-4977-bac1-3acd428723eb" height="200px"> |
+
 **Climbing vines** are a decorative block.
 
 Climbing vibes can be placed horizontally or vertically. They connect to nearby vines, and can be used to build complex climbing structures. Small leaves or shoots appear on placed blocks randomly.  
