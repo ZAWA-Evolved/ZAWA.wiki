@@ -58,24 +58,25 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 
 ### Building and amenities
 
-- [[Acrylic bars|bars]]
-  - Acrylic door
-  - Acrylic slab
-  - Acrylic trapdoor
+- <img src="https://github.com/user-attachments/assets/88db97a6-f69b-4262-a63a-abbbb6ffd2a8" width="30px"> [[Acrylic bars|bars#acrylic bars]]
+- <img src="https://github.com/user-attachments/assets/694ef1d2-79a1-476c-a077-4e3559380654" width="30px"> [[Acrylic door|bars#acrylic bars]]
+- <img src="https://github.com/user-attachments/assets/8f3797ca-5784-416d-8399-b23969009868" width="30px"> [[Acrylic fence|bars#acrylic bars]]
+- <img src="https://github.com/user-attachments/assets/08a5303e-f231-433d-8f5f-36e727da4b23" width="30px"> [[Acrylic slab|bars#acrylic bars]]
+- <img src="https://github.com/user-attachments/assets/84d1d889-ca02-4297-89cd-8ca81169816e" width="30px"> [[Acrylic trapdoor|bars#acrylic bars]]
 - [[Bamboo]]
-  - Bamboo door
-  - Bamboo fence
-  - Bamboo fence gate
-  - Bamboo slab
-  - Bamboo stairs
-  - Bamboo trapdoor
+- Bamboo door
+- Bamboo fence
+- Bamboo fence gate
+- Bamboo slab
+- Bamboo stairs
+- Bamboo trapdoor
 - [[Black bamboo|bamboo]]
-  - Black bamboo door
-  - Black bamboo fence
-  - Black bamboo fence gate
-  - Black bamboo slab
-  - Black bamboo stairs
-  - Black bamboo trapdoor
+- Black bamboo door
+- Black bamboo fence
+- Black bamboo fence gate
+- Black bamboo slab
+- Black bamboo stairs
+- Black bamboo trapdoor
 - [[Bench]]
   - Concrete benches
     - Black bench
@@ -104,10 +105,11 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 - [[Cable fence]]
 - [[Coin feeder]]
 - [[Rope fence]]
-- [[Steel bars|bars]]
-  - Steel door
-  - Steel slab
-  - Steel trapdoor
+- <img src="https://github.com/user-attachments/assets/0cfc3008-98ed-463b-b035-4fa2ec16a758" width="30px"> [[Steel bars|bars#steel bars]]
+- <img src="https://github.com/user-attachments/assets/ee545b38-0a50-45f4-b9dd-ece87aa4ffcc" width="30px"> [[Steel door|bars#steel bars]]
+- <img src="https://github.com/user-attachments/assets/333f01cc-7938-4de8-a070-471143d4531c" width="30px"> [[Steel fence|bars#steel bars]]
+- <img src="https://github.com/user-attachments/assets/cbeffe35-a1c2-4e3a-bba1-a9977b753385" width="30px"> [[Steel slab|bars#steel bars]]
+- <img src="https://github.com/user-attachments/assets/ca4ad232-e6ff-4ce3-9fb9-aab9a457eafc" width="30px"> [[Steel trapdoor|bars#steel bars]]
 - [[Thatch]]
   - Thatch door
   - Thatch fence
@@ -123,14 +125,16 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
   - Yellow bamboo stairs
   - Yellow bamboo trapdoor
 - [[Waste bin]]
-- [[Wire bars|bars]]
-  - Wire door
-  - Wire slab
-  - Wire trapdoor
-- [[Zoo bars|bars]]
-  - Zoo door
-  - Zoo slab
-  - Zoo trapdoor
+- <img src="https://github.com/user-attachments/assets/7df202e3-10c5-441f-acf7-da76ebda3e61" width="30px"> [[Wire bars|bars#wire bars]]
+- <img src="https://github.com/user-attachments/assets/d63ed3b2-44fc-4cc1-b475-e289a518c661" width="30px"> [[Wire door|bars#wire bars]]
+- <img src="https://github.com/user-attachments/assets/eccdc7e1-020e-41bc-a7a3-e649ef90ee64" width="30px"> [[Wire fence|bars#wire bars]]
+- <img src="https://github.com/user-attachments/assets/f8c0419d-ec0a-4cf3-9d93-e3cb91d065d9" width="30px"> [[Wire slab|bars#wire bars]]
+- <img src="https://github.com/user-attachments/assets/f280d12a-9c13-446a-9a49-a1335bd9f306" width="30px"> [[Wire trapdoor|bars#wire bars]]
+- <img src="https://github.com/user-attachments/assets/ee397aa1-3f51-4b00-a2f5-40984fb538d8" width="30px"> [[Zoo bars|bars#zoo bars]]
+- <img src="https://github.com/user-attachments/assets/1a8d9aba-415a-40c8-b27c-390f62d200fb" width="30px"> [[Zoo door|bars#zoo bars]]
+- <img src="https://github.com/user-attachments/assets/69b4bc32-014c-40e8-a8fc-d8d70638297d" width="30px"> [[Zoo fence|bars#zoo bars]]
+- <img src="https://github.com/user-attachments/assets/fb9bdbdd-496f-4a06-8ae1-fdd0df3c4376" width="30px"> [[Zoo slab|bars#zoo bars]]
+- <img src="https://github.com/user-attachments/assets/ab7dc9e6-5ef6-4624-a871-04a17953c45c" width="30px"> [[Zoo trapdoor|bars#zoo bars]]
 
 
 ### Gift shop and fun decorations
