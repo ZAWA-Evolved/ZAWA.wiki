@@ -2,7 +2,7 @@
 
 ## Functional blocks
 
-- [[Animal feeders]]
+- <img src="https://github.com/user-attachments/assets/893cb7fe-4ea9-41a9-bb28-2eaf42d515d9" width="30px"> [[Animal feeders]]
   - Food bowl
   - Metal trough
   - Pedestal feeder
@@ -17,10 +17,10 @@
     - Jungle wall forage
     - Oak wall forage
     - Spruce wall forage
-- [[Bug box]]
-- [[Hydroponics table]]
-- [[Incubator]]
-- [[Mussel box]]
+- <img src="https://github.com/user-attachments/assets/c1d9a973-44bd-48d9-afe9-d6e428dd1c23" width="30px"> [[Bug box]]
+- <img src="https://github.com/user-attachments/assets/fbd43be9-f854-451c-80aa-2b620cb22a97" height="30px"> [[Hydroponics table]]
+- <img src="https://github.com/user-attachments/assets/9e0f98c2-18b7-4a6d-a43b-052c2397f464" height="30px"> [[Incubator]]
+- <img src="https://github.com/user-attachments/assets/ffadd273-bce4-4344-b039-0463e75f1b41" height="30px"> [[Mussel box]]
 
 
 ## Enrichment blocks
