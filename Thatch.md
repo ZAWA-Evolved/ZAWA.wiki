@@ -42,7 +42,7 @@ Two thatch trapdoors can be crafted with **6x Thatch** horizontally.
 ### Thatch fence
 | **Thatch fence** | **Thatch fence gate** |
 | --- | --- |
-| img | img |
+| <img src="https://github.com/user-attachments/assets/25c3fe8d-eb9b-4f60-8a6d-b01a9590f701" height="200px">| <img src="https://github.com/user-attachments/assets/26fe1504-b7a6-4e9f-b385-415eb8279f36" height="200px"> |
 
 **Thatch fences** and **thatch fence gates** are functional barriers. At 1.5 blocks tall, they can contain most animals, and cannot be jumped by players.
 
