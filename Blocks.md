@@ -63,20 +63,20 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
 - <img src="https://github.com/user-attachments/assets/8f3797ca-5784-416d-8399-b23969009868" width="30px"> [[Acrylic fence|bars#acrylic bars]]
 - <img src="https://github.com/user-attachments/assets/08a5303e-f231-433d-8f5f-36e727da4b23" width="30px"> [[Acrylic slab|bars#acrylic bars]]
 - <img src="https://github.com/user-attachments/assets/84d1d889-ca02-4297-89cd-8ca81169816e" width="30px"> [[Acrylic trapdoor|bars#acrylic bars]]
-- [[Bamboo]]
-- Bamboo door
-- Bamboo fence
-- Bamboo fence gate
-- Bamboo slab
-- Bamboo stairs
-- Bamboo trapdoor
-- [[Black bamboo|bamboo]]
-- Black bamboo door
-- Black bamboo fence
-- Black bamboo fence gate
-- Black bamboo slab
-- Black bamboo stairs
-- Black bamboo trapdoor
+- <img src="https://github.com/user-attachments/assets/07d6fa4a-7132-4770-ad8e-cd855a33cd35" width="30px"> [[Bamboo]]
+- <img src="https://github.com/user-attachments/assets/7cbc3259-b0d0-4256-9304-a102275d6125" width="30px"> [[Bamboo door|bamboo]]
+- <img src="https://github.com/user-attachments/assets/34a325fe-688e-4b96-a924-54dba7d8817c" width="30px"> [[Bamboo fence|bamboo]]
+- <img src="https://github.com/user-attachments/assets/30a07a5a-b844-440b-8a1a-58ff4278ed01" width="30px"> [[Bamboo fence gate|bamboo]]
+- <img src="https://github.com/user-attachments/assets/271376c4-5145-4234-a0c2-d16a223515f0" width="30px"> [[Bamboo slab|bamboo]]
+- <img src="https://github.com/user-attachments/assets/c75e6749-3b9e-4143-b2ea-6837705b9bc1" width="30px"> [[Bamboo stairs|bamboo]]
+- <img src="https://github.com/user-attachments/assets/6aec911c-2ff7-4e2b-bc39-a9118afec1b6" width="30px"> [[Bamboo trapdoor|bamboo]]
+- <img src="https://github.com/user-attachments/assets/fa9b5e83-3cb3-4aca-84dd-7148ef895db2" width="30px"> [[Black bamboo|bamboo]]
+- <img src="https://github.com/user-attachments/assets/b5efe3aa-7f29-4008-8afa-090e8b394d36" width="30px"> [[Black bamboo door|bamboo]]
+- <img src="https://github.com/user-attachments/assets/1794fa00-0326-4f68-96df-4df9f4ee3a75" width="30px"> [[Black bamboo fence|bamboo]]
+- <img src="https://github.com/user-attachments/assets/a76b7e20-bd97-4749-9d7a-f38c7c913b61" width="30px"> [[Black bamboo fence gate|bamboo]]
+- <img src="https://github.com/user-attachments/assets/3a638962-4f40-4fd6-845f-48df51722e3c" width="30px"> [[Black bamboo slab|bamboo]]
+- <img src="https://github.com/user-attachments/assets/16881d26-e36b-455a-8315-6e4546368016" width="30px"> [[Black bamboo stairs|bamboo]]
+- <img src="https://github.com/user-attachments/assets/b8859b08-13f2-4259-964d-964cbc383fa3" width="30px"> [[Black bamboo trapdoor|bamboo]]
 - [[Bench]]
   - Concrete benches
     - Black bench
@@ -102,28 +102,30 @@ Some decorative blocks, like fences and lamps, may have additional functions, ju
     - Jungle bench
     - Oak bench
     - Spruce bench
-- [[Cable fence]]
+- <img src="https://github.com/user-attachments/assets/049faad6-c59f-4a2d-92d4-392f49056de4" width="30px"> [[Cable fence]]
+- <img src="https://github.com/user-attachments/assets/9bb296c0-2d74-421d-9986-df065d866202" width="30px"> [[Cable fence gate|cable fence]]
 - [[Coin feeder]]
-- [[Rope fence]]
+- <img src="https://github.com/user-attachments/assets/f59a44b8-efb1-4be5-bdd9-bb8340f6e94b" width="30px"> [[Rope fence]]
+- <img src="https://github.com/user-attachments/assets/78f99a2c-9871-47d4-ab85-92c9484a0b7a" width="30px"> [[Rope fence gate|rope fence]]
 - <img src="https://github.com/user-attachments/assets/0cfc3008-98ed-463b-b035-4fa2ec16a758" width="30px"> [[Steel bars|bars#steel bars]]
 - <img src="https://github.com/user-attachments/assets/ee545b38-0a50-45f4-b9dd-ece87aa4ffcc" width="30px"> [[Steel door|bars#steel bars]]
 - <img src="https://github.com/user-attachments/assets/333f01cc-7938-4de8-a070-471143d4531c" width="30px"> [[Steel fence|bars#steel bars]]
 - <img src="https://github.com/user-attachments/assets/cbeffe35-a1c2-4e3a-bba1-a9977b753385" width="30px"> [[Steel slab|bars#steel bars]]
 - <img src="https://github.com/user-attachments/assets/ca4ad232-e6ff-4ce3-9fb9-aab9a457eafc" width="30px"> [[Steel trapdoor|bars#steel bars]]
-- [[Thatch]]
-  - Thatch door
-  - Thatch fence
-  - Thatch fence gate
-  - Thatch slab
-  - Thatch stairs
-  - Thatch trapdoor
-- [[Yellow bamboo|bamboo]]
-  - Yellow bamboo door
-  - Yellow bamboo fence
-  - Yellow bamboo fence gate
-  - Yellow bamboo slab
-  - Yellow bamboo stairs
-  - Yellow bamboo trapdoor
+- <img src="https://github.com/user-attachments/assets/ce494210-ade0-4d4a-8c26-869c77b09eac" width="30px"> [[Thatch]]
+- <img src="https://github.com/user-attachments/assets/15a7c13d-bc40-4617-8a77-0a0cc369374e" width="30px"> [[Thatch door|thatch]]
+- <img src="https://github.com/user-attachments/assets/25c3fe8d-eb9b-4f60-8a6d-b01a9590f701" width="30px"> [[Thatch fence|thatch]]
+- <img src="https://github.com/user-attachments/assets/26fe1504-b7a6-4e9f-b385-415eb8279f36" width="30px"> [[Thatch fence gate|thatch]]
+- <img src="https://github.com/user-attachments/assets/496ca386-eb09-4cc7-825c-2592574eb2f6" width="30px"> [[Thatch slab|thatch]]
+- <img src="https://github.com/user-attachments/assets/ca783539-99f3-426a-8195-c87cc1065f82" width="30px"> [[Thatch stairs|thatch]]
+- <img src="https://github.com/user-attachments/assets/53633001-b045-4f1d-b955-56fb3dc4d0ca" width="30px"> [[Thatch trapdoor|thatch]]
+- <img src="https://github.com/user-attachments/assets/211ef2b1-eee2-4b9a-af3e-c5bc46a95aa2" width="30px"> [[Yellow bamboo|bamboo]]
+- <img src="https://github.com/user-attachments/assets/2a8c8394-03fd-4da8-a897-595d8b3a4574" width="30px"> [[Yellow bamboo door|bamboo]]
+- <img src="https://github.com/user-attachments/assets/71e512cc-4bb6-4a77-a937-ef90b2ab489f" width="30px"> [[Yellow bamboo fence|bamboo]]
+- <img src="https://github.com/user-attachments/assets/c05b887b-b1db-4a2f-ae39-a1917e30905f" width="30px"> [[Yellow bamboo fence gate|bamboo]]
+- <img src="https://github.com/user-attachments/assets/af333c7d-fc06-43fc-b321-2a5ef93ad051" width="30px"> [[Yellow bamboo slab|bamboo]]
+- <img src="https://github.com/user-attachments/assets/a149e0d2-da33-488b-b537-0967193aa172" width="30px"> [[Yellow bamboo stairs|bamboo]]
+- <img src="https://github.com/user-attachments/assets/0e6d95ec-c151-4c30-8022-079aff17502b" width="30px"> [[Yellow bamboo trapdoor|bamboo]]
 - [[Waste bin]]
 - <img src="https://github.com/user-attachments/assets/7df202e3-10c5-441f-acf7-da76ebda3e61" width="30px"> [[Wire bars|bars#wire bars]]
 - <img src="https://github.com/user-attachments/assets/d63ed3b2-44fc-4cc1-b475-e289a518c661" width="30px"> [[Wire door|bars#wire bars]]
