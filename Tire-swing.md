@@ -1,6 +1,10 @@
 ![](https://i.imgur.com/3sld9cA.jpg)
 (*image by fiskeorn*)
 
+| **Tire Swing** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/7edaabb7-8ff6-4fb3-b993-210307c6660d" height="200px"> |
+
 **Tire swings** are enrichment blocks.
 
 The **tire swing** is now larger and more robust compared to its counterpart in ZAWA: Rebuilt, and can be placed in two different configurations.
