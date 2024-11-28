@@ -2,25 +2,25 @@
 
 ## Functional blocks
 
-- <img src="https://github.com/user-attachments/assets/893cb7fe-4ea9-41a9-bb28-2eaf42d515d9" width="30px"> [[Animal feeders]]
-  - Food bowl
-  - Metal trough
-  - Pedestal feeder
-  - Stone bowl
-  - Stone trough
-  - Underwater feeder
-  - Wall bowl
-  - Wall forage
-    - Acacia wall forage
-    - Birch wall forage
-    - Dark oak wall forage
-    - Jungle wall forage
-    - Oak wall forage
-    - Spruce wall forage
+- <img src="https://github.com/user-attachments/assets/c0d3beaf-0ef2-42c1-8bd0-ada5cc12ff75" width="30px"> [[Acacia wall forage|wall forage]]
+- <img src="https://github.com/user-attachments/assets/e5697ceb-a255-40e9-9bec-5cfefd0183c1" width="30px"> [[Birch wall forage|wall forage]]
 - <img src="https://github.com/user-attachments/assets/c1d9a973-44bd-48d9-afe9-d6e428dd1c23" width="30px"> [[Bug box]]
-- <img src="https://github.com/user-attachments/assets/fbd43be9-f854-451c-80aa-2b620cb22a97" height="30px"> [[Hydroponics table]]
-- <img src="https://github.com/user-attachments/assets/9e0f98c2-18b7-4a6d-a43b-052c2397f464" height="30px"> [[Incubator]]
-- <img src="https://github.com/user-attachments/assets/ffadd273-bce4-4344-b039-0463e75f1b41" height="30px"> [[Mussel box]]
+- <img src="https://github.com/user-attachments/assets/dcc0a2b6-2af8-4902-9ca8-c23cb087c9dc" width="30px"> [[Crimson wall forage|wall forage]]
+- <img src="https://github.com/user-attachments/assets/e14a4178-ae04-42c3-92e1-c515b1e9d9cd" width="30px"> [[Dark oak wall forage|wall forage]]
+- <img src="https://github.com/user-attachments/assets/893cb7fe-4ea9-41a9-bb28-2eaf42d515d9" width="30px"> [[Food bowl|animal feeders]]
+- <img src="https://github.com/user-attachments/assets/fbd43be9-f854-451c-80aa-2b620cb22a97" width="30px"> [[Hydroponics table]]
+- <img src="https://github.com/user-attachments/assets/9e0f98c2-18b7-4a6d-a43b-052c2397f464" width="30px"> [[Incubator]]
+- <img src="https://github.com/user-attachments/assets/bed48e16-589e-48b0-8abd-6919fb437897" width="30px"> [[Jungle wall forage|wall forage]]
+- <img src="https://github.com/user-attachments/assets/a6f3321b-bd20-423d-935d-e9bda8b465b7" width="30px"> [[Metal trough]]
+- <img src="https://github.com/user-attachments/assets/ffadd273-bce4-4344-b039-0463e75f1b41" width="30px"> [[Mussel box]]
+- <img src="https://github.com/user-attachments/assets/f8bbb315-ddfd-428d-b496-73ab57c52a51" width="30px"> [[Oak wall forage|wall forage]]
+- <img src="https://github.com/user-attachments/assets/08f07654-1c6f-427c-99cc-b34370001e12" width="30px"> [[Pedestal feeder]]
+- <img src="https://github.com/user-attachments/assets/5fcfc282-a2ee-4202-b91f-4ed8bf63660f" width="30px"> [[Spruce wall forage|wall forage]]
+- <img src="https://github.com/user-attachments/assets/eda92ba6-41b6-47b1-899b-e9b7139d5aa0" width="30px"> [[Stone bowl]]
+- <img src="https://github.com/user-attachments/assets/97f45369-9ff7-40ea-9022-03b75ccfd6aa" width="30px"> [[Stone trough]]
+- <img src="https://github.com/user-attachments/assets/4aabf840-4693-48a3-910c-905dfda2d2e9" width="30px"> [[Underwater feeder]]
+- <img src="https://github.com/user-attachments/assets/b3e5b50d-be0d-4684-ba2b-8e900ca5a489" width="30px"> [[Wall bowl]]
+- <img src="https://github.com/user-attachments/assets/6591bbea-8e4a-4774-8237-057cd5d0fe34" width="30px"> [[Warped wall forage|wall forage]]
 
 
 ## Enrichment blocks
