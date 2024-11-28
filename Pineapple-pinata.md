@@ -1,3 +1,7 @@
+| **Pineapple Pinata** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/8c784f04-1715-4158-b69e-46df0246c54d" height="200px"> |
+
 A **pineapple pinata** is an enrichment block.
 
 When used by an animal, the pineapple pinata yields 7 enrichment points.
