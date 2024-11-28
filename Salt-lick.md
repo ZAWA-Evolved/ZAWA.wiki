@@ -1,3 +1,7 @@
+| **Salt Lick** |
+| --- |
+| <img src="https://github.com/user-attachments/assets/e5722b7d-5b82-4728-ab7b-01d5ac6504cc" width="200px"> |
+
 **Salt licks** are an enrichment block.
 
 Many species of animal seek out mineral licks, and **salt licks** are a way for keepers to simulate this. The smell of salt, clay, and other nutrient-rich mineral deposits can keep animals entertained and give them necessary nutrients.
