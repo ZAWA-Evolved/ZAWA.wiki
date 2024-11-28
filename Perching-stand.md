@@ -1,6 +1,6 @@
 | **Perching Stand** |
 | --- |
-| <img src="https://github.com/user-attachments/assets/f45e4525-3b96-412f-9880-320454e4cb96" width="200px"> |
+| <img src="https://github.com/user-attachments/assets/f45e4525-3b96-412f-9880-320454e4cb96" height="200px"> |
 
 **Perching stands** are craftable blocks, meant to resemble falconry rests used for [[birds of prey|List-of-animals-by-type#birds-of-prey]] or play stands for [[parrots|List-of-animals-by-type#parrots]].
 
