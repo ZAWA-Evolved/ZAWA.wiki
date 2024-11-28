@@ -1,3 +1,7 @@
+| **Hay Browse** | **Leaf Browse** |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/f3ce566b-9df0-46fd-9e51-cbbfa2e65a97" height="200px"> | <img src="https://github.com/user-attachments/assets/15bd32f7-083e-4192-8f74-b5d0a8104b61" height="200px"> |
+
 The **hanging browse** is an enrichment block.
 
 **Hanging browses** come in two variations: hay and leafy. Both act the same, can be used by the same animals, and are only different aesthetically. When used by an animal, the hanging browse yields 7 enrichment points.
