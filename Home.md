@@ -18,7 +18,7 @@ Drop the mod file directly in your minecraft instance's `/mods` folder along wit
 NEVER download ZAWA from any website that isn't curseforge.com or modrinth.com!! Other websites steal mod files and upload them without the author's permission; these files can be corrupted and possibly even give your computer a virus. [Stop mod reposts!](https://stopmodreposts.org/)
 
 ## Modpacks
-You are permitted to add ZAWA: Evolved to your modpack; however, all public modpacks must be through Curseforge. Public redistribution of ZAWA: Evolved is **not** permitted. Support our team by downloading our mod from Curseforge!
+You are permitted to add ZAWA: Evolved to your modpack; however, all public modpacks must be through Curseforge or Modrinth. Public redistribution of ZAWA: Evolved is **not** permitted. Support our team by downloading our mod from Curseforge or Modrinth!
 
 Does your modpack have modded items that you think should be included in ZAWA's animal's diet? Check out our guide on [[customizing ZAWA: Evolved|data-packs]]! 
 
