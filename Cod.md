@@ -1,6 +1,6 @@
 **<p align="center"> This page is a work in progress! </p>**
 ## Spawning and taming
-Cod are [[common|Animal-stats#rarity]] spawns in [[polar ocean|List-of-animals-by-biome#polar ocean]] biomes. They always spawn in schools of 6 fish. 
+Cod are [[common|Animal-stats#rarity]] spawns in [[pelagic ocean|List-of-animals-by-biome#polar ocean]] biomes. They always spawn in schools of 6 fish. 
 
 As ambient, [[neutral|Animal-stats#temperament]] animals, they can be [[picked up|Animal-capture#bare-hand-capture]] without issue. They can also be picked up in a bucket.
 
