@@ -9,8 +9,6 @@ Looking around the wiki, you may find empty or missing pages. This is intended! 
 
 ## How to download
 What you need:
-* Minecraft 1.16.5
-* Forge [36.2.20 (or newer)](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.16.5.html)
 * ZAWA: Evolved's latest version from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/zawa-evolved) or [Modrinth](https://modrinth.com/mod/zawa-evolved)
 
 Drop the mod file directly in your minecraft instance's `/mods` folder along with any [[addons]] of your choice. Alternatively, you can import ZAWA and addons through various minecraft launchers such as CurseForge, MultiMC, or GDLauncher.
