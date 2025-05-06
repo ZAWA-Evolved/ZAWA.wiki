@@ -1,5 +1,7 @@
 This is a list of animals by ZAWA's habitat ranges, including the biome list for each range, for where they live in-game by default. If you are interested in seeing which animals live in real-life locations and biomes, please see the [[list of animals by region|List-of-animals-by-region]] page.
 
+**Please note: The biome lists on this page originate from minecraft version 1.16.5; they will vary slightly on different versions!**
+
 # Alpine
 ### Dry alpine
   > **minecraft: savanna plateau, wooded badlands plateau, badlands plateau, shattered savanna plateau, modified wooded badlands plateau, modified badlands plateau** // byg: stone forest, pointed stone forest, canyons
