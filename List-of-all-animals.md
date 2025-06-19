@@ -6,28 +6,28 @@
 
 Species variants of animals are listed, but not captive-bred colors.
 
-> Due to not having a release yet, the only animals listed are ones that have officially been revealed! Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
+> These animals have all officially been revealed! However, that does not mean they are all in-game yet, those animals will be marked with an asterisk (*). Want to keep up to date? Follow our [Twitter](https://twitter.com/cowmanfly7) and join our [Discord](https://discord.gg/HnSMawZ5Rq)!
 
 * [[Giant panda]]
 * `REDACTED`
 * [[Indian gharial]]
 * [[Red panda]]
-* [[Komodo dragon]]
+* [[Komodo dragon]]*
 * [[Sumatran orangutan]]
 * `REDACTED`
 * `REDACTED`
 * [[Asian elephant]]
 * [[Hornbill]] (great Indian hornbill, Jackson’s hornbill, Palawan hornbill, red-billed hornbill, rhinoceros hornbill, trumpeter hornbill, wreathed hornbill, wrinkled hornbill, yellow-billed hornbill)
-* [[Gaur]]
+* [[Gaur]]*
 * [[Snow leopard]]
-* [[Common hippopotamus]]
+* [[Common hippopotamus]]*
 * [[African lion]]
 * `REDACTED`
 * [[Giraffe]] (northern, masai, reticulated, southern)
 * `REDACTED`
 * [[Coquerel's sifaka]]
 * [[Mandrill]]
-* [[Cheetah]]
+* [[Cheetah]]*
 * [[Western lowland gorilla]]
 * [[Common chimpanzee]]
 * `REDACTED`
@@ -58,7 +58,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * `REDACTED`
 * `REDACTED`
 * [[Orca]]
-* [[Sea lion]] (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
+* [[Sea lion]]* (Australian sea lion, California sea lion, South American sea lion, Steller’s sea lion)
 * [[Emperor penguin]]
 
 ### 1.0.2 Ambients
@@ -69,7 +69,7 @@ Species variants of animals are listed, but not captive-bred colors.
 * [[Clownfish]] 
 * [[Cod]] 
 * [[Corydoras]] (green corydoras, panda corydoras, gold corydoras, julii corydoras, skunk corydoras)
-* [[Dottyback]] (blue-striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, surge dottyback)
+* [[Dottyback]]* (blue-striped dottyback, neon dottyback, orchid dottyback, royal dottyback, slender dottyback, splendid dottyback, striped dottyback, sunrise dottyback, surge dottyback)
 * [[Gramma]] (golden basslet, black cap basslet, royal gramma, yellow lined basslet)
 * [[Honey bee]]
 * [[Leafcutter ant]]
