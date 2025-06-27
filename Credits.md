@@ -77,3 +77,6 @@
 
 ### Slugknees
 **Slugknees** is a [[plush|Blocks#Animal-plush]] flavor text writer. 
+
+### LuzimBR
+**LuzimBR** is a [[plush|Blocks#Animal-plush]] flavor text writer. 
