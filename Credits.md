@@ -76,7 +76,7 @@
 **Lysaell** is a concept writer and wiki editor.
 
 ### Slugknees
-**Slugknees** is a [[plush|Blocks#Animal-plush]] flavor text writer. 
+**Slugknees** is a [[plush|Animal-plush]] flavor text writer. 
 
 ### LuzimBR
-**LuzimBR** is a [[plush|Blocks#Animal-plush]] flavor text writer. 
+**LuzimBR** is a [[plush|Animal-plush]] flavor text writer. 
