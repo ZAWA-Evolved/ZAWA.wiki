@@ -4,7 +4,7 @@ Since the beginning, plushies have been a classic of ZAWA zoo building. Not ever
 
 Other than decoration, the regular animal plushies can be worn on your head! They are crafted with a combination of wool and any bamboo item.
 
-All animal plushies have a **poem tooltip** contributed by ZAWA fanchat members [[slugknees|Credits#slugknees]] and [[Arty|Credits#Arty]].
+All animal plushies have a **poem tooltip** contributed by a few ZAWA fanchat members; [[slugknees|Credits#slugknees]], [[Arty|Credits#Arty]], [[LuzimBR|Credits#LuzimBR]].
 
 As of version 1.0, there are 26 animal plushies available. Crafting every animal plush available in the game earns the player the **These Will Increase In Value!** [[advancement|Advancements#these-will-increase-in-value]].
 
@@ -266,6 +266,11 @@ One pink panda plush can be crafted with **1x Bamboo, 4x White Wool, and 4x Pink
 
 
 ## Penguin plush
+> _Waddle waddle waddle, across the ice_  
+_The weather's below zero? That's really nice!_  
+_My feathers are black and white, looking pretty stylish_  
+_You may guess who I am... just dont steal my fish!!_  
+
 This plush is the soft, cuddly counterpart of the [[emperor penguin]].
 
 One penguin plush can be crafted with **1x Bamboo, 1x Yellow Wool, 1x Orange Wool, 3x Black Wool and 3x White Wool.**
