@@ -21,7 +21,7 @@ One mussel box can be crafted with **3x Gravel, 2x Smooth Stone Slab, 2x Light B
 Zookeepers will need to find a starting stock of shellfish to start a mussel box farm. There are three options, which are all found in different locations and fed different items.
 
 - **Clams** can be found by breaking cobblestone [[rock hides|Rock-hide]]. They need to be fed **kelp.**  
-- **Mussels** can be found by breaking blackstone [[rock hides|Rock-hide]]. They need to be fed **kelp.**  
+- **Mussels** can be found by breaking blackstone or river stone [[rock hides|Rock-hide]]s. They need to be fed **kelp.**  
 - **Shrimp** can be found by breaking sandstone [[rock hides|Rock-hide]]. They need to be fed **wheat seeds.**
 
 ### Farming
