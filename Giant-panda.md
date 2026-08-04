@@ -62,5 +62,4 @@ Giant pandas have 2 natural variants: Shang Dynasty, and Qin Dynasty. Tang Dynas
   </tr>
 </table>
 
-
 *Variant images by discord user Gianluca Zanna#0063*
