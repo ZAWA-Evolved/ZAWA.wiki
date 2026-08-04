@@ -1,4 +1,4 @@
-**Waste bins** are functional decorations; when right clicked, they have a 9-item inventory. Items placed in this inventory will be deleted permanently once the GUI is exited. 
+**Waste bins** are functional decorations; they have a single item inventory. Items can be continuously placed into this one slot, each new item will override the last. These items are deleted permanently and cannot be recovered. The last item placed will be saved in this inventory until removed or overridden.
 
 With wood paneling on each side, waste bins can be crafted in all possible wood variants. Waste bins' color schemes match [[wooden benches|bench#wooden-bench]]. 
 
